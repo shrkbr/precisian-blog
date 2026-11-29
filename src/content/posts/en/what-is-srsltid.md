@@ -80,7 +80,7 @@ It isn't a ranking penalty. If organic traffic dropped the same week `srsltid` s
 
 ## When does this start to matter for a store?
 
-When a page report, an A/B test or an SEO analysis depends on grouping by URL. On a large Shopify catalog, one product can turn into one row per click from Google, and anyone summing sessions per page in BigQuery or a spreadsheet undercounts the exact pages Google sends clicks to.
+When a page report, an A/B test or an SEO analysis depends on grouping by URL. On a large Shopify catalog, one product can turn into one row per click from Google, and anyone summing sessions per page in BigQuery or a spreadsheet undercounts the exact pages Google sends clicks to. When an AI agent pulls that SEO data from Search Console, [what a Search Console MCP server can read](https://precisian.io/blog/en/posts/google-search-console-mcp/) explains the row and history limits it works under.
 
 It also matters when product traffic drives a real share of revenue and the team compares channels. If `Organic Shopping` grows while organic search shrinks, someone has to know the traffic was relabeled before budget or content plans change.
 

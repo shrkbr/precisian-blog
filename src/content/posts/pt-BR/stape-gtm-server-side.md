@@ -81,7 +81,7 @@ A forma de separar é olhar a contagem de **pedidos**, não a de receita. Se fal
 
 ## O que o GTM server-side muda no dado, mecanicamente?
 
-Muda o caminho do evento; o conteúdo dele continua o mesmo.
+Muda o caminho do evento; o conteúdo dele continua o mesmo. Esse conteúdo nasce antes, na [camada de dados do GTM](https://precisian.io/blog/pt-BR/posts/o-que-e-data-layer/), e um erro ali chega igual ao servidor.
 
 Sem servidor, o navegador dispara o `purchase` direto para o Google, a Meta e o TikTok. Com servidor, dispara uma vez para o seu domínio, e o contêiner repassa a cada destino. Os recursos da Stape descritos acima aumentam a chance de esse disparo chegar e de o cookie ainda estar lá.
 

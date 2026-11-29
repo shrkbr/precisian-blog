@@ -81,7 +81,7 @@ Each mechanism takes a slice out of what the platform sees. The order in your sy
 
 Outside the platform that uses it to sell you media, under retention you decide, and joined to the order.
 
-**Outside the media platform.** Google Ads and Meta need your data to optimize campaigns, and sending it makes sense. But the reference copy can't be the one that lives there, because there it gets blended with modeled numbers and follows the retention and format of whoever received it.
+**Outside the media platform.** Google Ads and Meta need your data to optimize campaigns, and sending it makes sense. When what you send is a hashed email or phone, [enhanced conversions](https://precisian.io/blog/en/posts/enhanced-conversions/) only match if that data was normalized first. But the reference copy can't be the one that lives there, because there it gets blended with modeled numbers and follows the retention and format of whoever received it.
 
 **Under retention you decide.** If your year-over-year comparison depends on another company's retention setting, your analysis horizon isn't yours.
 

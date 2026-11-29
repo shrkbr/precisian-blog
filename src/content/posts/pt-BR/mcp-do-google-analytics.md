@@ -129,7 +129,7 @@ O MCP do GA4 também não é a resposta errada para todo mundo. Se a sua venda a
 
 ## O que este artigo não cobre?
 
-Não é tutorial de instalação; o passo a passo está no [README](https://github.com/googleanalytics/google-analytics-mcp) e muda a cada versão. Não compara servidores MCP de terceiros para GA4. Não mede quanto do seu número é modelado: o Google não publica esse percentual por propriedade, e qualquer valor que apareça em material de fornecedor é estimativa sem método declarado. E não detalha a `run_conversions_report`, que roda na Data API v1alpha, sujeita a mudança sem aviso.
+Não é tutorial de instalação; o passo a passo está no [README](https://github.com/googleanalytics/google-analytics-mcp) e muda a cada versão. Não compara servidores MCP de terceiros para GA4. Não trata do Search Console, que não tem MCP oficial; o que os servidores da comunidade leem dele está em [MCP do Search Console](https://precisian.io/blog/pt-BR/posts/mcp-do-search-console/). Não mede quanto do seu número é modelado: o Google não publica esse percentual por propriedade, e qualquer valor que apareça em material de fornecedor é estimativa sem método declarado. E não detalha a `run_conversions_report`, que roda na Data API v1alpha, sujeita a mudança sem aviso.
 
 ---
 

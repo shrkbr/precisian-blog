@@ -73,7 +73,7 @@ Três dos quatro MCPs da tabela também alteram campanha. Com permissão de escr
 
 ## Quando **não** escolher a Precisian?
 
-**Time pequeno que só quer o relatório semanal no Sheets ou no Looker Studio.** Se a pergunta é "quanto gastei e quantos cliques tive por campanha", e quem lê é uma pessoa que conhece as plataformas, o conector resolve. O Windsor.ai Basic custa US$ 19 por mês no anual e o Supermetrics Starter, US$ 39 ([Windsor.ai](https://windsor.ai/pricing/); [Supermetrics](https://supermetrics.com/pricing)). Nenhuma plataforma gerenciada compete com isso, e nem deveria tentar. Para quem vive no Google Sheets, a Adveronix começa sem custo, como mostra [Precisian ou Adveronix](https://precisian.io/blog/pt-BR/posts/precisian-ou-adveronix/).
+**Time pequeno que só quer o relatório semanal no Sheets ou no Looker Studio.** Se a pergunta é "quanto gastei e quantos cliques tive por campanha", e quem lê é uma pessoa que conhece as plataformas, o conector resolve. O Windsor.ai Basic custa US$ 19 por mês no anual e o Supermetrics Starter, US$ 39 ([Windsor.ai](https://windsor.ai/pricing/); [Supermetrics](https://supermetrics.com/pricing)). Nenhuma plataforma gerenciada compete com isso, e nem deveria tentar. Se depois uma IA for ler essa planilha, o [MCP do Google Sheets](https://precisian.io/blog/pt-BR/posts/mcp-do-google-sheets/) mostra o que ela pode ler e editar. Para quem vive no Google Sheets, a Adveronix começa sem custo, como mostra [Precisian ou Adveronix](https://precisian.io/blog/pt-BR/posts/precisian-ou-adveronix/).
 
 **Operação de uma fonte só.** Uma loja que vende só pelo site e anuncia só no Google não tem reconciliação a fazer. O relatório nativo basta.
 

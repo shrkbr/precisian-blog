@@ -84,7 +84,7 @@ A [gateway in front of your MCP servers](https://precisian.io/blog/en/posts/mcp-
 
 **Not a security boundary on its own.** Tool annotations are hints, authorization is optional, and the human-in-the-loop requirement is a client-side "SHOULD": "there SHOULD always be a human in the loop with the ability to deny tool invocations" ([MCP tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)).
 
-**Not the data.** The server is a door. What sits behind it (a warehouse, a SaaS API, a spreadsheet) decides whether the answer is right. It can also be a workflow, as covered in [n8n MCP](https://precisian.io/blog/en/posts/n8n-mcp/).
+**Not the data.** The server is a door. What sits behind it (a warehouse, a SaaS API, a spreadsheet) decides whether the answer is right. When that spreadsheet lives in Google Sheets, Google's [official Sheets MCP server](https://precisian.io/blog/en/posts/google-sheets-mcp/) reads and edits it with the connecting user's permissions. It can also be a workflow, as covered in [n8n MCP](https://precisian.io/blog/en/posts/n8n-mcp/).
 
 ## When does an MCP server start to matter for a business?
 

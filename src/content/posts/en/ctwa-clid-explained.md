@@ -96,7 +96,7 @@ All three identify an ad click. What differs is the route they travel, and the r
 
 Table sources: [messages webhook](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/reference/messages/text), [fbp and fbc](https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/fbp-and-fbc) and [GCLID in Google Ads](https://support.google.com/google-ads/answer/9744275), accessed October 23, 2026.
 
-`fbclid` and `gclid` pass through the browser, and an installed tag stores them without anyone thinking about it. `ctwa_clid` passes through your server once, and no tag stores it for you.
+`fbclid` and `gclid` pass through the browser, and an installed tag stores them without anyone thinking about it. `ctwa_clid` passes through your server once, and no tag stores it for you. [TikTok's `ttclid`](https://precisian.io/blog/en/posts/what-is-ttclid/) belongs with the first two: it arrives in the URL and the TikTok Pixel keeps it in a cookie.
 
 ## What is ctwa_clid not?
 

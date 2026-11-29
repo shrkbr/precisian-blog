@@ -35,7 +35,7 @@ What the documentation pins down:
 - **Read-only.** Google's words: the implementation "is strictly read-only. It cannot modify bids, pause campaigns, or create new assets." In the code, all three tools carry the `readOnlyHint` annotation ([repository](https://github.com/googleads/google-ads-mcp)). A comment in the source code notes that Google Ads does not publish a read-only OAuth scope. The credential uses the full `adwords` scope, and what prevents writes is that the server simply offers no write tool.
 - **Transport:** `stdio` (your client launches the process locally) or Streamable HTTP, including a Cloud Run deployment.
 - **Authentication:** OAuth 2.0 or a service account.
-- **Developer token:** the guide says `GOOGLE_ADS_DEVELOPER_TOKEN` was sunset on September 9, 2026, and that access levels now attach to the Google Cloud project ([Google Ads API](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server)). Any setup tutorial telling you to apply for a token is out of date.
+- **Developer token:** the guide says `GOOGLE_ADS_DEVELOPER_TOKEN` was sunset on September 9, 2026, and that access levels now attach to the Google Cloud project ([Google Ads API](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server)). Any setup tutorial telling you to apply for a token is out of date. The [Google Ads API walkthrough](https://precisian.io/blog/en/posts/google-ads-api/) covers the new access route and what the API returns for cost and conversions.
 
 ## Is it an official Google product?
 

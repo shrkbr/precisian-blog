@@ -37,7 +37,7 @@ Scoring: from C1 to C6, "yes" counts 1, "partial" counts ½, and "no" or "not st
 
 One caveat on C4. The cells were scored against the platforms Precisian's clients run: VTEX, Magento, regional ERPs and the big ad networks. All nine tools list a Shopify connector, so a Shopify-only brand should re-score that column.
 
-I left catalog size out on purpose. A thousand connectors don't help if yours isn't one of them, and C4 already measures that.
+I left catalog size out on purpose. A thousand connectors don't help if yours isn't one of them, and C4 already measures that. A connector also passes along only what the source API returns; for one ad network, see [what the Google Ads API returns](https://precisian.io/blog/en/posts/google-ads-api/).
 
 ## How do the 10 compare on C1 through C7?
 
@@ -102,7 +102,7 @@ Danish: ELT, SQL transforms with version history, dbt and reverse ETL in one pro
 
 ## What changes between moving data and operating it?
 
-An ETL tool is done when the row lands. After that, three jobs fall to someone. Writing down what revenue is: with or without shipping, before or after refunds, with or without Amazon. Noticing when a connector quietly stops sending data without throwing an error, the case in [how to detect a silently broken data pipeline](https://precisian.io/blog/en/posts/detect-silently-broken-data-pipeline/). And reconciling what Meta and Google report with what Shopify and your books say.
+An ETL tool is done when the row lands. After that, three jobs fall to someone. Writing down what revenue is: with or without shipping, before or after refunds, with or without Amazon. Noticing when a connector quietly stops sending data without throwing an error, the case in [how to detect a silently broken data pipeline](https://precisian.io/blog/en/posts/detect-silently-broken-data-pipeline/). And reconciling what Meta and Google report with what Shopify and your books say. On LinkedIn, part of that work starts at the API, as covered in [why LinkedIn Ads API campaign sums don't tie](https://precisian.io/blog/en/posts/linkedin-ads-api/).
 
 With a data team, that's routine, and an ETL tool is enough. Without one, that's where projects stall. The maintenance cost that doesn't appear on any pricing page is in [Fivetran alternatives for ecommerce data](https://precisian.io/blog/en/posts/fivetran-alternatives-ecommerce/), and the gap between a connector and a metric definition is in [Supermetrics alternatives when the consumer is an AI agent](https://precisian.io/blog/en/posts/supermetrics-alternatives-ai-data/).
 

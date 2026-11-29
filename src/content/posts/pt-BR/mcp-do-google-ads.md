@@ -20,7 +20,7 @@ O MCP do Google Ads é um servidor que deixa um assistente de IA consultar sua c
 
 ## Como o MCP do Google Ads funciona na prática?
 
-Você pergunta ao Claude, ao ChatGPT ou ao Gemini algo como "quais campanhas gastaram mais nos últimos 7 dias". O modelo enxerga as ferramentas disponíveis, escolhe a `search`, monta a consulta, o servidor chama a Google Ads API e devolve as linhas para o contexto da conversa. O modelo então escreve a resposta.
+Você pergunta ao Claude, ao ChatGPT ou ao Gemini algo como "quais campanhas gastaram mais nos últimos 7 dias". O modelo enxerga as ferramentas disponíveis, escolhe a `search`, monta a consulta, o servidor chama a [Google Ads API](https://precisian.io/blog/pt-BR/posts/api-do-google-ads/) e devolve as linhas para o contexto da conversa. O modelo então escreve a resposta.
 
 As três ferramentas, na [página oficial](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server) e no [README do repositório](https://github.com/googleads/google-ads-mcp):
 

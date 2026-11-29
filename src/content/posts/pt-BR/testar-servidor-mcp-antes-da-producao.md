@@ -119,7 +119,7 @@ Com asserções negativas, que o guia do Inspector trata como parte do teste: "A
 | Teto de custo | `maximum_bytes_billed` no BigQuery para o papel do agente | consulta do gabarito que estoura o teto |
 | Segredo no retorno | `grep` de padrões de chave na saída | qualquer ocorrência |
 
-A lista aprovada da primeira linha sai da revisão de permissões descrita em [segurança de servidor MCP](https://precisian.io/blog/pt-BR/posts/seguranca-de-servidor-mcp/): só leitura, escopo mínimo e nenhuma ferramenta de escrita para agente que só deveria consultar.
+A lista aprovada da primeira linha sai da revisão de permissões descrita em [segurança de servidor MCP](https://precisian.io/blog/pt-BR/posts/seguranca-de-servidor-mcp/): só leitura, escopo mínimo e nenhuma ferramenta de escrita para agente que só deveria consultar. No Tag Manager, escrita inclui gerar versão e publicar o contêiner, como mostra o [MCP do Google Tag Manager](https://precisian.io/blog/pt-BR/posts/mcp-do-google-tag-manager/).
 
 A documentação traz duas ressalvas sobre como ler o resultado.
 

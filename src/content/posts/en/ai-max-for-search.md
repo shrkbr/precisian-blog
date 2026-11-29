@@ -74,7 +74,7 @@ Five checks. The first four live inside Google Ads.
 
 Report and column names: [AI Max reporting](https://support.google.com/google-ads/answer/16470459), read November 23, 2026.
 
-The API gives you the same cut. The `segments.search_term_match_source` field on `search_term_view` separates `AI_MAX_KEYWORDLESS` and `AI_MAX_BROAD_MATCH` from `ADVERTISER_PROVIDED_KEYWORD`, and `ai_max_search_term_ad_combination_view` returns `search_term`, `headline` and `landing_page` ([Google Ads API, AI Max reporting](https://developers.google.com/google-ads/api/docs/campaigns/ai-max-for-search-campaigns/ai-max-reporting), read November 23, 2026):
+The [Google Ads API](https://precisian.io/blog/en/posts/google-ads-api/) gives you the same cut. The `segments.search_term_match_source` field on `search_term_view` separates `AI_MAX_KEYWORDLESS` and `AI_MAX_BROAD_MATCH` from `ADVERTISER_PROVIDED_KEYWORD`, and `ai_max_search_term_ad_combination_view` returns `search_term`, `headline` and `landing_page` ([Google Ads API, AI Max reporting](https://developers.google.com/google-ads/api/docs/campaigns/ai-max-for-search-campaigns/ai-max-reporting), read November 23, 2026):
 
 ```sql
 SELECT campaign.name, search_term_view.search_term,

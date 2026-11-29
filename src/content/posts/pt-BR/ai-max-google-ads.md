@@ -74,7 +74,7 @@ Com cinco conferências. As quatro primeiras ficam dentro do Google Ads.
 
 Fonte dos nomes de relatório e de coluna: [relatórios do AI Max](https://support.google.com/google-ads/answer/16470459), lido em 23/11/2026 na versão em português.
 
-Quem extrai pela API tem o mesmo recorte. O campo `segments.search_term_match_source` do recurso `search_term_view` separa `AI_MAX_KEYWORDLESS` e `AI_MAX_BROAD_MATCH` de `ADVERTISER_PROVIDED_KEYWORD`, e a visão `ai_max_search_term_ad_combination_view` devolve `search_term`, `headline` e `landing_page` ([Google Ads API, relatórios do AI Max](https://developers.google.com/google-ads/api/docs/campaigns/ai-max-for-search-campaigns/ai-max-reporting), lida em 23/11/2026):
+Quem extrai pela [API do Google Ads](https://precisian.io/blog/pt-BR/posts/api-do-google-ads/) tem o mesmo recorte. O campo `segments.search_term_match_source` do recurso `search_term_view` separa `AI_MAX_KEYWORDLESS` e `AI_MAX_BROAD_MATCH` de `ADVERTISER_PROVIDED_KEYWORD`, e a visão `ai_max_search_term_ad_combination_view` devolve `search_term`, `headline` e `landing_page` ([Google Ads API, relatórios do AI Max](https://developers.google.com/google-ads/api/docs/campaigns/ai-max-for-search-campaigns/ai-max-reporting), lida em 23/11/2026):
 
 ```sql
 SELECT campaign.name, search_term_view.search_term,

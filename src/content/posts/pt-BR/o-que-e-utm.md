@@ -78,7 +78,7 @@ O UTM é escrito por uma pessoa; o `gclid` é gerado pelo Google Ads. Essa difer
 
 O UTM carrega texto legível (origem, mídia, campanha) que alguém digitou ou que uma plataforma preencheu por parâmetro dinâmico. Funciona em qualquer canal: e-mail, Meta, TikTok, influenciador, QR code na embalagem, link no WhatsApp. Por ser texto livre, herda todos os erros de digitação de quem o criou.
 
-O `gclid` é um identificador opaco, um por clique, que o Google Ads acrescenta sozinho quando o auto-tagging está ligado. Ninguém digita, então ninguém erra a grafia. Em troca, ele só existe para o Google Ads e só vira campanha legível quando o GA4 está vinculado à conta de anúncios.
+O `gclid` é um identificador opaco, um por clique, que o Google Ads acrescenta sozinho quando o auto-tagging está ligado. Ninguém digita, então ninguém erra a grafia. Em troca, ele só existe para o Google Ads e só vira campanha legível quando o GA4 está vinculado à conta de anúncios. A Meta e o TikTok fazem o mesmo com o `fbclid` e o [`ttclid`](https://precisian.io/blog/pt-BR/posts/ttclid/).
 
 Na prática, as duas coisas convivem. O Google Ads fica com o `gclid`, como a [Ajuda do GA4](https://support.google.com/analytics/answer/10723328) recomenda, e todo o resto usa UTM. A convenção de grafia vale para o resto, que costuma ser a maior parte dos links de uma operação brasileira: Meta, e-mail, WhatsApp, afiliado e influenciador.
 

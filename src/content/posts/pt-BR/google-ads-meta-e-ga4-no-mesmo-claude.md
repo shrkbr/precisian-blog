@@ -30,7 +30,7 @@ A própria documentação do protocolo descreve o que acontece por baixo: o apli
 
 ## Por que os três MCPs reivindicam o mesmo pedido?
 
-Porque cada plataforma atribui dentro de casa e nenhuma desconta o que a outra já contou. A explicação completa, com as fontes das três plataformas, está em [por que a soma do ROAS passa do seu faturamento](https://precisian.io/blog/pt-BR/posts/roas-soma-maior-que-faturamento/). Aqui interessa o que muda quando a soma passa a ser feita por um agente.
+Porque cada plataforma atribui dentro de casa e nenhuma desconta o que a outra já contou. A explicação completa, com as fontes das três plataformas, está em [por que a soma do ROAS passa do seu faturamento](https://precisian.io/blog/pt-BR/posts/roas-soma-maior-que-faturamento/). Aqui interessa o que muda quando a soma passa a ser feita por um agente. Quem liga também o LinkedIn soma uma quarta régua, e a janela dele também conta a visualização, como mostra o verbete da [API do LinkedIn Ads](https://precisian.io/blog/pt-BR/posts/api-do-linkedin-ads/).
 
 Siga um pedido de R$ 400 numa loja em VTEX. A cliente clica num anúncio de busca no dia 1, clica num anúncio da Meta no dia 9 e compra no dia 10, pagando com Pix.
 
@@ -47,7 +47,7 @@ Somando os dois MCPs de mídia, o agente chega a R$ 800 de venda atribuída para
 
 Quatro mecanismos produzem a sobreposição, e cada um tem documentação primária:
 
-**As janelas não coincidem.** O Google Ads usa 30 dias por clique e 1 dia por visualização como padrão, ajustáveis ([Google Ads](https://support.google.com/google-ads/answer/3123169)). Na API de Insights da Meta, o valor `default` do parâmetro `action_attribution_windows` equivale a `["7d_click","1d_view"]` ([Meta](https://developers.facebook.com/docs/marketing-api/reference/ad-account/insights)). A visualização de 1 dia é o caso mais traiçoeiro: a cliente viu um anúncio no Instagram sem clicar, buscou a marca no Google no dia seguinte e comprou. A Meta conta, o Google conta, e o GA4 nunca viu a impressão.
+**As janelas não coincidem.** O Google Ads usa 30 dias por clique e 1 dia por visualização como padrão, ajustáveis ([Google Ads](https://support.google.com/google-ads/answer/3123169)). Na [API de Insights da Meta](https://precisian.io/blog/pt-BR/posts/api-do-meta-ads/), o valor `default` do parâmetro `action_attribution_windows` equivale a `["7d_click","1d_view"]` ([Meta](https://developers.facebook.com/docs/marketing-api/reference/ad-account/insights)). A visualização de 1 dia é o caso mais traiçoeiro: a cliente viu um anúncio no Instagram sem clicar, buscou a marca no Google no dia seguinte e comprou. A Meta conta, o Google conta, e o GA4 nunca viu a impressão.
 
 **O modelo do Google Ads só enxerga o Google.** O modelo baseado em dados *"é o modelo de atribuição padrão para a maioria das ações de conversão"* ([Google Ads](https://support.google.com/google-ads/answer/6259715)), e reparte o crédito entre cliques em anúncios do próprio Google. Para o Google Ads, a Meta não existe no caminho.
 

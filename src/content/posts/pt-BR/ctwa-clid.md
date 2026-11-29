@@ -96,7 +96,7 @@ Os três identificam um clique em anúncio. O que muda é por onde chegam, e iss
 
 Fontes da tabela: [webhook de mensagens](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/reference/messages/text), [fbp e fbc](https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/fbp-and-fbc) e [GCLID no Google Ads](https://support.google.com/google-ads/answer/9744275), consultadas em 23/10/2026.
 
-O `fbclid` e o `gclid` passam pelo navegador, e uma tag instalada os grava sem ninguém pensar no assunto. O `ctwa_clid` passa pelo seu servidor, uma vez, e não existe tag que o grave por você.
+O `fbclid` e o `gclid` passam pelo navegador, e uma tag instalada os grava sem ninguém pensar no assunto. O [`ttclid` do TikTok](https://precisian.io/blog/pt-BR/posts/ttclid/) segue o mesmo caminho, num cookie do seu domínio. O `ctwa_clid` passa pelo seu servidor, uma vez, e não existe tag que o grave por você.
 
 ## O que o ctwa_clid não é?
 

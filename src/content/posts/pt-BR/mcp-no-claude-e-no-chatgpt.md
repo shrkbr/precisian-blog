@@ -53,7 +53,7 @@ Três regras do ChatGPT pesam na operação. Conexão a servidor MCP próprio é
 
 Porque o servidor que você plugou entrega tabela, e o modelo escreve a definição de receita a cada conversa.
 
-O caso mais comum hoje é ligar o data warehouse. O servidor MCP remoto do BigQuery, por exemplo, expõe `execute_sql_readonly` e `execute_sql` ([Google Cloud](https://docs.cloud.google.com/bigquery/docs/reference/mcp), lido em 16/11/2026). Com SQL livre, o agente lê o esquema, decide que coluna é receita, decide se tira cancelado, frete e desconto, e responde com a segurança de quem conferiu.
+O caso mais comum hoje é ligar o data warehouse. O servidor MCP remoto do BigQuery, por exemplo, expõe `execute_sql_readonly` e `execute_sql` ([Google Cloud](https://docs.cloud.google.com/bigquery/docs/reference/mcp), lido em 16/11/2026). Com SQL livre, o agente lê o esquema, decide que coluna é receita, decide se tira cancelado, frete e desconto, e responde com a segurança de quem conferiu. Com planilha, o risco muda de lado: o [MCP oficial do Google Sheets](https://precisian.io/blog/pt-BR/posts/mcp-do-google-sheets/) lê e também escreve, com as permissões de quem conectou.
 
 Um exemplo com números redondos, sintético, para mostrar a forma do problema. A pergunta é sempre "quanto vendemos em outubro?", em três conversas novas:
 

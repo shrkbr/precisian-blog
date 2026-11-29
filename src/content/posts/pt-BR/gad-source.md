@@ -41,7 +41,7 @@ Na página sobre `session_attributes`, o Google descreve o valor como "o ID da c
 
 ## Qual a diferença entre gad_source, gclid, gbraid, wbraid e UTM?
 
-O `gclid` identifica um clique. O `gad_source` e o `gad_campaignid` identificam grupos: uma origem e uma campanha. O Google chama o `gbraid` e os parâmetros `gad_*` de "identificadores agregados" e explica que eles servem para os casos em que o Analytics "não consegue recuperar automaticamente as informações da campanha das plataformas de publicidade do Google usando o GCLID ou DCLID padrão" ([Ajuda do Google Analytics](https://support.google.com/analytics/answer/16479993)).
+O `gclid` identifica um clique. O `gad_source` e o `gad_campaignid` identificam grupos: uma origem e uma campanha. O Google chama o [`gbraid`](https://precisian.io/blog/pt-BR/posts/gbraid/) e os parâmetros `gad_*` de "identificadores agregados" e explica que eles servem para os casos em que o Analytics "não consegue recuperar automaticamente as informações da campanha das plataformas de publicidade do Google usando o GCLID ou DCLID padrão" ([Ajuda do Google Analytics](https://support.google.com/analytics/answer/16479993)).
 
 | | `gclid` | `gbraid` / `wbraid` | `gad_source` | `gad_campaignid` | UTM |
 |---|---|---|---|---|---|

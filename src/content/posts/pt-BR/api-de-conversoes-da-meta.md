@@ -18,7 +18,7 @@ A API de Conversões da Meta envia à Meta o evento que o seu servidor registrou
 
 > **API de Conversões (CAPI)** é a conexão servidor a servidor pela qual o anunciante manda à Meta os eventos que o próprio sistema registrou. Segundo a Meta, esses eventos *"são vinculados a um ID de conjunto de dados e processados como eventos enviados pelo Pixel da Meta"* ([Meta](https://developers.facebook.com/docs/marketing-api/conversions-api)).
 
-A API melhora o que entra na Meta. Não muda o que a Meta faz com isso depois. Como a entrega da Meta aprende com esse evento está em [Meta Andromeda](https://precisian.io/blog/pt-BR/posts/meta-andromeda/).
+A API melhora o que entra na Meta. Não muda o que a Meta faz com isso depois. O caminho de volta, o relatório de gasto e de conversão atribuída, sai da [API do Meta Ads](https://precisian.io/blog/pt-BR/posts/api-do-meta-ads/). Como a entrega da Meta aprende com esse evento está em [Meta Andromeda](https://precisian.io/blog/pt-BR/posts/meta-andromeda/).
 
 ## Como uma API de Conversões mal configurada aparece no relatório?
 
@@ -109,7 +109,7 @@ Na ordem em que o problema aparece.
 
 **Decida em que momento a compra acontece.** Se o Pixel dispara na criação do pedido, o servidor deve mandar o `Purchase` do mesmo momento, dentro das 48 horas, e a aprovação do pagamento vira outra coisa. Quanto mais o pagamento demora para compensar, maior a chance de a confirmação cair fora dessa janela, e o boleto é o caso típico. A Meta não decide isso por você: é uma definição de negócio, e ela precisa ser a mesma no Pixel, no servidor e no relatório que compara os dois com o ERP.
 
-**Normalize os dados de cliente antes do hash.** A documentação pede telefone com código do país e sem zeros à esquerda, e-mail em minúsculas e sem espaços, cidade em letras de `a` a `z`, sem espaço e sem pontuação, e país no código ISO de duas letras em minúsculas ([Meta, parâmetros de cliente](https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/customer-information-parameters)). No Brasil isso quer dizer `5511987654321`, `saopaulo` e `br`. Não aplique hash em IP, navegador, `fbc` e `fbp`.
+**Normalize os dados de cliente antes do hash.** A documentação pede telefone com código do país e sem zeros à esquerda, e-mail em minúsculas e sem espaços, cidade em letras de `a` a `z`, sem espaço e sem pontuação, e país no código ISO de duas letras em minúsculas ([Meta, parâmetros de cliente](https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/customer-information-parameters)). No Brasil isso quer dizer `5511987654321`, `saopaulo` e `br`. Não aplique hash em IP, navegador, `fbc` e `fbp`. O Google pede o mesmo cuidado nas [conversões otimizadas do Google Ads](https://precisian.io/blog/pt-BR/posts/conversoes-otimizadas-google-ads/): sem normalizar antes, o hash não casa com nada.
 
 **Mande perto do tempo real e filtre o lote.** A Meta recomenda enviar *"em tempo real ou em lotes próximos do tempo real"* ([Meta, boas práticas](https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices)). Se precisar de lote, tire dele qualquer evento com mais de sete dias antes de enviar, para um pedido antigo não derrubar os outros.
 

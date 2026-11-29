@@ -83,7 +83,7 @@ Then keep the bridge. Run it monthly, and the conversation changes from "these n
 
 ## Isn't the fix just better tracking?
 
-Better tracking closes the collection gap, which is the smaller half.
+Better tracking closes the collection gap, which is the smaller half. If you do audit the tag side, start with [where the GTM data layer breaks tracking](https://precisian.io/blog/en/posts/what-is-a-data-layer/).
 
 Collection losses are real. Blocked scripts, abandoned redirects and consent refusals all remove events that did happen. But those losses make analytics report **less** than the platform, in one direction, and they are bounded by your traffic.
 

@@ -66,7 +66,7 @@ Because the Data API reads the same data as the interface, under the same rules.
 
 **Sampling and approximate counts.** `runReport` can return sampled data for large reports, and active users and sessions are estimated with the HyperLogLog++ algorithm, in the interface and the API alike ([Google](https://developers.google.com/analytics/devguides/reporting/data/v1/reporting-data-expectations)). The sampling-level control exists only in `properties.reportTasks.create`, which the server doesn't expose.
 
-Add quota on top. A standard property gets 200,000 tokens per day and 40,000 per hour, and a single Google Cloud project can use at most 14,000 per hour against any one property ([Google](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/PropertyQuota)). An agent that chains dozens of reports to answer one question hits that ceiling, and the error comes back as text the model may summarize instead of showing you.
+Add quota on top. A standard property gets 200,000 tokens per day and 40,000 per hour, and a single Google Cloud project can use at most 14,000 per hour against any one property ([Google](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/PropertyQuota)). An agent that chains dozens of reports to answer one question hits that ceiling, and the error comes back as text the model may summarize instead of showing you. Search Console has caps of its own when an agent reads it, covered in [the Google Search Console MCP entry](https://precisian.io/blog/en/posts/google-search-console-mcp/).
 
 ## How do you check whether a response was thresholded, sampled or modeled?
 

@@ -85,7 +85,7 @@ Para venda que não foi no site, o campo `action_source` aceita `chat`, `phone_c
 
 ## O que o fbclid não é?
 
-Não é identificador de pessoa. Identifica um clique, e o mesmo navegador pode receber vários.
+Não é identificador de pessoa. Identifica um clique, e o mesmo navegador pode receber vários. O TikTok segue o mesmo desenho com o [`ttclid`](https://precisian.io/blog/pt-BR/posts/ttclid/), que também vira cookie do seu domínio e só volta à plataforma pela Events API.
 
 Não é UTM. Não carrega nome de campanha legível; quem resolve o clique é a Meta.
 

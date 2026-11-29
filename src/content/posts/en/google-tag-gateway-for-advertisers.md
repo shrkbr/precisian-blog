@@ -31,7 +31,7 @@ The documented mechanics:
 - The CDN adds the visitor's approximate location as headers: `X-Forwarded-CountryRegion` (an ISO 3166-2 code like `US-CA`) or the pair `X-Forwarded-Country` and `X-Forwarded-Region` ([accepted headers](https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual)).
 - Your page snippet points to the path: for `gtag.js`, the `src` attribute changes from the `googletagmanager.com` address to `/metrics/`.
 
-With Tag Manager, one path for the container covers every tag inside it, GA4 and Google Ads included. Separate containers or standalone tags each need their own path.
+With Tag Manager, one path for the container covers every tag inside it, GA4 and Google Ads included. Separate containers or standalone tags each need their own path. That same container is what community [Google Tag Manager MCP servers](https://precisian.io/blog/en/posts/google-tag-manager-mcp/) can version and publish on an AI agent's behalf.
 
 ## What symptom makes people turn on the tag gateway?
 
@@ -43,7 +43,7 @@ The quick way to separate them is to count **orders**, not revenue. Missing orde
 
 ## What does it change in measurement, mechanically?
 
-Where the script comes from and which route measurement takes. The event payload stays the same.
+Where the script comes from and which route measurement takes. The event payload stays the same. What goes into that payload starts on the page, in the dataLayer described in [what a data layer is](https://precisian.io/blog/en/posts/what-is-a-data-layer/).
 
 Google's number needs its footnote. The Google Ads Help Center says "advertisers who configured Google tag gateway for advertisers saw an 11% uplift in signals," and the footnote defines the math: Google global data, a 7-day trailing median from April 9 to 16, 2025, with uplift "based on Google tag script loads comparing tags not operating Google tag gateway for advertisers versus tags operating in Google tag gateway for advertisers" ([Google Ads announcement, May 2, 2025](https://support.google.com/google-ads/answer/16214371), read November 23, 2026).
 

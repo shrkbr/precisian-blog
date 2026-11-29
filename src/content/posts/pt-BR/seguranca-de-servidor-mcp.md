@@ -60,7 +60,7 @@ Na versão corrente, de 28/07/2026, o servidor *"DEVERIA"* informar no cabeçalh
 
 O guia de boas práticas do protocolo lista os erros mais comuns: publicar todos os escopos possíveis, usar escopo curinga ou "faz-tudo" (`*`, `all`, `full-access`) e *"tratar os escopos declarados no token como suficientes sem lógica de autorização no servidor"* ([MCP, Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices)). O modelo recomendado é progressivo: começa com leitura e só pede escopo de escrita quando uma operação privilegiada é tentada pela primeira vez.
 
-O problema prático é que os servidores de mídia herdam o escopo da API que embrulham. O Google Ads tem um escopo só, então o servidor não tem o que reduzir. A especificação nem obriga autorização, o que já foi assunto de [conectar IA aos dados sem expor a base](https://precisian.io/blog/pt-BR/posts/conectar-ia-sem-expor-a-base/); quando há autorização, o escopo disponível é o que a plataforma oferece.
+O problema prático é que os servidores de mídia herdam o escopo da API que embrulham. O Google Ads tem um escopo só, então o servidor não tem o que reduzir. No Tag Manager, o escopo OAuth se soma à permissão da conta no contêiner (Ler, Editar, Aprovar ou Publicar), como mostra o [MCP do Google Tag Manager](https://precisian.io/blog/pt-BR/posts/mcp-do-google-tag-manager/). A especificação nem obriga autorização, o que já foi assunto de [conectar IA aos dados sem expor a base](https://precisian.io/blog/pt-BR/posts/conectar-ia-sem-expor-a-base/); quando há autorização, o escopo disponível é o que a plataforma oferece.
 
 ## Como diagnosticar na sua operação?
 

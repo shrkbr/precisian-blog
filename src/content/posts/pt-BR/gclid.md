@@ -52,7 +52,7 @@ Em quatro lugares. Todos estão na documentação, e nenhum aparece como erro no
 
 ## Qual a diferença entre gclid, gbraid, wbraid e UTM?
 
-O `gbraid` e o `wbraid` existem para os cliques em iOS. A Data Manager API define o primeiro como identificador de cliques "associados a eventos de app e originados de dispositivos iOS a partir do iOS 14", e o segundo como o mesmo para eventos de web ([Data Manager API](https://developers.google.com/data-manager/api/reference/rest/v1/events/ingest), consultada em 03/11/2026).
+O `gbraid` e o `wbraid` existem para os cliques em iOS. A Data Manager API define o primeiro como identificador de cliques "associados a eventos de app e originados de dispositivos iOS a partir do iOS 14", e o segundo como o mesmo para eventos de web ([Data Manager API](https://developers.google.com/data-manager/api/reference/rest/v1/events/ingest), consultada em 03/11/2026). Outras páginas do Google descrevem o `gbraid` de outro jeito, e o [verbete do gbraid](https://precisian.io/blog/pt-BR/posts/gbraid/) mostra as duas descrições, com a fonte de cada uma.
 
 | | `gclid` | `wbraid` | `gbraid` | UTM |
 |---|---|---|---|---|

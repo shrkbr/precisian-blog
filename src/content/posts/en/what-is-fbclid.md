@@ -95,7 +95,7 @@ It isn't `_fbp`. `_fbp` identifies the browser on any visit, ad or no ad.
 
 ## When does this start to matter for a store?
 
-When a meaningful share of revenue closes away from the order confirmation page: hosted payment redirects, phone orders, invoiced B2B deals, quotes approved by email. In those cases the Pixel sees the click and never sees the sale.
+When a meaningful share of revenue closes away from the order confirmation page: hosted payment redirects, phone orders, invoiced B2B deals, quotes approved by email. In those cases the Pixel sees the click and never sees the sale. TikTok's click ID runs the same course, from the URL to a cookie on your domain, as laid out in [what ttclid is](https://precisian.io/blog/en/posts/what-is-ttclid/).
 
 The fix is a data-modeling one. `fbc` needs to be a column on the order record, in its original casing, captured on the landing page and carried through to the order system. At Precisian, that data sits in a per-client isolated lake on our infrastructure, and the rule for which click gets the sale becomes a versioned definition in the semantic layer instead of logic buried in an automation.
 

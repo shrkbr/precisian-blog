@@ -71,7 +71,7 @@ Three of the four MCP servers in the table can also change campaigns. With write
 
 ## When should you **not** choose Precisian?
 
-**A small team that only wants the weekly report in Sheets or Looker Studio.** If the question is "how much did we spend and how many clicks did each campaign get," and the reader is a person who knows the platforms, a connector is the right tool. Windsor.ai Basic is $19 a month billed annually and Supermetrics Starter is $39 ([Windsor.ai](https://windsor.ai/pricing/); [Supermetrics](https://supermetrics.com/pricing)). No managed platform competes with that, and none should try.
+**A small team that only wants the weekly report in Sheets or Looker Studio.** If the question is "how much did we spend and how many clicks did each campaign get," and the reader is a person who knows the platforms, a connector is the right tool. Windsor.ai Basic is $19 a month billed annually and Supermetrics Starter is $39 ([Windsor.ai](https://windsor.ai/pricing/); [Supermetrics](https://supermetrics.com/pricing)). No managed platform competes with that, and none should try. If an AI agent will read that sheet directly, check [what the Google Sheets MCP server can edit](https://precisian.io/blog/en/posts/google-sheets-mcp/) before connecting it.
 
 **A single-source business.** A store that sells only on its own site and advertises only on Google has nothing to reconcile. Native reporting is enough.
 
@@ -91,7 +91,7 @@ Three of the four MCP servers in the table can also change campaigns. With write
 
 ## What does this article not cover?
 
-It doesn't compare connector quality source by source; that depends on your accounts and changes with every API version. It gives no Enterprise pricing for any of the four, because none publishes it. I didn't test MCP latency or rate limits. And Windsor.ai's prices are rendered by JavaScript on its [pricing page](https://windsor.ai/pricing/); I checked them on the rendered page and in the same page's FAQ on October 14, 2026, but they change without notice, so verify before you sign.
+It doesn't compare connector quality source by source; that depends on your accounts and changes with every API version. For one source in depth, see [what the LinkedIn Ads API returns](https://precisian.io/blog/en/posts/linkedin-ads-api/). It gives no Enterprise pricing for any of the four, because none publishes it. I didn't test MCP latency or rate limits. And Windsor.ai's prices are rendered by JavaScript on its [pricing page](https://windsor.ai/pricing/); I checked them on the rendered page and in the same page's FAQ on October 14, 2026, but they change without notice, so verify before you sign.
 
 ---
 

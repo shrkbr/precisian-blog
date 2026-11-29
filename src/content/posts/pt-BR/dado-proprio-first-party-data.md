@@ -81,7 +81,7 @@ Cada um desses mecanismos tira um pedaço do que a plataforma vê. O pedido no s
 
 Fora da plataforma que o usa para vender mídia para você, sob uma retenção decidida por você, e junto do pedido.
 
-**Fora da plataforma de mídia.** O Google Ads e a Meta precisam do seu dado para otimizar campanha, e faz sentido enviá-lo. Mas a cópia de referência não pode ser a que mora lá, porque lá ela é misturada a modelo e obedece à retenção e ao formato de quem a recebe.
+**Fora da plataforma de mídia.** O Google Ads e a Meta precisam do seu dado para otimizar campanha, e faz sentido enviá-lo. No Google Ads, esse envio são as [conversões otimizadas](https://precisian.io/blog/pt-BR/posts/conversoes-otimizadas-google-ads/), com e-mail e telefone em hash SHA-256. Mas a cópia de referência não pode ser a que mora lá, porque lá ela é misturada a modelo e obedece à retenção e ao formato de quem a recebe.
 
 **Com retenção decidida por você.** Se a sua comparação anual depende de uma configuração de 14 meses de outra empresa, o horizonte da sua análise não é seu.
 

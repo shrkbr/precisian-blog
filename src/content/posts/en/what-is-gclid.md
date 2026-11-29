@@ -52,7 +52,7 @@ In four places. All of them are in the docs, and none shows up as an error in th
 
 ## How is gclid different from gbraid, wbraid and UTMs?
 
-`gbraid` and `wbraid` exist for iOS clicks. The Data Manager API defines `gbraid` as the identifier "for clicks associated with app events and originating from iOS devices starting with iOS14," and `wbraid` as the same for web events ([Data Manager API](https://developers.google.com/data-manager/api/reference/rest/v1/events/ingest), accessed November 3, 2026).
+`gbraid` and `wbraid` exist for iOS clicks. The Data Manager API defines `gbraid` as the identifier "for clicks associated with app events and originating from iOS devices starting with iOS14," and `wbraid` as the same for web events ([Data Manager API](https://developers.google.com/data-manager/api/reference/rest/v1/events/ingest), accessed November 3, 2026). The entry on [what gbraid is](https://precisian.io/blog/en/posts/what-is-gbraid/) explains why it measures a campaign rather than a person.
 
 | | `gclid` | `wbraid` | `gbraid` | UTM |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ The fields, as the [Google Ads API docs](https://developers.google.com/google-ad
 
 In the Data Manager API, the route since June 15, 2026, the same identifiers sit in the `AdIdentifiers` object, sent with a `POST` to `https://datamanager.googleapis.com/v1/events:ingest` ([Data Manager API](https://developers.google.com/data-manager/api/reference/rest/v1/events/ingest)).
 
-Google recommends starting with **enhanced conversions for leads**, which add a SHA-256-hashed email or phone number to the `gclid` and match it against signed-in Google Accounts ([Google Ads Help](https://support.google.com/google-ads/answer/2998031)). The API docs say conversions with only user-provided data and no `gclid` "are still useful." That's the patch for sales where the ID got lost, as long as the customer left an email or phone number.
+Google recommends starting with **enhanced conversions for leads**, which add a SHA-256-hashed email or phone number to the `gclid` and match it against signed-in Google Accounts ([Google Ads Help](https://support.google.com/google-ads/answer/2998031)). The API docs say conversions with only user-provided data and no `gclid` "are still useful." That's the patch for sales where the ID got lost, as long as the customer left an email or phone number. Why a hash sent without normalizing that email or phone first matches no one is covered in [enhanced conversions in Google Ads](https://precisian.io/blog/en/posts/enhanced-conversions/).
 
 ## What is gclid not?
 

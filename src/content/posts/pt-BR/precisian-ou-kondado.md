@@ -92,7 +92,7 @@ Em dois critérios: C2 e C5. Em C3 as duas empatam. Em C4 a distância é menor 
 
 **Você quer o dado no seu próprio banco.** Com destino próprio, a Kondado escreve na sua nuvem e o dado fica lá se você cancelar. A Precisian isola o lake de cada cliente, mas na infraestrutura dela.
 
-**Sua mídia passa por Pinterest, Microsoft Ads, Criteo ou LinkedIn.** Estão no catálogo da Kondado; na Precisian, entram como conexão adicional.
+**Sua mídia passa por Pinterest, Microsoft Ads, Criteo ou LinkedIn.** Estão no catálogo da Kondado; na Precisian, entram como conexão adicional. O que a [API do LinkedIn Ads](https://precisian.io/blog/pt-BR/posts/api-do-linkedin-ads/) entrega de custo, conversão e lead está num verbete à parte.
 
 ## O que recomendar, por perfil?
 

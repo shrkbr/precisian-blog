@@ -41,7 +41,7 @@ On the `session_attributes` page, Google describes the value as "the valid Googl
 
 ## How is gad_source different from gclid, gbraid, wbraid and UTMs?
 
-`gclid` identifies one click. `gad_source` and `gad_campaignid` identify groups: a source and a campaign. Google calls GBRAID and the `gad_*` parameters "aggregate identifiers" and says they help in cases where Analytics "can't automatically retrieve campaign information from Google advertising platforms using the standard GCLID or DCLID" ([Analytics Help](https://support.google.com/analytics/answer/16479993)).
+`gclid` identifies one click. `gad_source` and `gad_campaignid` identify groups: a source and a campaign. Google calls GBRAID and the `gad_*` parameters "aggregate identifiers" and says they help in cases where Analytics "can't automatically retrieve campaign information from Google advertising platforms using the standard GCLID or DCLID" ([Analytics Help](https://support.google.com/analytics/answer/16479993)). The iOS identifier gets its own entry in [what gbraid is](https://precisian.io/blog/en/posts/what-is-gbraid/), including how it differs from `wbraid`.
 
 | | `gclid` | `gbraid` / `wbraid` | `gad_source` | `gad_campaignid` | UTM |
 |---|---|---|---|---|---|
