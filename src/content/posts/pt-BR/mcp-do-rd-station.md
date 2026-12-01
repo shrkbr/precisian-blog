@@ -117,4 +117,6 @@ Não cobre servidores MCP de terceiros para o RD Station, que existem e têm esc
 
 ---
 
+Para instituição de ensino que capta pelo RD Station, a distância entre a negociação ganha no CRM e a matrícula paga está no [panorama de dados na educação](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-educacao/).
+
 Se o agente do seu time já responde "quanto vendemos" lendo o CRM, o primeiro passo é medir, mês a mês, a distância entre as negociações ganhas e o que o ERP faturou. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-rd-station&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

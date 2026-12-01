@@ -138,4 +138,6 @@ Não traz percentual médio de ganho. Nas páginas da Central de Ajuda que li, o
 
 Não cobre o passo a passo de tela de cada método, a Segmentação por lista de clientes nem a coleta de dado fornecido pelo usuário no GA4, que têm páginas próprias na Central de Ajuda.
 
+Em SaaS B2B, onde o lead vira contrato meses depois do clique, o que essa conversão consegue e não consegue carregar está no [panorama de dados em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
+
 Se a sua conta mostra cobertura alta e correspondência baixa, o primeiro passo é gerar o hash de um cadastro de teste no seu sistema e comparar com o que a tag envia. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=conversoes-otimizadas-google-ads&utm_content=texto), sem compromisso de contrato.

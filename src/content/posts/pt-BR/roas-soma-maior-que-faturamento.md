@@ -115,4 +115,6 @@ Não diz quanto o seu ROAS declarado passa da sua receita, porque nenhuma fonte 
 
 Três números foram deixados de fora de propósito. Uma redução de retorno muito repetida atribuída ao estudo do eBay, que não aparece no material da universidade e que não consegui confirmar no artigo. A mediana de testes geográficos de um fornecedor, publicada sem metodologia. E um percentual atribuído ao estudo dos 663 experimentos que se revelou **inventado por um extrator automático** lendo o PDF, lembrete útil de que número com citação colada não é número conferido.
 
+Esse é um dos problemas de dado do e-commerce; os outros, com os números públicos do setor, estão no [panorama de dados no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
+
 Se as suas plataformas declaram mais receita do que o ERP fechou, o primeiro passo é parar de somá-las. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=roas-soma-maior-que-faturamento&utm_content=texto), sem compromisso de contrato.
