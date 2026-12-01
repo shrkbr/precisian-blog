@@ -130,4 +130,6 @@ Quando a Precisian não é a resposta: se o LinkedIn é seu único canal pago e 
 
 **A Conversions API do LinkedIn**, que envia conversão do servidor para o LinkedIn. **A Community Management API**, da página orgânica. **Matched Audiences**, de público. E nenhum dado de perfil pessoal.
 
+Para quem vende software B2B, o lugar do LinkedIn ao lado do CRM e do billing, e por que o contrato fecha fora da janela da campanha, está no [panorama de dados em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
+
 Se a soma das suas campanhas no LinkedIn passa do total da conta, o primeiro passo é ler o `attributionType` de cada regra de conversão e comparar o pivô `ACCOUNT` com a soma do pivô `CAMPAIGN` no mesmo período. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-linkedin-ads&utm_content=texto), sem compromisso de contrato.

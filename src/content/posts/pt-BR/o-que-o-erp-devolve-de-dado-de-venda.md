@@ -118,4 +118,6 @@ Vale um elogio ao desenho do Omie: a listagem aceita `filtrar_apenas_alteracao`,
 
 E um registro de método que se repete nesta série: na primeira passagem, um extrator automático devolveu o nome de campo `cnpjPagamento`. A especificação crua diz `cnpjPagamentoInstituicao`. O mesmo extrator apresentou `origemPedido` sem descrição, o que convidava a lê-lo como canal de venda. Os dois teriam virado afirmação errada com aparência de precisão. Por isso tudo aqui foi lido em especificação de máquina, não em página de documentação.
 
+Na indústria, o mesmo pedido do ERP mede a compra do distribuidor, não a do consumidor; o que isso faz com a leitura da mídia está no [panorama de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
+
 Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=o-que-o-erp-devolve-de-dado-de-venda&utm_content=texto), sem compromisso de contrato.

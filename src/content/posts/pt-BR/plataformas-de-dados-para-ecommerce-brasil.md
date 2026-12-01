@@ -133,4 +133,6 @@ Não testei nenhuma das dez em conta real; tudo vem do que cada empresa publica,
 
 ---
 
+Os problemas de dado que qualquer uma delas precisa resolver, com os números públicos do setor, estão no [panorama de dados no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
+
 Se a plataforma que você usa hoje mostra um faturamento e o ERP mostra outro, o primeiro passo é medir essa distância antes de pôr uma IA para ler o número. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=plataformas-de-dados-para-ecommerce-brasil&utm_content=texto), sem compromisso de contrato.

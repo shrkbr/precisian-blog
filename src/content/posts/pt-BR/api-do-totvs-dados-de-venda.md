@@ -137,4 +137,6 @@ Quando a Precisian não é a resposta: se o Protheus é a única fonte e o relat
 
 Registro de método: as páginas foram lidas com `curl` na TDN. Uma página nova da API de varejo, "Documentação da API de consulta de pedidos de venda do varejo: RetailSalesOrders", aparece na busca com rótulos das versões 12.1.2610 e 12.1.2710, mas também sem versão publicada. Usei a de 2019.
 
+Para a indústria que vende por distribuidor, o pedido do ERP é sell-in, e a diferença para a demanda do consumidor está no [panorama de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
+
 Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-totvs-dados-de-venda&utm_content=texto), sem compromisso de contrato.
