@@ -1,20 +1,21 @@
 ---
 title: "Indústria brasileira em números: os indicadores públicos que o comercial deveria acompanhar"
-description: "Produção física do IBGE, Sondagem Industrial e ICEI da CNI: o que cada um mede, o que antecipa e o que mostraram na divulgação de novembro de 2026."
+description: "Produção física do IBGE, Sondagem Industrial e ICEI da CNI: o que cada um mede, o que antecipa e o que mostraram nas divulgações mais recentes."
 slug: "industria-brasileira-em-numeros"
 lang: "pt-BR"
 translationKey: "industria-brasileira-em-numeros"
 publishedAt: 2026-12-01
+updatedAt: 2026-12-04
 tags: ["segmento-industria", "erp", "data-lake", "integracao"]
 draft: false
-llmSummary: "Na divulgação de novembro de 2026, a produção industrial caiu 0,8% em setembro (IBGE, PIM-PF), a expectativa de demanda da Sondagem Industrial caiu a 47,3 pontos, abaixo de 50 pela primeira vez desde junho de 2020, e o ICEI marcou 40,2, menor nível desde maio de 2020 (CNI)."
-citations: ["https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48467-producao-industrial-recua-0-8-em-setembro.html", "https://www.ibge.gov.br/estatisticas/economicas/industria/9294-pesquisa-industrial-mensal-producao-fisica-brasil.html", "https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf", "https://www.portaldaindustria.com.br/estatisticas/sondagem-industrial/", "https://static.portaldaindustria.com.br/media/filer_public/68/8d/688d71a5-cee3-4d90-98f1-af338a3ec939/indicedeconfiancadoempresarioindustrial_novembro2026.pdf", "https://www.portaldaindustria.com.br/estatisticas/icei-indice-de-confianca-do-empresario-industrial/", "https://static.portaldaindustria.com.br/media/filer_public/f6/96/f696c4be-4cf8-469e-9887-d0c77de860d0/icei_indicedeconfiancadoempresarioindustrial_metodologia_versao34_2022.pdf", "https://servicodados.ibge.gov.br/api/v3/calendario/"]
+llmSummary: "A produção industrial recuou 0,2% em outubro de 2026 e 2,8% contra outubro de 2025 (IBGE, PIM-PF, 03/12/2026); em novembro, a expectativa de demanda da Sondagem Industrial caiu a 47,3 pontos, abaixo de 50 pela 1ª vez desde jun/2020, e o ICEI marcou 40,2, menor nível desde maio de 2020 (CNI)."
+citations: ["https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html", "https://www.ibge.gov.br/estatisticas/economicas/industria/9294-pesquisa-industrial-mensal-producao-fisica-brasil.html", "https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf", "https://www.portaldaindustria.com.br/estatisticas/sondagem-industrial/", "https://static.portaldaindustria.com.br/media/filer_public/68/8d/688d71a5-cee3-4d90-98f1-af338a3ec939/indicedeconfiancadoempresarioindustrial_novembro2026.pdf", "https://www.portaldaindustria.com.br/estatisticas/icei-indice-de-confianca-do-empresario-industrial/", "https://static.portaldaindustria.com.br/media/filer_public/f6/96/f696c4be-4cf8-469e-9887-d0c77de860d0/icei_indicedeconfiancadoempresarioindustrial_metodologia_versao34_2022.pdf", "https://servicodados.ibge.gov.br/api/v3/calendario/"]
 about: ["https://pt.wikipedia.org/wiki/Instituto_Brasileiro_de_Geografia_e_Estat%C3%ADstica", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 6
 cta: newsletter
 ---
-O comercial da indústria tem três indicadores públicos mensais para separar o que é mercado do que é desempenho próprio: a produção física do IBGE (PIM-PF), a Sondagem Industrial e o ICEI, os dois da CNI. Na divulgação de novembro de 2026, os três apontam para baixo: a produção recuou 0,8% em setembro ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48467-producao-industrial-recua-0-8-em-setembro.html)), a expectativa de demanda caiu a 47,3 pontos ([CNI, Sondagem Industrial](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf)) e o ICEI marcou 40,2 ([CNI, ICEI](https://static.portaldaindustria.com.br/media/filer_public/68/8d/688d71a5-cee3-4d90-98f1-af338a3ec939/indicedeconfiancadoempresarioindustrial_novembro2026.pdf)). Parecem dado de economista. São a régua para ler o pedido da própria empresa.
+O comercial da indústria tem três indicadores públicos mensais para separar o que é mercado do que é desempenho próprio: a produção física do IBGE (PIM-PF), a Sondagem Industrial e o ICEI, os dois da CNI. Nas divulgações mais recentes, os três apontam para baixo: a produção recuou 0,2% em outubro, e 2,8% contra outubro de 2025 ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html)), a expectativa de demanda caiu a 47,3 pontos ([CNI, Sondagem Industrial](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf)) e o ICEI marcou 40,2 ([CNI, ICEI](https://static.portaldaindustria.com.br/media/filer_public/68/8d/688d71a5-cee3-4d90-98f1-af338a3ec939/indicedeconfiancadoempresarioindustrial_novembro2026.pdf)). Parecem dado de economista. São a régua para ler o pedido da própria empresa.
 
 > **Índice de difusão**: é o formato da Sondagem Industrial e do ICEI. Vai de 0 a 100, e 50 é a linha divisória: acima dela, predominam as empresas que relatam alta ou confiança; abaixo, as que relatam queda ou falta de confiança. Nas palavras da CNI, "quanto mais distante dos 50 pontos, maior e mais disseminada é a variação esperada" ([CNI, Sondagem Industrial de outubro de 2026](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf), lida em 01/12/2026).
 
@@ -24,33 +25,33 @@ Três séries mensais cobrem o que o comercial precisa: quanto se produziu, como
 
 | Indicador | Publicador | O que mede | Base | Último dado (divulgação) | Próxima divulgação |
 |---|---|---|---|---|---|
-| PIM-PF Brasil | IBGE | Produção física das indústrias extrativa e de transformação | 789 produtos pesquisados | Setembro de 2026 (05/11/2026) | 03/12/2026, dado de outubro |
+| PIM-PF Brasil | IBGE | Produção física das indústrias extrativa e de transformação | 789 produtos pesquisados | Outubro de 2026 (03/12/2026) | 07/01/2027, dado de novembro |
 | Sondagem Industrial | CNI | Produção, emprego, capacidade usada e estoques no mês; expectativas para seis meses | 1.344 empresas, coleta de 3 a 12/11/2026 | Outubro de 2026, expectativas de novembro (24/11/2026) | 16/12 |
 | ICEI | CNI | Confiança do empresário: condições atuais e expectativas | 1.104 empresas, coleta de 3 a 9/11/2026 | Novembro de 2026 (13/11/2026) | 11/12 |
 
-Fontes: [IBGE, release da PIM-PF](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48467-producao-industrial-recua-0-8-em-setembro.html) e [calendário do IBGE](https://servicodados.ibge.gov.br/api/v3/calendario/); [CNI, Sondagem Industrial de outubro de 2026](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf) e [página da Sondagem](https://www.portaldaindustria.com.br/estatisticas/sondagem-industrial/); [CNI, ICEI de novembro de 2026](https://static.portaldaindustria.com.br/media/filer_public/68/8d/688d71a5-cee3-4d90-98f1-af338a3ec939/indicedeconfiancadoempresarioindustrial_novembro2026.pdf) e [página do ICEI](https://www.portaldaindustria.com.br/estatisticas/icei-indice-de-confianca-do-empresario-industrial/). Todas lidas em 01/12/2026.
+Fontes: [IBGE, release da PIM-PF](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html) e [calendário do IBGE](https://servicodados.ibge.gov.br/api/v3/calendario/); [CNI, Sondagem Industrial de outubro de 2026](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf) e [página da Sondagem](https://www.portaldaindustria.com.br/estatisticas/sondagem-industrial/); [CNI, ICEI de novembro de 2026](https://static.portaldaindustria.com.br/media/filer_public/68/8d/688d71a5-cee3-4d90-98f1-af338a3ec939/indicedeconfiancadoempresarioindustrial_novembro2026.pdf) e [página do ICEI](https://www.portaldaindustria.com.br/estatisticas/icei-indice-de-confianca-do-empresario-industrial/). CNI lida em 01/12/2026; IBGE, em 04/12/2026.
 
-Os números deste texto são os da divulgação de novembro de 2026. A PIM-PF de outubro sai em 03/12/2026 e muda a primeira linha da próxima tabela.
+A produção física é a da divulgação de 03/12/2026 (dado de outubro); Sondagem e ICEI são os de novembro de 2026.
 
-## O que a produção física do IBGE mostrou na divulgação de novembro?
+## O que a produção física do IBGE mostrou em outubro?
 
 A PIM-PF produz, segundo o IBGE, "indicadores de curto prazo desde a década de 1970 relativos ao comportamento do produto real das indústrias extrativa e de transformação" ([IBGE, página da pesquisa](https://www.ibge.gov.br/estatisticas/economicas/industria/9294-pesquisa-industrial-mensal-producao-fisica-brasil.html)). Mede volume produzido, não faturamento.
 
 | Recorte (indústria geral) | Variação |
 |---|---|
-| Setembro de 2026 contra agosto de 2026, com ajuste sazonal | −0,8% |
-| Setembro de 2026 contra setembro de 2025 | −2,5% |
-| Acumulado de janeiro a setembro de 2026 | 0,4% |
-| Acumulado em 12 meses | 0,2% |
-| Perda acumulada desde maio de 2026 | −4,1% |
-| Bens de capital, setembro contra agosto | −1,9% |
-| Bens de capital, contra setembro de 2025 | −4,9% |
-| Bens de consumo semi e não duráveis, setembro contra agosto | −1,2% |
-| Bens de consumo semi e não duráveis, contra setembro de 2025 | −6,3% |
+| Outubro de 2026 contra setembro de 2026, com ajuste sazonal | −0,2% |
+| Outubro de 2026 contra outubro de 2025 | −2,8% |
+| Acumulado de janeiro a outubro de 2026 | 0,1% |
+| Acumulado em 12 meses | −0,1% |
+| Perda acumulada desde maio de 2026 | −4,5% |
+| Bens de capital, outubro contra setembro | −0,8% |
+| Bens de capital, contra outubro de 2025 | −8,1% |
+| Bens de consumo semi e não duráveis, outubro contra setembro | 0,4% |
+| Bens de consumo semi e não duráveis, contra outubro de 2025 | −6,6% |
 
-Fonte: [IBGE, "Produção industrial recua -0,8% em setembro", 05/11/2026](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48467-producao-industrial-recua-0-8-em-setembro.html).
+Fonte: [IBGE, "Produção industrial varia -0,2% em outubro", 03/12/2026](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html).
 
-O release traz dois detalhes. Na comparação com setembro de 2025, a queda atingiu 59,3% dos 789 produtos pesquisados. E setembro de 2026 teve 21 dias úteis, um a menos que o mesmo mês do ano anterior ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48467-producao-industrial-recua-0-8-em-setembro.html)). Quem compara o próprio pedido de setembro com o do ano anterior precisa da mesma correção.
+O release traz três detalhes. Na comparação com outubro de 2025, a queda atingiu 64,9% dos 789 produtos pesquisados. Outubro de 2026 teve 21 dias úteis, dois a menos que o mesmo mês do ano anterior. E o interanual de setembro aparece agora como −2,6%, não os −2,5% da divulgação anterior ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html)). Quem compara o próprio pedido de outubro com o do ano anterior precisa da mesma correção, e quem guardou o número de setembro precisa saber que a série é revista.
 
 ## O que a Sondagem Industrial e o ICEI mostraram?
 
@@ -103,7 +104,7 @@ A CNI documenta o papel do ICEI na metodologia: ele "é um indicador antecedente
 
 O uso prático é a comparação. Três perguntas que a diretoria comercial pode fazer todo mês:
 
-- **O meu pedido caiu mais ou menos que o setor?** Compare a variação do seu faturamento em volume com a da PIM-PF da sua atividade, na mesma comparação (mês contra mesmo mês do ano anterior) e com o mesmo ajuste de dias úteis. Num exemplo sintético, se o seu caiu 6% contra setembro do ano anterior e a indústria geral caiu 2,5% ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48467-producao-industrial-recua-0-8-em-setembro.html)), a maior parte da diferença é sua, não do mercado.
+- **O meu pedido caiu mais ou menos que o setor?** Compare a variação do seu faturamento em volume com a da PIM-PF da sua atividade, na mesma comparação (mês contra mesmo mês do ano anterior) e com o mesmo ajuste de dias úteis. Num exemplo sintético, se o seu caiu 6% contra setembro do ano anterior e a indústria geral caiu 2,5% ([IBGE](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html)), a maior parte da diferença é sua, não do mercado.
 - **O canal está comprando acima do que vende?** Com o índice de estoque da CNI acima de 50 ([Sondagem de outubro de 2026](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf)), olhe o sell-in dos últimos meses contra o sell-out que os distribuidores reportam. Pedido estável com sell-out caindo é estoque empurrado.
 - **A meta do semestre está acima do que o setor espera?** Com a expectativa de demanda a 47,3 ([CNI](https://static.portaldaindustria.com.br/media/filer_public/24/fe/24fe3e47-dc12-4b0b-8a4b-142559def6ee/sondagemindustrial_outubro2026.pdf)), uma meta de crescimento precisa de um motivo próprio escrito, não de um percentual herdado do ano anterior.
 
@@ -115,7 +116,7 @@ Faturamento e pedido do SAP, mídia de LinkedIn, Google e Meta e os dados públi
 
 ## O que este artigo não cobre?
 
-**Os números depois de 03/12/2026.** Este texto usa a divulgação de novembro de 2026. A PIM-PF de outubro sai em 03/12, o ICEI de dezembro em 11/12 e a Sondagem seguinte em 16/12 ([IBGE](https://servicodados.ibge.gov.br/api/v3/calendario/); [CNI](https://www.portaldaindustria.com.br/estatisticas/sondagem-industrial/)).
+**Os números depois desta atualização.** A produção física é a de outubro (divulgada em 03/12/2026); Sondagem e ICEI são os de novembro. O ICEI de dezembro sai em 11/12, a Sondagem seguinte em 16/12 e a PIM-PF de novembro em 07/01/2027 ([IBGE](https://servicodados.ibge.gov.br/api/v3/calendario/); [CNI](https://www.portaldaindustria.com.br/estatisticas/sondagem-industrial/)).
 
 **Recortes regionais e por atividade.** O IBGE publica a PIM-PF por atividade e por região; a escolha do recorte depende do que a empresa fabrica, e não cabe numa tabela geral.
 
