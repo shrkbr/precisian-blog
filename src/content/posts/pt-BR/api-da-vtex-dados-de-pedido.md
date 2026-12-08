@@ -141,4 +141,6 @@ Os servidores MCP oficiais da VTEX, que não leem pedido, estão em [Existe MCP 
 
 ---
 
+Na Shopify, a mesma pergunta tem outra armadilha, o limite de 60 dias de pedido: [API da Shopify](https://precisian.io/blog/pt-BR/posts/api-da-shopify-dados-de-pedido/).
+
 Se o faturamento que sai da sua API da VTEX muda conforme o dia da extração, o primeiro passo é separar quanto da diferença vem de data e quanto vem de status. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-da-vtex-dados-de-pedido&utm_content=texto), sem compromisso de contrato.

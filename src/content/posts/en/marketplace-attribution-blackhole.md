@@ -127,4 +127,6 @@ And it makes no claim about what marketplaces intend. The schema is a fact. The 
 
 ---
 
+On Amazon, the sale an ad claims comes from its own API, covered in [Amazon Ads API](https://precisian.io/blog/en/posts/amazon-ads-api/).
+
 If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=marketplace-attribution-blackhole&utm_content=texto), with no contract commitment.

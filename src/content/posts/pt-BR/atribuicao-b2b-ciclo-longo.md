@@ -115,4 +115,6 @@ Mídia (Google Ads, Meta, LinkedIn), analytics e CRM entram no lake isolado por 
 
 Não traz duração mediana de ciclo de venda B2B: o número que circula vem de relatório fechado e não confirmamos na fonte primária, por isso o exemplo usa um ciclo sintético. Não compara modelos de atribuição multitoque nem mede incrementalidade, que exigem experimento. E não detalha a configuração de janela tela a tela em cada plataforma, que muda com frequência; as páginas citadas foram lidas em 01/12/2026.
 
+Quando a oportunidade mora no Salesforce, o que a IA consegue ler dela, e com qual permissão, está em [MCP do Salesforce](https://precisian.io/blog/pt-BR/posts/mcp-do-salesforce/).
+
 Se os contratos da sua empresa fecham meses depois do primeiro clique, o primeiro passo é rodar a consulta acima e saber que fração deles cabe em alguma janela. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=atribuicao-b2b-ciclo-longo&utm_content=texto), sem compromisso de contrato.

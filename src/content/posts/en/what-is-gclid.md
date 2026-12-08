@@ -105,4 +105,6 @@ It doesn't confirm whether Safari strips `gclid` specifically. WebKit describes 
 
 It doesn't cover app campaigns, which Google says "don't respect auto-tagging features," or Campaign Manager's `dclid`.
 
+Microsoft Advertising has its own click ID with different storage rules: [What is msclkid?](https://precisian.io/blog/en/posts/what-is-msclkid/).
+
 If you buy Google Ads and a share of your sales closes by phone, invoice or hosted checkout, the first step is to check whether the `gclid` reaches the order record or dies in the browser cookie. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-gclid&utm_content=texto).

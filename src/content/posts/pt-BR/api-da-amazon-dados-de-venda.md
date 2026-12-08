@@ -137,4 +137,6 @@ Quando a Precisian não é a resposta: se você vende só na Amazon e o repasse 
 
 **Não cobre o lado do fornecedor (Vendor Central).** As APIs de fornecedor são outras.
 
+O lado da mídia é outra API, com venda atribuída que não é o pedido daqui: [API do Amazon Ads](https://precisian.io/blog/pt-BR/posts/api-do-amazon-ads/).
+
 Se o faturamento da Amazon na sua planilha não fecha com o depósito, o primeiro passo é medir a distância entre o `grandTotal` dos pedidos e o total de transações `RELEASED` do mesmo período. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-da-amazon-dados-de-venda&utm_content=texto), sem compromisso de contrato.

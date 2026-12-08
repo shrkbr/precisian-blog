@@ -133,4 +133,6 @@ Não é tutorial de instalação; o passo a passo está no [README](https://gith
 
 ---
 
+O que está por baixo do servidor, com cotas, limiar e linha (other), está em [API do Google Analytics](https://precisian.io/blog/pt-BR/posts/api-do-google-analytics/).
+
 Se o assistente ligado ao GA4 responde "vendas" e o número não fecha com a VTEX, o primeiro passo é medir a diferença entre a receita do GA4 e o pedido faturado, mês a mês, com marketplace e WhatsApp na conta. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-google-analytics&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

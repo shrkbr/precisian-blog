@@ -133,4 +133,6 @@ It isn't an installation guide; the steps live in the [README](https://github.co
 
 ---
 
+What sits underneath the server, quotas, thresholds and the (other) row, is in [GA4 Data API](https://precisian.io/blog/en/posts/ga4-data-api/).
+
 If the assistant connected to GA4 answers "sales" and the number doesn't tie to Shopify, the first step is measuring the gap between GA4 revenue and recognized revenue, month by month, with Amazon and wholesale in the count. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-analytics-mcp-limits&utm_content=texto) over an isolated lake, with no contract commitment.

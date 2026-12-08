@@ -120,4 +120,6 @@ It doesn't confirm whether Safari or Brave strip `ttclid`. Testing takes two min
 
 It doesn't cover app events, which are allowlist-only in Events API 2.0, or attribution window settings in Ads Manager.
 
+What TikTok returns on spend and conversions is in [TikTok Ads API](https://precisian.io/blog/en/posts/tiktok-ads-api/).
+
 If you buy TikTok ads and a share of your sales closes through a hosted checkout, a phone call or an invoice, the first step is to check whether `ttclid` reaches the order record intact or dies in the in-app browser's cookie. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-ttclid&utm_content=texto).

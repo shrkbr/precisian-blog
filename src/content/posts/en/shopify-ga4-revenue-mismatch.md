@@ -117,4 +117,6 @@ And it names no third-party reconciliation tool. The gap described here is defin
 
 ---
 
+If your GA4 numbers come from the API, the response warnings that move them are in [GA4 Data API](https://precisian.io/blog/en/posts/ga4-data-api/).
+
 If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=shopify-ga4-revenue-mismatch&utm_content=texto), with no contract commitment.

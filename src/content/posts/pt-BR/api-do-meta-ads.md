@@ -148,4 +148,6 @@ Quando a Precisian não é a resposta: se você anuncia só na Meta, lê o Geren
 
 **Não cobre o envio de evento.** A API de Conversões é o caminho de ida e tem regras próprias de deduplicação.
 
+O alcance e o engajamento orgânico ficam em outra API, com outras regras: o que ela devolve está em [API do Instagram](https://precisian.io/blog/pt-BR/posts/api-do-instagram/). A mesma pergunta para o TikTok, com janela e métricas próprias, está em [API do TikTok Ads](https://precisian.io/blog/pt-BR/posts/api-do-tiktok-ads/).
+
 Se o número da sua extração da Meta não bate com o Gerenciador, o primeiro passo é rodar a mesma consulta duas vezes, com e sem `use_unified_attribution_setting=true`, e medir a distância. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-meta-ads&utm_content=texto), sem compromisso de contrato.

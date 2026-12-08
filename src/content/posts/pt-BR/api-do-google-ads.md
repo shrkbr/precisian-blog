@@ -148,4 +148,6 @@ Quando a Precisian não é a resposta: se você só compra Google Ads, vende só
 
 **Bibliotecas e instalação.** O passo a passo por linguagem muda a cada versão e está nas bibliotecas oficiais.
 
+A mesma leitura para o Pinterest, em que o gasto vem na moeda da conta, está em [API do Pinterest](https://precisian.io/blog/pt-BR/posts/api-do-pinterest-ads/).
+
 Se a receita que a API atribui ao Google Ads não fecha com o pedido faturado, o primeiro passo é medir a distância entre `conversions_value_by_conversion_date` e o ERP no mesmo mês, no mesmo fuso. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-google-ads&utm_content=texto), sem compromisso de contrato.

@@ -133,4 +133,6 @@ When Precisian is the wrong answer: if you sell only on Amazon and the disbursem
 
 **Vendor Central.** Vendor APIs are a separate set.
 
+Ad spend and attributed sales live in a separate API: [Amazon Ads API](https://precisian.io/blog/en/posts/amazon-ads-api/).
+
 If your Amazon revenue in the spreadsheet doesn't match the deposit, the first step is to measure the distance between order `grandTotal` and the sum of `RELEASED` transactions for the same period. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=amazon-sp-api-sales-data&utm_content=texto), with no contract commitment.

@@ -146,4 +146,6 @@ Quando a Precisian não é a resposta: se você vende só na Nuvemshop, o mês f
 
 Registro de método: li as páginas em pt-BR do portal nuvemshop.dev com `curl`, em 16 de novembro de 2026. O portal antigo, tiendanube.github.io, avisa que mudou de endereço. As datas citadas são as que cada página exibe no rodapé.
 
+O equivalente na Shopify, com os campos de valor e de devolução, está em [API da Shopify](https://precisian.io/blog/pt-BR/posts/api-da-shopify-dados-de-pedido/).
+
 Se a receita da Nuvemshop no seu relatório não fecha com o extrato do meio de pagamento, comece medindo a diferença entre `total` e o que sobra depois de `merchant_cost`, reembolso e taxa. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-da-nuvemshop-dados-de-pedido&utm_content=texto), sem compromisso de contrato.

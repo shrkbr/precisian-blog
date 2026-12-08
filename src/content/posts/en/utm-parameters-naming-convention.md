@@ -153,4 +153,6 @@ It doesn't cover UTM tagging for Android app campaigns, which uses a different b
 
 It doesn't walk through cost-data import keyed on `utm_id`, which has its own documentation.
 
+One source tag you don't write yourself is ChatGPT's; what it covers and what it misses is in [What is utm_source=chatgpt.com?](https://precisian.io/blog/en/posts/utm-source-chatgpt-com/).
+
 If your campaign shows up on five rows and nobody knows which one is right, the first step is to count how many spellings each source and medium has today. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=utm-parameters-naming-convention&utm_content=texto).

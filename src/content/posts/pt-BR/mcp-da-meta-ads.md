@@ -111,4 +111,6 @@ Não confirma disponibilidade no Brasil. A Central de Ajuda avisa que nem todo a
 
 ---
 
+Para o orgânico do Instagram, que esse MCP não cobre, o caminho é a [API do Instagram](https://precisian.io/blog/pt-BR/posts/api-do-instagram/), com a armadilha do alcance somado.
+
 Se o agente da sua equipe já soma a conversão da Meta com a do Google e chama isso de receita, o primeiro passo é medir a distância entre essa soma e o que o ERP faturou no mesmo mês. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-da-meta-ads&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

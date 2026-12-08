@@ -151,4 +151,6 @@ Não trata de UTM em app Android, que usa outro construtor (o Play Campaign URL 
 
 Não detalha a importação de dados de custo pelo `utm_id`, que tem documentação própria.
 
+Um caso que já chega pronto na URL é o do ChatGPT: o que o `utm_source=chatgpt.com` marca e o que ele deixa de fora está em [utm_source=chatgpt.com: o que é esse parâmetro](https://precisian.io/blog/pt-BR/posts/utm-source-chatgpt/).
+
 Se a sua campanha aparece em cinco linhas e ninguém sabe qual é a certa, o primeiro passo é medir quantas grafias diferentes cada origem e cada mídia têm hoje. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-utm&utm_content=texto).

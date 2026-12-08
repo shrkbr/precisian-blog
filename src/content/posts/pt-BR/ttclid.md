@@ -120,4 +120,6 @@ Não confirma se Safari ou Brave removem o `ttclid` da URL. O teste leva dois mi
 
 Não trata de eventos de aplicativo, que na Events API 2.0 dependem de lista de permissões, nem da configuração de janelas no Gerenciador de Anúncios.
 
+O que o TikTok devolve de custo e de conversão do lado da mídia está em [API do TikTok Ads](https://precisian.io/blog/pt-BR/posts/api-do-tiktok-ads/).
+
 Se a sua loja compra TikTok e uma parte das vendas fecha por Pix, boleto ou WhatsApp, o primeiro passo é conferir se o `ttclid` chega inteiro até o registro do pedido ou morre no cookie da webview. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=ttclid&utm_content=texto).

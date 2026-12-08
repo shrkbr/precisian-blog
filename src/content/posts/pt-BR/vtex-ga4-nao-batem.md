@@ -114,4 +114,6 @@ Não dá uma magnitude típica de divergência, e isso é deliberado. Procurei e
 
 Também não cobre implementação de server-side, nem o caso específico de marketplace, que tem uma causa própria: a plataforma do marketplace não devolve origem de venda em nenhum campo de API.
 
+Se a extração do GA4 é feita pela API, os avisos que mudam o número entre uma leitura e outra estão em [API do Google Analytics](https://precisian.io/blog/pt-BR/posts/api-do-google-analytics/).
+
 Se seus dois painéis divergem e ninguém sabe qual está certo, comece escrevendo as três definições de receita antes de abrir qualquer ferramenta. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=vtex-ga4-nao-batem&utm_content=texto), sem compromisso de contrato.

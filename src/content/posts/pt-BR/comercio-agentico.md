@@ -110,4 +110,6 @@ Não explica como implementar o checkout do ACP ou do UCP; para isso, a fonte é
 
 Também não faz previsão de volume. Os números de mercado que circulam sobre comércio agêntico vêm, quase todos, de consultorias e de quem vende a integração, e nenhum que encontrei publica a metodologia.
 
+Antes de o agente comprar, ele já manda visita: como o clique que sai do ChatGPT aparece no GA4 está em [utm_source=chatgpt.com e o tráfego do ChatGPT](https://precisian.io/blog/pt-BR/posts/utm-source-chatgpt/).
+
 Se a sua loja quer estar pronta quando um desses protocolos chegar ao Brasil, o primeiro passo é conferir se o preço do feed, o do checkout e o da nota são o mesmo número para cem SKUs. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=comercio-agentico&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
