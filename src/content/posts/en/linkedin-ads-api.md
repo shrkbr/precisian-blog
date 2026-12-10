@@ -130,4 +130,6 @@ When Precisian is the wrong answer: if LinkedIn is your only paid channel and Ca
 
 **LinkedIn's Conversions API**, which sends server-side conversions to LinkedIn. **The Community Management API**, for organic page data. **Matched Audiences**. And no personal profile data at all.
 
+What changes when an AI agent makes these calls, and what's known about LinkedIn's announced beta, is in [LinkedIn MCP server](https://precisian.io/blog/en/posts/linkedin-mcp-server/). Sending CRM conversions back to LinkedIn is a separate API, covered in [LinkedIn Conversions API](https://precisian.io/blog/en/posts/linkedin-conversions-api/).
+
 If your LinkedIn campaign rows add up to more than the account total, the first step is to read the `attributionType` on each conversion rule and compare the `ACCOUNT` pivot with the sum of the `CAMPAIGN` pivot for the same dates. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=linkedin-ads-api&utm_content=texto), with no contract commitment.

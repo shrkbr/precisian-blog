@@ -140,4 +140,6 @@ When Precisian is the wrong answer: if you read GA4 in its own UI, never reconci
 
 **Sending events.** The Measurement Protocol is the inbound path and has its own rules.
 
+Sending events in, rather than reading reports out, is the job of the [GA4 Measurement Protocol](https://precisian.io/blog/en/posts/ga4-measurement-protocol/).
+
 If your GA4 pull doesn't match the UI, the first step is to rerun the same query, read the whole `ResponseMetaData` block and see which warnings came back on, and in which time zone and currency. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ga4-data-api&utm_content=texto), with no contract commitment.

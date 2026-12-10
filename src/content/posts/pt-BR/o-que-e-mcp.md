@@ -94,4 +94,6 @@ Não compara servidores MCP específicos nem clientes (Claude, ChatGPT, Copilot)
 
 ---
 
+Como plugar um servidor no Gemini CLI, na API e no Gemini Enterprise está em [MCP no Gemini](https://precisian.io/blog/pt-BR/posts/mcp-do-gemini/).
+
 Se o seu time já ligou um assistente de IA ao GA4 ou à mídia e recebeu números que não fecham com o financeiro, o primeiro passo é comparar a definição que a ferramenta aplica com a que a empresa usa. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-mcp&utm_content=texto).

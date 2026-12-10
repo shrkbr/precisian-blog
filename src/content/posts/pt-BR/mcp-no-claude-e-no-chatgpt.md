@@ -130,4 +130,6 @@ Não compara a qualidade dos modelos. A diferença discutida aqui está no servi
 
 ---
 
+No Gemini, os lugares que aceitam servidor MCP são outros, cada um com status próprio: [MCP no Gemini](https://precisian.io/blog/pt-BR/posts/mcp-do-gemini/).
+
 Se o time já pergunta ao Claude ou ao ChatGPT quanto a loja vendeu, o primeiro passo é repetir a mesma pergunta em três conversas novas e anotar se o número muda. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-no-claude-e-no-chatgpt&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

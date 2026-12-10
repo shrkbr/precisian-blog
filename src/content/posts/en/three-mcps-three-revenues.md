@@ -129,4 +129,6 @@ And it doesn't tell you how large the overlap is in your business. The figures i
 
 ---
 
+Email adds one more revenue figure to the list, covered in [Klaviyo MCP server](https://precisian.io/blog/en/posts/klaviyo-mcp-server/).
+
 If your agent, with Google Ads, Meta and GA4 connected, says paid media drove nearly everything the store sold, the first step is to run one closed week against your order system and measure the overlap. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=three-mcps-three-revenues&utm_content=texto) over an isolated lake, with no contract commitment.

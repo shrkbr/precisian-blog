@@ -139,4 +139,6 @@ It doesn't cover app events, since Event Match Quality currently exists only for
 
 And it doesn't say how many conversions CAPI will recover for your store. Meta doesn't publish that number outside the sample payload cited above, and the figures in circulation come from the people selling the implementation.
 
+LinkedIn's version, which only takes events from the past 90 days, is in [LinkedIn Conversions API](https://precisian.io/blog/en/posts/linkedin-conversions-api/).
+
 If Ads Manager purchases climbed past your completed orders after CAPI went live, the first step is measuring how many events arrive without a matching `event_id` on both sides. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=meta-conversions-api-limits&utm_content=texto), with no contract commitment.

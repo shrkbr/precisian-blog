@@ -161,4 +161,6 @@ When Precisian is the wrong answer: if you sell only on Amazon, read the console
 
 **DSP and Amazon Marketing Cloud.** Both have their own windows and reporting.
 
+Amazon's MCP server, in open beta, puts these same calls behind an AI agent: [Amazon Ads MCP server](https://precisian.io/blog/en/posts/amazon-ads-mcp-server/).
+
 If your Amazon ROAS doesn't match what the business collected, start by splitting one month into attributed sales, by window and click date, and SP-API orders. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=amazon-ads-api&utm_content=texto), with no contract commitment.

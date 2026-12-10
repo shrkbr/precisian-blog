@@ -116,4 +116,6 @@ And it does not cover locally-specific deferred payment methods, where confirmat
 
 ---
 
+The server-side path for that purchase, with its 48- and 72-hour limits, is in [GA4 Measurement Protocol](https://precisian.io/blog/en/posts/ga4-measurement-protocol/).
+
 If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=redirect-payments-break-ga4-purchase&utm_content=texto), with no contract commitment.

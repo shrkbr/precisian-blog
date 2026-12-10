@@ -114,4 +114,6 @@ It does not review community Shopify MCP servers one by one; they change weekly 
 
 ---
 
+Klaviyo's official server, and why its revenue won't match Shopify's, is in [Klaviyo MCP server](https://precisian.io/blog/en/posts/klaviyo-mcp-server/).
+
 If your assistant reports revenue and nobody can say which date, which status, and whether tax and shipping are in it, the first step is measuring the gap between that number and your books for one closed month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=shopify-mcp-servers-explained&utm_content=texto) over an isolated lake, with no contract commitment.

@@ -121,4 +121,6 @@ Para instituição de ensino que capta pelo RD Station, a distância entre a neg
 
 Quem usa outro CRM encontra o mesmo problema com outro servidor: o que o MCP oficial lê está em [MCP do HubSpot](https://precisian.io/blog/pt-BR/posts/mcp-do-hubspot/) e [MCP do Salesforce](https://precisian.io/blog/pt-BR/posts/mcp-do-salesforce/).
 
+Por baixo do servidor estão duas APIs com credenciais separadas, explicadas em [API do RD Station](https://precisian.io/blog/pt-BR/posts/api-do-rd-station/).
+
 Se o agente do seu time já responde "quanto vendemos" lendo o CRM, o primeiro passo é medir, mês a mês, a distância entre as negociações ganhas e o que o ERP faturou. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-rd-station&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

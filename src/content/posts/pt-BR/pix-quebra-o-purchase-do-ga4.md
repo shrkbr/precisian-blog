@@ -121,4 +121,6 @@ Vale registrar o que isso significa: nem o Banco Central sabe quantos Pix gerado
 
 Também não trago o recorte de Pix por finalidade de compra. O campo existe na base aberta do Banco Central, confirmei o schema, e as consultas à entidade devolveram erro de servidor em todas as variações que tentei. O dado existe e está publicado; eu não consegui extraí-lo, e prefiro dizer isso a estimar.
 
+O canal que leva a confirmação do servidor até o GA4, com os prazos de 48 e 72 horas, está em [Measurement Protocol do GA4](https://precisian.io/blog/pt-BR/posts/measurement-protocol-ga4/).
+
 Se o seu GA4 fecha o mês acima da plataforma, separe por meio de pagamento antes de investigar qualquer outra coisa. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=pix-quebra-o-purchase-do-ga4&utm_content=texto), sem compromisso de contrato.

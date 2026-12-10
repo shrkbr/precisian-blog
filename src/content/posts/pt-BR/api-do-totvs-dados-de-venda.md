@@ -139,4 +139,6 @@ Registro de método: as páginas foram lidas com `curl` na TDN. Uma página nova
 
 Para a indústria que vende por distribuidor, o pedido do ERP é sell-in, e a diferença para a demanda do consumidor está no [panorama de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
 
+No SAP, pedido e faturamento saem por APIs e cenários de comunicação diferentes, como mostra [API do SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
+
 Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-totvs-dados-de-venda&utm_content=texto), sem compromisso de contrato.

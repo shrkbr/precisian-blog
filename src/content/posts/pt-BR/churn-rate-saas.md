@@ -114,4 +114,6 @@ Na Precisian, mídia, analytics e CRM entram no lake isolado por cliente, na inf
 
 Não traz mediana de churn de clientes, porque não encontramos em fonte primária aberta, nem benchmark brasileiro de churn ou NRR. Não trata de previsão de churn com modelo estatístico nem de churn de produto B2C, que tem dinâmica mensal própria.
 
+O churn que o Stripe calcula, e como um agente de IA o lê, está em [MCP do Stripe](https://precisian.io/blog/pt-BR/posts/mcp-do-stripe/).
+
 Se o churn da sua empresa aparece com dois valores em duas reuniões, o primeiro passo é escrever qual é de clientes e qual é de receita, e de qual ferramenta cada um saiu. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=churn-rate-saas&utm_content=texto), sem compromisso de contrato.

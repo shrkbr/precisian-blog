@@ -153,4 +153,6 @@ It isn't an install guide: per-client setup lives in [Google's documentation](ht
 
 ---
 
+To connect a server like this to Gemini CLI or Gemini Enterprise, see [Gemini MCP](https://precisian.io/blog/en/posts/gemini-mcp/).
+
 If the agent connected to BigQuery answers "revenue yesterday" and the number moves by Wednesday, the first step is to compare the GA4 export total with booked orders in Shopify, day by day, with refunds and Amazon included. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=bigquery-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.

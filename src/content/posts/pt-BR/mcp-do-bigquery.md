@@ -153,4 +153,6 @@ Não é tutorial de instalação: a configuração de cada cliente está na [doc
 
 ---
 
+No Databricks, os servidores MCP são hospedados pela plataforma e herdam os grants do Unity Catalog: [MCP do Databricks](https://precisian.io/blog/pt-BR/posts/mcp-do-databricks/).
+
 Se o agente ligado ao BigQuery responde "faturamento de ontem" e o número muda na quarta, o primeiro passo é comparar a soma do export do GA4 com o pedido faturado no ERP, dia a dia, com cancelamento e marketplace na conta. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-bigquery&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

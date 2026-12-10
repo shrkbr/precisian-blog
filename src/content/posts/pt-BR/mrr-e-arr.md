@@ -112,4 +112,6 @@ A Precisian recebe mídia, GA4 e RD Station num data lake isolado por cliente, n
 
 Não traz regra contábil de reconhecimento de receita de assinatura, que é assunto do financeiro e da auditoria. Não descreve billing brasileiro: as documentações citadas são do Stripe e da Paddle, as duas abertas e com definição escrita. E não trata do MRR de uso, que o Stripe mantém fora do MRR padrão e oferece como recurso em prévia ("Usage MRR") ([Stripe](https://docs.stripe.com/billing/subscriptions/analytics), lido em 01/12/2026).
 
+Quando o MRR vem pronto do Stripe, a definição é a dele; o que o servidor MCP devolve está em [MCP do Stripe](https://precisian.io/blog/pt-BR/posts/mcp-do-stripe/).
+
 Se o MRR do billing e o da planilha do board não batem, o primeiro passo é escrever as cinco decisões acima e recalcular os dois com elas. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mrr-e-arr&utm_content=texto), sem compromisso de contrato.

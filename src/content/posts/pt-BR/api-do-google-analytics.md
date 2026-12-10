@@ -140,4 +140,6 @@ Quando a Precisian não é a resposta: se você lê o GA4 na própria interface,
 
 **Não cobre o envio de evento.** O Measurement Protocol é o caminho de ida e tem regras próprias.
 
+A Data API lê o que já entrou; para enviar evento do servidor, o caminho é o [Measurement Protocol do GA4](https://precisian.io/blog/pt-BR/posts/measurement-protocol-ga4/).
+
 Se o número da sua extração do GA4 não bate com a interface, o primeiro passo é rodar a mesma consulta lendo o `ResponseMetaData` inteiro e ver quais avisos vieram ligados e em que fuso e moeda. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-google-analytics&utm_content=texto), sem compromisso de contrato.

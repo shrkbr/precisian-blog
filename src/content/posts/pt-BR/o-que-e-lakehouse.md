@@ -103,4 +103,6 @@ Não compara Delta Lake, Iceberg e Hudi em desempenho; os números que circulam 
 
 ---
 
+Como um agente de IA consulta um lakehouse Databricks por MCP está em [MCP do Databricks](https://precisian.io/blog/pt-BR/posts/mcp-do-databricks/).
+
 Se a sua operação já tem uma cópia de pedidos no lake e outra no warehouse, o primeiro passo é comparar as duas no mesmo dia e contar quantos pedidos divergem, e em qual status. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-lakehouse&utm_content=texto).

@@ -117,4 +117,6 @@ Não traz duração mediana de ciclo de venda B2B: o número que circula vem de 
 
 Quando a oportunidade mora no Salesforce, o que a IA consegue ler dela, e com qual permissão, está em [MCP do Salesforce](https://precisian.io/blog/pt-BR/posts/mcp-do-salesforce/).
 
+O que um agente consegue ler das campanhas do LinkedIn, e com qual permissão, está em [MCP do LinkedIn](https://precisian.io/blog/pt-BR/posts/mcp-do-linkedin/).
+
 Se os contratos da sua empresa fecham meses depois do primeiro clique, o primeiro passo é rodar a consulta acima e saber que fração deles cabe em alguma janela. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=atribuicao-b2b-ciclo-longo&utm_content=texto), sem compromisso de contrato.

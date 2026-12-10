@@ -150,4 +150,6 @@ When Precisian is the wrong answer: if you only advertise on Meta, read Ads Mana
 
 Organic reach and engagement come from a different API with its own reach trap: [Instagram Graph API](https://precisian.io/blog/en/posts/instagram-graph-api/). The same question for TikTok is in [TikTok Ads API](https://precisian.io/blog/en/posts/tiktok-ads-api/).
 
+Pinterest's v5 API, with its own attribution windows and reporting time zone, is in [Pinterest Ads API](https://precisian.io/blog/en/posts/pinterest-ads-api/).
+
 If your Meta pull doesn't match Ads Manager, the first step is to run the same query twice, with and without `use_unified_attribution_setting=true`, and measure the gap. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=meta-ads-api&utm_content=texto), with no contract commitment.

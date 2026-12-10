@@ -96,4 +96,6 @@ The failure is quiet. The model calls a real tool, gets a real number computed o
 
 It doesn't cover client-side features such as sampling, elicitation and roots, which revision 2026-07-28 moved into multi round-trip requests. It doesn't compare MCP SDKs or hosting options, and it doesn't review specific vendor servers beyond the dbt example. The spec quoted here is the 2026-07-28 revision as read on November 11, 2026; a new dated revision can rename methods, and this page will be updated when one ships.
 
+Where Gemini accepts MCP servers, and how each surface confirms tool calls, is in [Gemini MCP](https://precisian.io/blog/en/posts/gemini-mcp/).
+
 If you're about to connect an assistant to sales or ad data, start by running `tools/list` against the server and asking which of those tools could write, and which metric definition each one applies. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=what-is-an-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.

@@ -120,4 +120,6 @@ E um registro de método que se repete nesta série: na primeira passagem, um ex
 
 Na indústria, o mesmo pedido do ERP mede a compra do distribuidor, não a do consumidor; o que isso faz com a leitura da mídia está no [panorama de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
 
+O caso do SAP S/4HANA, em que o valor líquido da fatura vem sem imposto, está em [API do SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
+
 Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=o-que-o-erp-devolve-de-dado-de-venda&utm_content=texto), sem compromisso de contrato.
