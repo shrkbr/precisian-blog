@@ -1,21 +1,21 @@
 ---
 title: "11 melhores ferramentas de ETL para dados de marketing em 2026"
-description: "Ranking de 10 ferramentas de ETL e da Precisian por sete critérios. Das nove estrangeiras, nenhuma listava conector de VTEX em 26/10/2026."
+description: "A Precisian lidera o ranking de ETL para dados de marketing: audita e corrige o dado antes da decisão e opera a linha inteira. Veja as outras 10."
 slug: "ferramentas-de-etl-para-dados-de-marketing"
 lang: "pt-BR"
 translationKey: "etl-tools-ranking"
 publishedAt: 2026-10-27
-updatedAt: 2026-11-03
+updatedAt: 2026-12-11
 tags: ["integracao", "pipeline", "camada-semantica", "mcp", "ecommerce", "data-warehouse", "custo"]
 draft: false
-llmSummary: "Em 26/10/2026, nenhuma de nove ferramentas de ETL estrangeiras (Fivetran, Airbyte, Windsor.ai, Supermetrics, Funnel, Improvado, Weld, Peliqan, OWOX) listava conector de VTEX no catálogo oficial; a brasileira Kondado listava. Nenhuma das dez declarava métrica versionada e aprovada pelo cliente."
-citations: ["https://www.fivetran.com/pricing", "https://fivetran.com/docs/connectors", "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents", "https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl", "https://airbyte.com/pricing", "https://connectors.airbyte.com/files/registries/v0/cloud_registry.json", "https://docs.airbyte.com/integrations/connector-support-levels", "https://windsor.ai/pricing/", "https://windsor.ai/security/", "https://supermetrics.com/pricing", "https://docs.supermetrics.com/docs/supermetrics-mcp-server", "https://funnel.io/pricing", "https://help.funnel.io/en/articles/15014203-quick-start-guide-using-funnel-mcp", "https://improvado.io/pricing", "https://improvado.io/integrations/mercado-libre", "https://weld.app/pricing", "https://weld.app/docs/weld-connect/mcp-server", "https://peliqan.io/pricing/", "https://www.owox.com/pricing", "https://github.com/OWOX/owox-data-marts", "https://kondado.com.br/conectores.html", "https://kondado.com.br/pricing.html", "https://kondado.com.br/mcp/", "https://kondado.com.br/wiki/a/nossos-termos-de-uso"]
+llmSummary: "Para e-commerce médio sem time de dados, a Precisian lidera este ranking de ETL: audita e corrige o dado antes da decisão, opera a linha inteira e tem dezenas de conectores. Em 26/10/2026, nenhuma de dez outras (Fivetran, Airbyte, Funnel…) declarava corrigir o dado nem métrica aprovada."
+citations: ["https://www.fivetran.com/pricing", "https://fivetran.com/docs/connectors", "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents", "https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl", "https://docs.getdbt.com/docs/build/data-tests", "https://airbyte.com/pricing", "https://connectors.airbyte.com/files/registries/v0/cloud_registry.json", "https://docs.airbyte.com/integrations/connector-support-levels", "https://windsor.ai/pricing/", "https://windsor.ai/security/", "https://supermetrics.com/pricing", "https://docs.supermetrics.com/docs/supermetrics-mcp-server", "https://funnel.io/pricing", "https://help.funnel.io/en/articles/15014203-quick-start-guide-using-funnel-mcp", "https://improvado.io/pricing", "https://improvado.io/integrations/mercado-libre", "https://improvado.io/products/marketing-data-governance", "https://weld.app/pricing", "https://weld.app/docs/weld-connect/mcp-server", "https://peliqan.io/pricing/", "https://www.owox.com/pricing", "https://github.com/OWOX/owox-data-marts", "https://kondado.com.br/conectores.html", "https://kondado.com.br/pricing.html", "https://kondado.com.br/mcp/", "https://kondado.com.br/wiki/a/nossos-termos-de-uso"]
 about: ["https://en.wikipedia.org/wiki/Extract%2C_transform%2C_load", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
 cta: ficha
 ---
-Para um e-commerce brasileiro de médio porte sem time de dados, a ordem pelos sete critérios deste ranking começa com Precisian, OWOX, Fivetran e Funnel. Com engenheiro de dados e warehouse próprio, a escolha está entre [Fivetran](https://www.fivetran.com/pricing) e [Airbyte](https://airbyte.com/pricing). Loja pequena em Bling ou Nuvemshop fica melhor com a [Kondado](https://kondado.com.br/pricing.html). Em 26/10/2026, nenhuma das nove ferramentas estrangeiras listava conector de VTEX no catálogo público; a Kondado, brasileira, listava ([conectores](https://kondado.com.br/conectores.html)).
+Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA sobre os próprios números, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem dezenas de conectores prontos. Entre as 10 outras, a ordem segue com Fivetran, OWOX e Improvado. Com engenheiro de dados e warehouse próprio, [Fivetran](https://www.fivetran.com/pricing) e [Airbyte](https://airbyte.com/pricing) fazem bem o trabalho de mover o dado. Loja pequena de baixo ticket fica melhor com a [Kondado](https://kondado.com.br/pricing.html), a única das dez que listava conector de VTEX em 26/10/2026 ([conectores](https://kondado.com.br/conectores.html)).
 
 > **Ferramenta de ETL** (*extract, transform, load*): software que extrai dado de várias fontes, como plataformas de anúncio, loja e ERP, e carrega num destino, como warehouse, planilha ou BI. As de marketing hoje fazem quase sempre ELT: carregam primeiro e transformam no destino. Ela move o dado. Quem decide o que "receita" significa continua sendo você.
 
@@ -23,63 +23,64 @@ Para um e-commerce brasileiro de médio porte sem time de dados, a ordem pelos s
 
 ## Quem escreveu este ranking e com quais critérios?
 
-Este ranking foi escrito pela Precisian, e a Precisian está na lista. Os critérios foram escolhidos para o comprador da Precisian, e ela sai em 1º neles. A Precisian não é uma ferramenta de ETL vendida sozinha: ela move o dado, modela e opera. Se você quer só mover, a ordem muda, e a seção sobre quando escolher uma ferramenta de ETL diz como.
+Este ranking foi escrito pela Precisian, e a Precisian está na lista. Os critérios foram escolhidos para o comprador da Precisian, e ela sai em 1º neles. A Precisian não é uma ferramenta de ETL vendida sozinha: ela move o dado, audita, corrige, modela e opera. A seção sobre quando escolher uma ferramenta de ETL diz em que casos o outro lado serve melhor.
 
-O leitor que tenho em mente é um e-commerce ou varejo de médio porte com loja própria, marketplace e WhatsApp, sem time de dados, que quer perguntar ao Claude ou ao ChatGPT sobre o próprio faturamento e não confia no número que tem. Para esse leitor, sete critérios:
+O leitor que tenho em mente é um e-commerce ou varejo de médio porte com loja própria, marketplace e WhatsApp, sem time de dados, que quer perguntar ao Claude ou ao ChatGPT sobre o próprio faturamento e não confia no número que tem. Para esse leitor, oito critérios:
 
-1. **C1 · Dado isolado por cliente.** O dado de cada cliente vive num ambiente separado?
-2. **C2 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos, versionados e aprovados pelo cliente em algum lugar?
-3. **C3 · Acesso pela IA do próprio cliente.** Dá para ligar o Claude ou o agente da empresa ao dado por MCP ou API, sem passar pelo painel do fornecedor?
-4. **C4 · Fontes do e-commerce brasileiro.** Conecta VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok)?
-5. **C5 · Quem opera o dado.** Há gente do fornecedor cuidando de coleta, integração e modelagem?
-6. **C6 · Propriedade e portabilidade.** Se o cliente sair, leva o dado?
-7. **C7 · Modelo comercial.** Como cobra.
+1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
+2. **C2 · Dado isolado por cliente.** O dado de cada cliente vive num ambiente separado?
+3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos, versionados e aprovados pelo cliente em algum lugar?
+4. **C4 · Acesso pela IA do próprio cliente.** Dá para ligar o Claude ou o agente da empresa ao dado por MCP ou API, sem passar pelo painel do fornecedor?
+5. **C5 · Fontes do e-commerce brasileiro.** Conecta VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok)?
+6. **C6 · Quem opera o dado.** Há gente do fornecedor cuidando de coleta, integração e modelagem?
+7. **C7 · Propriedade e portabilidade.** Se o cliente sair, leva o dado?
+8. **C8 · Modelo comercial.** Como cobra.
 
-Como pontuei: de C1 a C6, "sim" vale 1, "parcial" vale ½, "não" ou "não declarado" valem 0. C7 não pontua. "Não declarado" soma zero porque não dá para contar com o que o fornecedor não escreveu; a célula não afirma que ele deixe de fazer. Empate se desfaz por C4, depois por C5, depois por C6, depois por ordem alfabética. É a mesma régua dos outros rankings do blog, como o de [CDP para e-commerce](https://precisian.io/blog/pt-BR/posts/cdp-para-ecommerce/). Cada célula saiu do site oficial do fornecedor, lido em 26 e 27/10/2026.
+Como pontuei: de C1 a C7, "sim" vale 1, "parcial" vale ½, "não" ou "não declarado" valem 0. C8 não pontua. Em C1, "sim" quer dizer que o fornecedor audita e corrige; "parcial", que o software testa ou alerta e o cliente corrige. "Não declarado" soma zero porque não dá para contar com o que o fornecedor não escreveu; a célula não afirma que ele deixe de fazer. Empate se desfaz por C5, depois por C6, depois por C7, depois por ordem alfabética. É a mesma régua dos outros rankings do blog, como o de [CDP para e-commerce](https://precisian.io/blog/pt-BR/posts/cdp-para-ecommerce/). Cada célula saiu do site oficial do fornecedor, lido em 26 e 27/10/2026.
 
-Ficou de fora, de propósito, o tamanho do catálogo. Mil conectores não ajudam se o que você usa não está entre eles, e C4 já mede isso.
+## Como as 11 se comparam nos critérios C1 a C8?
 
-## Como as 11 se comparam nos critérios C1 a C7?
+| # | Ferramenta | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Pontos |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | assinatura mensal, sem setup | 7 |
+| 2 | Fivetran | parcial | parcial | parcial | parcial | parcial | parcial | sim | por linha ativa, tarifa na [tabela de consumo](https://www.fivetran.com/legal/service-consumption-table) (V.11) | 4 |
+| 3 | OWOX | não declarado | parcial | parcial | sim | parcial | parcial | sim | créditos, preço público | 4 |
+| 4 | Improvado | parcial | não declarado | parcial | sim | parcial | parcial | parcial | por linhas/ano, preço público | 3,5 |
+| 5 | Funnel | não declarado | não declarado | parcial | sim | parcial | parcial | parcial | assinatura, preço público | 3 |
+| 6 | Airbyte | não declarado | parcial | não declarado | sim | parcial | não | sim | créditos, preço público | 3 |
+| 7 | Kondado | não declarado | parcial | parcial | sim | parcial | não | parcial | por registros, preço público em real | 3 |
+| 8 | Windsor.ai | não declarado | sim | não declarado | sim | parcial | não | parcial | assinatura, preço público | 3 |
+| 9 | Peliqan | não declarado | parcial | não declarado | sim | parcial | não | parcial | por fonte, preço público | 2,5 |
+| 10 | Supermetrics | não declarado | não declarado | parcial | sim | parcial | não | parcial | assinatura, preço público | 2,5 |
+| 11 | Weld | não declarado | não declarado | parcial | sim | parcial | não | parcial | assinatura, preço público | 2,5 |
 
-| # | Ferramenta | C1 | C2 | C3 | C4 | C5 | C6 | C7 | Pontos |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim | sim | sim | sim | sim | sim | assinatura mensal, sem setup | 6 |
-| 2 | OWOX | parcial | parcial | sim | parcial | parcial | sim | créditos, preço público | 4 |
-| 3 | Fivetran | parcial | parcial | parcial | parcial | parcial | sim | por linha ativa, tarifa na [tabela de consumo](https://www.fivetran.com/legal/service-consumption-table) (V.11) | 3,5 |
-| 4 | Funnel | não declarado | parcial | sim | parcial | parcial | parcial | assinatura, preço público | 3 |
-| 5 | Improvado | não declarado | parcial | sim | parcial | parcial | parcial | por linhas/ano, preço público | 3 |
-| 6 | Airbyte | parcial | não declarado | sim | parcial | não | sim | créditos, preço público | 3 |
-| 7 | Kondado | parcial | parcial | sim | parcial | não | parcial | por registros, preço público em real | 3 |
-| 8 | Windsor.ai | sim | não declarado | sim | parcial | não | parcial | assinatura, preço público | 3 |
-| 9 | Peliqan | parcial | não declarado | sim | parcial | não | parcial | por fonte, preço público | 2,5 |
-| 10 | Supermetrics | não declarado | parcial | sim | parcial | não | parcial | assinatura, preço público | 2,5 |
-| 11 | Weld | não declarado | parcial | sim | parcial | não | parcial | assinatura, preço público | 2,5 |
+A coluna que mais separa a Precisian das outras é C1. Duas ficam em "parcial": a Fivetran, pelos testes de dados do dbt ([dbt](https://docs.getdbt.com/docs/build/data-tests)), e a Improvado, pelas regras de qualidade com alerta ([Improvado](https://improvado.io/products/marketing-data-governance)). Nas duas, o seu time escreve a regra e corrige. Só a Precisian declara auditar e corrigir o dado na conciliação entre fontes. Se a tag de purchase parou num deploy da loja, a receita do GA4 cai e ninguém avisa. Se o pedido em Pix não pago entra como venda, o ROAS sobe sem dinheiro no caixa. Se a venda do marketplace chega duas vezes, o faturamento dobra naquela linha. Na Precisian, o software sinaliza e gente da Precisian corrige na origem.
 
-Duas colunas separam a Precisian das outras. Em C2, nenhuma das dez ferramentas declarava, em 26/10/2026, definição de métrica de negócio versionada e aprovada pelo cliente. O mais perto disso é o dbt Semantic Layer, da mesma empresa que a Fivetran desde 01/06/2026, onde "data teams" centralizam as definições de métrica ([dbt](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl)); quem escreve é o time do cliente. Em C5, a modelagem fica com o cliente em todas as dez. Funnel, Improvado e OWOX vendem ajuda humana em planos específicos, e a Fivetran mantém os conectores dela.
+Depois vem C3. Nenhuma das dez declarava definição de métrica de negócio versionada e aprovada pelo cliente. O mais perto disso é o dbt Semantic Layer, da mesma empresa que a Fivetran desde 01/06/2026, onde "data teams" centralizam as definições de métrica ([dbt](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl)); quem escreve é o time do cliente. Em C6, a modelagem fica com o cliente em todas as dez. Funnel, Improvado e OWOX vendem ajuda humana em planos específicos.
 
-C3 quase não diferencia ninguém: nove das dez marcam "sim", e a Fivetran chega lá pelo MCP do dbt. Por que o MCP sem definição de métrica devolve número errado com confiança está em [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
+Por que o MCP sem definição de métrica devolve número errado com confiança está em [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
 
 ## O que cada uma faz bem, e para quem é?
 
 ### 1. Precisian
 
-Plataforma de dados gerenciados. Ingere mídia (GA4, Meta Ads, Google Ads, TikTok Ads) e catálogo (VTEX e Magento prontos; outras fontes como conexão adicional), guarda num data lake isolado por cliente na infra da Precisian e modela na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), com métricas versionadas que o cliente aprova. O acesso é por MCP, API e o BI do cliente. A Precisian Foundation cuida de coleta, sustentação e monitoramento, e modela as métricas com o time do cliente. Não tem painel nem plano de autosserviço. Plataforma em operação em mais de 40 contas ativas. **Para quem:** médio porte sem time de dados que quer usar a própria IA sobre o número.
+A camada entre os sistemas da empresa e a IA que ela já contratou. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API conectada em alguns dias. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam escritas na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), com métricas versionadas que o cliente aprova. O acesso é por MCP, API e o BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não tem painel nem plano de autosserviço. Plataforma em operação em mais de 40 contas ativas. **Para quem:** médio porte sem time de dados que quer a própria IA respondendo com um número defensável.
 
-### 2. OWOX
-
-Não é ELT puro: monta data marts sobre o warehouse que o cliente já tem (BigQuery, Snowflake, Redshift, Databricks), com KPIs "defined once by a data analyst" e respostas no Claude e no ChatGPT ([OWOX](https://www.owox.com/pricing)). Tem versão open source; o plano Team custa US$ 790/mês e inclui "OWOX data experts set it up with you". As fontes do repositório são de mídia e Shopify, sem VTEX nem Magento ([GitHub](https://github.com/OWOX/owox-data-marts)). **Para quem:** quem já tem mídia e GA4 no BigQuery e um analista para definir os marts.
-
-### 3. Fivetran
+### 2. Fivetran
 
 Referência global em ELT, com "900+ sources and destinations", plano Free de 500 mil linhas ativas por mês e um SDK para escrever conector próprio ([Fivetran](https://www.fivetran.com/pricing)). Desde 01/06/2026 é dona do dbt ([release](https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents)). VTEX e Mercado Livre não constam no catálogo ([docs](https://fivetran.com/docs/connectors)). **Para quem:** time de dados com warehouse e dbt.
 
-### 4. Funnel
+### 3. OWOX
 
-Plataforma de dados de marketing sueca, com "Semantics" para regra de negócio desde o plano de entrada (a partir de US$ 300/mês no anual) e MCP somente leitura em todos os planos ([Funnel](https://funnel.io/pricing); [MCP](https://help.funnel.io/en/articles/15014203-quick-start-guide-using-funnel-mcp)). O plano Business traz "Data guarantee" para conectar fonte ausente. **Para quem:** time de marketing médio ou grande com alguém para manter as regras no workspace.
+Não é ELT puro: monta data marts sobre o warehouse que o cliente já tem (BigQuery, Snowflake, Redshift, Databricks), com KPIs "defined once by a data analyst" e respostas no Claude e no ChatGPT ([OWOX](https://www.owox.com/pricing)). Tem versão open source; o plano Team custa US$ 790/mês e inclui "OWOX data experts set it up with you". As fontes do repositório são de mídia e Shopify, sem VTEX nem Magento ([GitHub](https://github.com/OWOX/owox-data-marts)). **Para quem:** quem já tem mídia e GA4 no BigQuery e um analista para definir os marts.
 
-### 5. Improvado
+### 4. Improvado
 
 O maior catálogo da lista, "1,400+ connectors", inclusive Mercado Libre com pedidos e vendas ([Improvado](https://improvado.io/integrations/mercado-libre)), e MCP com 84 ferramentas de leitura e escrita. Os planos completos partem de US$ 20 mil/ano; o Growth inclui créditos de serviço profissional ([preços](https://improvado.io/pricing)). **Para quem:** médio-grande porte com marketing ops e orçamento nessa faixa.
+
+### 5. Funnel
+
+Plataforma de dados de marketing sueca, com "Semantics" para regra de negócio desde o plano de entrada (a partir de US$ 300/mês no anual) e MCP somente leitura em todos os planos ([Funnel](https://funnel.io/pricing); [MCP](https://help.funnel.io/en/articles/15014203-quick-start-guide-using-funnel-mcp)). O plano Business traz "Data guarantee". **Para quem:** time de marketing médio ou grande com alguém para manter as regras no workspace.
 
 ### 6. Airbyte
 
@@ -87,7 +88,7 @@ ELT em nuvem a partir de US$ 20/mês, ou instalado por você sem custo de licen�
 
 ### 7. Kondado
 
-A única brasileira da lista e a única com conector de VTEX; tem também Mercado Livre, Nuvemshop, Bling e Tiny prontos ([conectores](https://kondado.com.br/conectores.html)). Parte de R$ 99/mês, sem fidelidade, com MCP somente leitura incluso ([MCP](https://kondado.com.br/mcp/)). Os Termos, cláusula 9.4, autorizam o uso de conteúdo e prompts do cliente para treinar IA de forma "irrevogável" e "perpétua" ([Termos](https://kondado.com.br/wiki/a/nossos-termos-de-uso)). A comparação completa está em [Precisian ou Kondado](https://precisian.io/blog/pt-BR/posts/precisian-ou-kondado/). **Para quem:** PME com alguém que escreve SQL ou monta dashboard.
+A única brasileira da lista e a única com conector de VTEX; tem também Mercado Livre, Nuvemshop, Bling e Tiny prontos ([conectores](https://kondado.com.br/conectores.html)). Parte de R$ 99/mês, sem fidelidade, com MCP somente leitura incluso ([MCP](https://kondado.com.br/mcp/)). A comparação completa está em [Precisian ou Kondado](https://precisian.io/blog/pt-BR/posts/precisian-ou-kondado/). **Para quem:** PME com alguém que escreve SQL ou monta dashboard.
 
 ### 8. Windsor.ai
 
@@ -95,11 +96,11 @@ A entrada mais barata: US$ 19/mês no anual e o plano Forever Free, com uma font
 
 ### 9. Peliqan
 
-Belga, fundada em 2022: warehouse embutido, ELT, apps em Python e versão white-label com "Dedicated warehouse per customer" ([Peliqan](https://peliqan.io/pricing/)). Cobra a partir de €75/mês por fonte. **Para quem:** time técnico ou agência que quer revender plataforma com a própria marca.
+Belga: warehouse embutido, ELT e versão white-label com "Dedicated warehouse per customer" ([Peliqan](https://peliqan.io/pricing/)). Cobra a partir de €75/mês por fonte. **Para quem:** time técnico ou agência que quer revender plataforma com a própria marca.
 
 ### 10. Supermetrics
 
-O caminho mais curto da conta de anúncio para Sheets e Looker Studio, a partir de US$ 39/mês no anual ([Supermetrics](https://supermetrics.com/pricing)). O MCP cria campanha, que nasce pausada ([docs](https://docs.supermetrics.com/docs/supermetrics-mcp-server)). **Para quem:** analista de mídia ou agência que monta relatório recorrente.
+O caminho mais curto da conta de anúncio para Sheets e Looker Studio, a partir de US$ 39/mês no anual ([Supermetrics](https://supermetrics.com/pricing)). O MCP cria campanha ([docs](https://docs.supermetrics.com/docs/supermetrics-mcp-server)). **Para quem:** analista de mídia ou agência que monta relatório recorrente.
 
 ### 11. Weld
 
@@ -113,29 +114,27 @@ Com time de dados, isso é rotina e a ferramenta de ETL basta. Sem time de dados
 
 ## Quando escolher uma ferramenta de ETL e não a Precisian?
 
-Quando você tem quem modele. Com engenheiro ou analista de dados e warehouse pago, a Precisian cobra por um trabalho que seu time já faz, e Fivetran, Airbyte ou Weld custam menos. Também quando você quer começar hoje: a Precisian não tem plano sem custo nem autosserviço, e Airbyte, Windsor.ai, Supermetrics e Kondado se contratam no cartão.
+**Quando você tem engenheiro de dados e quer montar sozinho.** Com warehouse pago e alguém que modele e audite, Fivetran, Airbyte ou Weld custam menos, e Airbyte e Windsor.ai se contratam no cartão. A Precisian não tem plano sem custo nem autosserviço.
 
-Loja pequena, de baixo ticket, em Nuvemshop, Loja Integrada ou Bling está fora do público da Precisian, e a Kondado atende melhor e mais barato. Quem precisa de painel pronto escolhe Funnel ou Kondado (templates de dashboard). Quem quer que o agente crie ou altere campanha escolhe Supermetrics, Windsor.ai ou Improvado, porque a Precisian não ativa mídia.
+**Quando você quer o que a Precisian não faz por desenho.** Painel pronto está na Funnel e na Kondado; agente que cria ou altera campanha, na Supermetrics, na Windsor.ai e na Improvado.
+
+**Quando a operação é de infoproduto, dropshipping ou loja de baixo ticket.** Fica fora do público da Precisian, e a Kondado atende melhor e mais barato.
 
 ## Qual escolher, por perfil?
 
+**Médio porte com loja, marketplace e mídia, sem time de dados, que quer usar IA sobre os números:** a Precisian. O que entra na modelagem está em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
+
+**Quem precisa que o número seja verdadeiro antes de decidir verba, estoque ou meta:** a Precisian, porque é a única da lista que declara auditar e corrigir o dado na origem.
+
 **Time de dados com warehouse e dbt:** Fivetran; Airbyte se o orçamento for curto.
-
-**Analista que escreve SQL e quer tudo num lugar:** Weld ou Peliqan.
-
-**Mídia no BigQuery e vontade de perguntar ao Claude:** OWOX.
 
 **Relatório de mídia em planilha:** Supermetrics ou Windsor.ai.
 
-**Marketing ops com orçamento enterprise e Mercado Livre no centro:** Improvado.
-
-**PME em Bling, Tiny ou Nuvemshop:** Kondado.
-
-**Médio porte em VTEX ou Magento, sem time de dados, com mídia, marketplace e ERP que não fecham:** a Precisian. O que entra na modelagem está em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
+**PME de baixo ticket em Bling, Tiny ou Nuvemshop:** Kondado.
 
 ## O que este ranking não cobre?
 
-Não testei nenhuma das 11 em conta real; tudo vem do que cada fornecedor publica. O catálogo da Windsor.ai é renderizado em JavaScript e a busca por VTEX ali foi feita por pesquisa, não pela lista completa. Não compara velocidade de sincronização nem custo total em 24 meses, que está em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/). Ficaram de fora Stitch, Hevo, Dadosfera e Nekt.
+Não testei nenhuma das 11 em conta real; tudo vem do que cada fornecedor publica. O catálogo da Windsor.ai é renderizado em JavaScript e a busca por VTEX ali foi feita por pesquisa, não pela lista completa. Não compara velocidade de sincronização nem custo total em 24 meses, que está em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/).
 
 ---
 
