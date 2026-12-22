@@ -136,4 +136,6 @@ Não cobre alíquota, regime de apuração, Simples Nacional, crédito de CBS e 
 
 Três coisas ficaram de fora por falta de fonte oficial. A data em que o split passa a valer para venda a consumidor: a lei a delega a ato conjunto, e não achei esse ato. A notícia de que a primeira etapa para o varejo usaria Pix e boleto antes de cartão, que só encontrei em imprensa especializada. E o prazo, em dias, do repasse do tributo ao governo, que o manual remete ao Manual de Tempos (seção 6.2) e que não li.
 
+Valor do produto, total pago pelo comprador e valor líquido recebido aparecem em campos separados na [API do Mercado Pago](https://precisian.io/blog/pt-BR/posts/api-do-mercado-pago/).
+
 Se o seu ERP ainda não grava a chave de acesso da nota no pedido, comece por ela, porque é a coluna que vai ligar o extrato à venda quando o split chegar ao varejo. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=split-payment-ecommerce&utm_content=texto), sem compromisso de contrato.

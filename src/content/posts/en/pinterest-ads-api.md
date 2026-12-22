@@ -153,4 +153,6 @@ Pinterest is one of Precisian's native connectors. Its spend and checkouts sit i
 
 **The Conversions API in depth.** Sending events has its own token, format and deduplication rules, covered here only where they affect reporting.
 
+The same question for Reddit is in [Reddit Ads API](https://precisian.io/blog/en/posts/reddit-ads-api/).
+
 If your Pinterest checkouts don't line up with Shopify, rerun one closed month with explicit windows, `conversion_report_time=TIME_OF_CONVERSION` and `reporting_timezone=AD_ACCOUNT_TIME_ZONE`, and measure how much of the gap closes. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=pinterest-ads-api&utm_content=texto), with no contract commitment.

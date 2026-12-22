@@ -121,4 +121,6 @@ Não ensina a configurar o Lead Scoring do RD Marketing passo a passo; as regras
 
 E não trata de modelo de propensão construído do zero. As métricas de retenção que alimentam qualquer um deles estão em [churn rate em SaaS](https://precisian.io/blog/pt-BR/posts/churn-rate-saas/), e o quadro completo do segmento está em [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
+No Pipedrive, o negócio ganho e o funil saem da API v2, explicada em [API do Pipedrive](https://precisian.io/blog/pt-BR/posts/api-do-pipedrive/).
+
 Se a faixa A do seu score converte mais em SQL e não retém mais que a C, o primeiro passo é cruzar a nota do momento da passagem com o contrato ativo um ano depois. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=lead-scoring-com-dado-de-receita&utm_content=texto), sem compromisso de contrato.

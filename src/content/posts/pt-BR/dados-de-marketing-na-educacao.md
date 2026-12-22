@@ -128,4 +128,6 @@ O peso disso cresce com o EAD. Com dois terços dos ingressantes entrando a dist
 
 Não trata da educação básica, cuja captação segue outro calendário e outro comprador. Não traz benchmark de custo por matrícula, porque não há fonte primária que o publique. Não discute regulação do EAD além do que o Censo registra. E não traz case com número: os exemplos numéricos da série são sintéticos e declarados como tal.
 
+Para quem vende curso pela Hotmart, venda, comissão e reembolso saem da API explicada em [API da Hotmart](https://precisian.io/blog/pt-BR/posts/api-da-hotmart/).
+
 Para uma captação avaliada por custo por lead, o começo é pôr matrícula paga e rematrícula na mesma linha da campanha que trouxe o aluno. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=dados-de-marketing-na-educacao&utm_content=texto), sem compromisso de contrato.

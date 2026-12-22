@@ -127,4 +127,6 @@ Quando a Precisian não é a resposta: se o time pergunta ao HubSpot só sobre o
 
 **A configuração passo a passo** de cada cliente de IA; a documentação do HubSpot cobre Claude, ChatGPT, Gemini e Copilot.
 
+O que a API devolve do negócio, com a versão por data e o `closedate` que muda no ganho, está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/).
+
 Se a sua IA já responde perguntas de receita pelo HubSpot, o primeiro passo é fazer a mesma pergunta com duas contas de papéis diferentes e comparar os números. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-hubspot&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

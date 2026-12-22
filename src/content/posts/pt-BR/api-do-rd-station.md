@@ -128,4 +128,6 @@ O RD Station é um dos conectores nativos da Precisian, ao lado de Google Analyt
 
 Não detalha os servidores MCP da RD Station, tratados no post próprio. Não cobre os eventos de e-commerce do Marketing (carrinho abandonado, pedido pago, reembolsado), a API de e-mail nem a de fluxos de automação. E não confirma os requisitos da integração nativa entre Marketing e CRM, que estão na Central de Ajuda da RD e não puderam ser lidos fora do navegador.
 
+Quando a venda fecha no Pipedrive e não no RD Station CRM, o caminho é a [API do Pipedrive](https://precisian.io/blog/pt-BR/posts/api-do-pipedrive/).
+
 Se o relatório de leads do marketing e o de oportunidades do comercial nunca fecham na mesma conta, comece medindo quantos leads do mês têm origem gravada e quantos deles aparecem como negociação no CRM. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-rd-station&utm_content=texto), sem compromisso de contrato.

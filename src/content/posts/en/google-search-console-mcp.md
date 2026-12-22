@@ -129,4 +129,6 @@ It isn't an install guide, and it doesn't assess the security or maintenance of 
 
 ---
 
+The API underneath, with its 25,000-row pages and the rows it never returns, is in [Google Search Console API](https://precisian.io/blog/en/posts/google-search-console-api/).
+
 If your agent already answers SEO questions, start by asking it for the same total twice, with and without the query dimension, and write down the gap. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-search-console-mcp&utm_content=texto) over an isolated lake, with no contract commitment.

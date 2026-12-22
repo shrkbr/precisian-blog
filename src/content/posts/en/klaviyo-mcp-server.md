@@ -135,4 +135,6 @@ It doesn't cover rate limits for the MCP server: Klaviyo publishes per-endpoint 
 
 ---
 
+The reporting endpoints behind those numbers, and their 225-calls-a-day cap, are in [Klaviyo API](https://precisian.io/blog/en/posts/klaviyo-api/).
+
 If your assistant already reports email revenue from Klaviyo, pull November's canceled and refunded Shopify orders and check how many of them Klaviyo still credits. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=klaviyo-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.

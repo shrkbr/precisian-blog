@@ -120,4 +120,6 @@ It isn't an install guide; the steps change with each release and live in Micros
 
 ---
 
+Looker's managed MCP server, which queries through the LookML model, is covered in [Looker MCP server](https://precisian.io/blog/en/posts/looker-mcp-server/).
+
 If the agent wired to Power BI answers "revenue" and the number doesn't tie to finance, start by reading the measure's DAX and checking what it sums, before you debug the agent. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=power-bi-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.

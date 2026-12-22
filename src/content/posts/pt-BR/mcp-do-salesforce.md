@@ -120,4 +120,6 @@ Quando a Precisian não é a resposta: se a pergunta é operacional e mora intei
 
 **Não cobre servidores da comunidade.** Existem implementações de terceiros; não avaliamos nem recomendamos nenhuma.
 
+Por baixo do servidor está a REST API, com SOQL sobre `Opportunity` e cota diária por org: [API do Salesforce](https://precisian.io/blog/pt-BR/posts/api-do-salesforce/).
+
 Se a sua equipe já pergunta ao Salesforce pela IA, o primeiro passo é rodar a mesma pergunta de receita no CRM e no financeiro e medir a distância entre as duas somas. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-salesforce&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.

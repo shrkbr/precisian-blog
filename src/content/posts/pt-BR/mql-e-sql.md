@@ -103,4 +103,6 @@ Não traz taxa média de conversão de MQL para SQL no Brasil, porque não encon
 
 Quando o MQL mora no RD Station Marketing e o SQL no CRM, o que cada API devolve está em [API do RD Station](https://precisian.io/blog/pt-BR/posts/api-do-rd-station/).
 
+Quando o funil mora no HubSpot, o que a API entrega de negócio e estágio está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/).
+
 Se a reunião de pipeline da sua empresa discute qualidade de lead sem saber quando a regra de MQL mudou pela última vez, o primeiro passo é escrever a regra atual com data e versão. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mql-e-sql&utm_content=texto), sem compromisso de contrato.

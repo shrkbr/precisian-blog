@@ -192,4 +192,6 @@ It does not cover security: prompt injection and row-level permissions are a sep
 
 Omni's post lists other figures on the topic, which I used only as pointers. One of them shows why a number with a citation attached is not a checked number: Shen et al.'s taxonomy of text-to-SQL errors reported 29 error types in its first version, from January 2025, and the abstract of the current version, from June 2026, reports 27 ([arXiv 2501.09310](https://arxiv.org/abs/2501.09310)). Benchmark leaderboards move every week too, which is why every figure above carries a date.
 
+Metabase's official MCP server ships an `execute_sql` tool next to its metrics, covered in [Metabase MCP server](https://precisian.io/blog/en/posts/metabase-mcp-server/).
+
 If your agent returns revenue without saying which column it used, the first step is to measure the gap between its answers and finance's close on a handful of golden questions. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=governed-text-to-sql&utm_content=texto) over an isolated lake, with no contract commitment.

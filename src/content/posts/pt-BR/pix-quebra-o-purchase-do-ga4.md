@@ -123,4 +123,6 @@ Também não trago o recorte de Pix por finalidade de compra. O campo existe na 
 
 O canal que leva a confirmação do servidor até o GA4, com os prazos de 48 e 72 horas, está em [Measurement Protocol do GA4](https://precisian.io/blog/pt-BR/posts/measurement-protocol-ga4/).
 
+O que o Mercado Pago devolve de um Pix pendente, aprovado ou estornado está em [API do Mercado Pago](https://precisian.io/blog/pt-BR/posts/api-do-mercado-pago/).
+
 Se o seu GA4 fecha o mês acima da plataforma, separe por meio de pagamento antes de investigar qualquer outra coisa. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=pix-quebra-o-purchase-do-ga4&utm_content=texto), sem compromisso de contrato.

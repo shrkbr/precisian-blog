@@ -146,4 +146,6 @@ When Precisian is the wrong answer: if TikTok is your only paid channel and Ads 
 
 TikTok also runs an official MCP server over these endpoints, covered in [TikTok Ads MCP](https://precisian.io/blog/en/posts/tiktok-ads-mcp/). The same question for Pinterest is in [Pinterest Ads API](https://precisian.io/blog/en/posts/pinterest-ads-api/).
 
+Reddit's API, open without an approval step, is covered in [Reddit Ads API](https://precisian.io/blog/en/posts/reddit-ads-api/).
+
 If the ROAS your pipeline computes for TikTok doesn't match Shopify revenue, the first step is to split `cta_conversion` from `vta_conversion` for the same month and see how much of the number is purchases without a click. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=tiktok-ads-api&utm_content=texto), with no contract commitment.

@@ -131,4 +131,6 @@ Não é guia de instalação: os comandos por cliente estão na [página do MCP]
 
 ---
 
+Onde ficam a taxa, o reembolso e o valor líquido de cada cobrança na API de pagamentos está em [API do Stripe](https://precisian.io/blog/pt-BR/posts/api-do-stripe/).
+
 Se o agente e o financeiro trazem dois MRRs, abra o Billing overview › Configure e anote quem escolheu cada opção e quando. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-stripe&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
