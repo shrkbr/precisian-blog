@@ -12,7 +12,7 @@ citations: ["https://developers.hubspot.com/docs/build-with-ai/remote-mcp-server
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/HubSpot", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Sim, existe MCP oficial do HubSpot, e ele lê e escreve no seu CRM. O servidor remoto `https://mcp.hubspot.com` saiu do beta e ficou disponível para todas as contas em 13/04/2026, segundo o [changelog do HubSpot](https://developers.hubspot.com/changelog/remote-hubspot-mcp-server-is-now-generally-available) lido em 08/12/2026. A conexão usa OAuth com PKCE e *"act as that user"*: a IA vê e altera só o que a pessoa que conectou pode ver e alterar. Por isso duas pessoas podem fazer a mesma pergunta e receber respostas diferentes.
 
@@ -109,7 +109,7 @@ Sobre a última linha: o servidor foi desenhado para uso com pessoa logada, e o 
 
 No [MCP do RD Station](https://precisian.io/blog/pt-BR/posts/mcp-do-rd-station/) e no [MCP do Salesforce](https://precisian.io/blog/pt-BR/posts/mcp-do-salesforce/), a IA também herda a permissão e a definição de receita de quem conectou.
 
-O HubSpot entra no lake da Precisian como conexão adicional, ao lado de mídia, loja e ERP, num ambiente isolado por cliente na infraestrutura da Precisian. A regra de qual negócio conta como receita, e de quando ela vira fatura, fica na camada semântica, versionada; a IA do cliente consulta por MCP, API ou BI direto, sobre a mesma definição para todo mundo. É a base para um [lead scoring com dado de receita](https://precisian.io/blog/pt-BR/posts/lead-scoring-com-dado-de-receita/) e para os [dados de marketing em SaaS](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/), em que a receita vem da cobrança recorrente e não do negócio fechado.
+O HubSpot entra no lake da Precisian como conexão por API aberta, ao lado de mídia, loja e ERP, num ambiente isolado por cliente na infraestrutura da Precisian. A regra de qual negócio conta como receita, e de quando ela vira fatura, fica na camada semântica, versionada; a IA do cliente consulta por MCP, API ou BI direto, sobre a mesma definição para todo mundo. É a base para um [lead scoring com dado de receita](https://precisian.io/blog/pt-BR/posts/lead-scoring-com-dado-de-receita/) e para os [dados de marketing em SaaS](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/), em que a receita vem da cobrança recorrente e não do negócio fechado.
 
 ## Quando isso não tem conserto?
 
@@ -129,4 +129,4 @@ Quando a Precisian não é a resposta: se o time pergunta ao HubSpot só sobre o
 
 O que a API devolve do negócio, com a versão por data e o `closedate` que muda no ganho, está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/).
 
-Se a sua IA já responde perguntas de receita pelo HubSpot, o primeiro passo é fazer a mesma pergunta com duas contas de papéis diferentes e comparar os números. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-hubspot&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se a sua IA já responde perguntas de receita pelo HubSpot, o primeiro passo é fazer a mesma pergunta com duas contas de papéis diferentes e comparar os números. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-hubspot.texto).

@@ -104,7 +104,7 @@ Sources: [Reporting API overview](https://developers.klaviyo.com/en/reference/re
 
 **Give reporting its own credential.** An OAuth app or a dedicated key keeps the reporting job from fighting other tools for the account quota.
 
-That reconciliation needs both sources under one set of definitions, which is where Precisian sits. Shopify is one of the sources Precisian ingests natively into a data lake isolated per customer on Precisian's infrastructure, and Klaviyo enters the same lake as an additional source. The semantic layer holds "Klaviyo-attributed Placed Order value" and "Shopify net sales" as separate, versioned definitions, read by the customer's own AI, BI or automation through MCP, the API or a direct BI connection. The same pattern across ad platforms is in [three MCPs, three revenues](https://precisian.io/blog/en/posts/three-mcps-three-revenues/).
+That reconciliation needs both sources under one set of definitions, which is where Precisian sits. Precisian's Shopify connector is being released, with no announced date. Sources land in a data lake isolated per customer on Precisian's infrastructure, and Klaviyo enters the same lake as a connection through its open API. The semantic layer holds "Klaviyo-attributed Placed Order value" and "Shopify net sales" as separate, versioned definitions, read by the customer's own AI, BI or automation through MCP, the API or a direct BI connection. The same pattern across ad platforms is in [three MCPs, three revenues](https://precisian.io/blog/en/posts/three-mcps-three-revenues/).
 
 ## When can't you fix it?
 
@@ -120,4 +120,4 @@ When Precisian is the wrong answer: if Klaviyo is the only channel you report on
 
 It doesn't cover push, WhatsApp or RCS attribution windows: two Klaviyo help pages updated October 28, 2026 list different defaults for push opens (24 hours vs. 5 days) and WhatsApp opens (12 vs. 24 hours), so we don't state one. It doesn't cover the client-side `/client` APIs or writing data to Klaviyo. What Klaviyo's official MCP server exposes to an AI assistant is in [Klaviyo MCP server](https://precisian.io/blog/en/posts/klaviyo-mcp-server/).
 
-Pull last month's campaign report twice, once with Placed Order and once with the metric your finance team would accept, and write down the gap before anyone reads either number. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=klaviyo-api&utm_content=texto), with no contract commitment.
+Pull last month's campaign report twice, once with Placed Order and once with the metric your finance team would accept, and write down the gap before anyone reads either number. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.klaviyo-api.texto), with no contract commitment.

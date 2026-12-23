@@ -92,4 +92,4 @@ Não compara implementações de servidor MCP, não avalia ferramentas de BI esp
 
 Também não afirma nada sobre comportamento particular do Power BI ou de qualquer outro produto de BI nomeado: as características descritas aqui são as de painel como categoria, e checar o comportamento da sua instalação é trabalho de quem a opera.
 
-Se a sua fila de pedidos ad hoc cresce mais rápido do que o time consegue atender, o primeiro passo não é escolher um servidor MCP: é verificar se as definições que ele leria já existem escritas. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=mcp-server-vs-bi&utm_content=texto), sem compromisso de contrato.
+Se a sua fila de pedidos ad hoc cresce mais rápido do que o time consegue atender, o primeiro passo não é escolher um servidor MCP: é verificar se as definições que ele leria já existem escritas. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.mcp-server-vs-bi.texto), sem compromisso de contrato.

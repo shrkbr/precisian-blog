@@ -102,4 +102,4 @@ And it does not tell you which to choose. The decision turns on connector covera
 
 ---
 
-What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=build-vs-buy-data-lake&utm_content=texto), with no contract commitment.
+What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.build-vs-buy-data-lake.texto), with no contract commitment.

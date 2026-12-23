@@ -110,4 +110,4 @@ Não traz taxa de devolução do mercado brasileiro, porque não existe uma publ
 
 Este post faz parte da série sobre [dados de marketing no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/); o caso do desconto que reivindica venda está em [cupom de desconto e margem](https://precisian.io/blog/pt-BR/posts/cupom-de-desconto-e-margem/).
 
-Se a campanha com o melhor ROAS da sua conta vende a categoria que mais devolve, meça antes de tudo quantos dias separam a compra do reembolso. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=devolucao-no-ecommerce-e-roas&utm_content=texto), sem compromisso de contrato.
+Se a campanha com o melhor ROAS da sua conta vende a categoria que mais devolve, meça antes de tudo quantos dias separam a compra do reembolso. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.devolucao-no-ecommerce-e-roas.texto#diagnostico), sem compromisso de contrato.

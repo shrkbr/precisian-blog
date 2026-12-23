@@ -106,7 +106,7 @@ Importa também porque o MRR alimenta as métricas de cima. O CAC payback usa AR
 
 ## Onde a Precisian entra?
 
-A Precisian recebe mídia, GA4 e RD Station num data lake isolado por cliente, na infraestrutura dela; o billing entra no mesmo lake como conexão adicional. A definição de MRR e ARR que a empresa escolheu fica versionada na camada semântica, e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. As definições da camada semântica são do cliente, como o dado. A Precisian não decide qual definição é a certa e não entrega painel.
+A Precisian recebe mídia, GA4 e RD Station num data lake isolado por cliente, na infraestrutura dela; o billing entra no mesmo lake como conexão por API aberta. A definição de MRR e ARR que a empresa escolheu fica versionada na camada semântica, e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. As definições da camada semântica são do cliente, como o dado. A Precisian não decide qual definição é a certa e não entrega painel.
 
 ## O que este artigo não cobre?
 
@@ -116,4 +116,4 @@ Quando o MRR vem pronto do Stripe, a definição é a dele; o que o servidor MCP
 
 O que a API de pagamentos do Stripe devolve, e por que o MRR não sai dela, está em [API do Stripe](https://precisian.io/blog/pt-BR/posts/api-do-stripe/).
 
-Se o MRR do billing e o da planilha do board não batem, o primeiro passo é escrever as cinco decisões acima e recalcular os dois com elas. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mrr-e-arr&utm_content=texto), sem compromisso de contrato.
+Se o MRR do billing e o da planilha do board não batem, o primeiro passo é escrever as cinco decisões acima e recalcular os dois com elas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.mrr-e-arr.texto#diagnostico), sem compromisso de contrato.

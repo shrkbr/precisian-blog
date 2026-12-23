@@ -138,4 +138,4 @@ And it carries no last-updated date for the pages cited, because none of them ex
 
 ---
 
-If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=product-not-showing-google-shopping&utm_content=texto), with no contract commitment.
+If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.product-not-showing-google-shopping.texto), with no contract commitment.

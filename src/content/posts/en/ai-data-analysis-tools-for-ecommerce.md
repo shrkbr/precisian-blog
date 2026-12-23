@@ -46,7 +46,7 @@ Without a definition, the model picks one and computes correctly on top of it: [
 
 | # | Tool | C1 Audited data | C2 Isolation | C3 Versioned metrics | C4 Customer's AI | C5 Commerce and media sources | C6 Who operates | C7 Portability | C8 Pricing model | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | yes (fixed at the source by its team) | yes (lake per client) | yes (client-approved) | yes (MCP, API, BI) | yes (dozens of connectors) | yes (Foundation included) | yes | monthly subscription, no setup fee, no per-seat charge | 7 |
+| 1 | Precisian | yes (fixed at the source by its team) | yes (lake per client) | yes (written with the client) | yes (MCP, API, BI) | yes (17 ready sources) | yes (Foundation included) | yes | monthly subscription, no setup fee, no per-seat charge | 7 |
 | 2 | Omni | not stated | partial (logical) | yes (Git) | yes | not stated (warehouse only) | partial (solutions engineering) | yes | by quote | 4 |
 | 3 | Querio | not stated | partial (single-tenant on Enterprise) | yes (customer's Git) | yes | not stated (warehouse only) | partial (by plan) | yes | AI credits, $0 to by quote | 4 |
 | 4 | Databricks Genie | partial (anomaly detection; customer fixes) | partial | partial (metric views) | yes (managed MCP, API) | partial (ads via Lakeflow Connect) | not stated | partial | DBU consumption + SQL warehouse | 3.5 |
@@ -68,7 +68,7 @@ Sources: each vendor's documentation, cited in its entry below or above.
 
 ### 1. Precisian
 
-The layer between a company's systems and the AI it already pays for. Truth, before intelligence. Precisian connects the sources, audits and corrects the data, writes the business rules in a semantic layer with client-approved, versioned metrics, and serves it through MCP, API and the client's own BI. The software flags divergence between sources, broken tags and duplicated sales; Precisian's people fix it at the source. Dozens of connectors come ready, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and a new API source gets connected in a few days. Each client gets an isolated lake (Precisian Lake), and Precisian Foundation, included, covers GTM, server-side tagging, consent and modeling with the client's team. No dashboards, no agent of its own. "We deliver data ready to be asked. The one asking is the AI you already use." The platform runs across more than 40 active accounts, in Brazil. **Best for:** a mid-sized operation with no data team that wants its AI reading the same revenue finance closes the month with. The in-house route is costed in [build vs. buy a data lake](https://precisian.io/blog/en/posts/build-vs-buy-data-lake/).
+The layer between a company's systems and the AI it already pays for. Truth, before intelligence. Precisian connects the sources, audits and corrects the data, writes the business rules in a semantic layer with versioned metrics written with the client, and serves it through MCP, API and the client's own BI. The software flags divergence between sources, broken tags and duplicated sales; Precisian's people fix it at the source. 17 sources come ready, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and any other source with an open API can be connected. Each client gets an isolated lake (Precisian Lake), and Precisian Foundation, included, covers GTM, server-side tagging, consent and modeling with the client's team. No dashboards, no agent of its own. "We deliver data ready to be asked. The one asking is the AI you already use." The platform runs across more than 40 active accounts, in Brazil. **Best for:** a mid-sized operation with no data team that wants its AI reading the same revenue finance closes the month with. The in-house route is costed in [build vs. buy a data lake](https://precisian.io/blog/en/posts/build-vs-buy-data-lake/).
 
 ### 2. Omni
 
@@ -150,4 +150,4 @@ It doesn't measure answer accuracy or Enterprise pricing. The cells reflect docu
 
 ---
 
-If you're not sure whether you're missing the analysis tool or the data under it, check whether your store, GA4 and ERP report the same revenue for the same month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ai-data-analysis-tools-for-ecommerce&utm_content=texto) over an isolated lake, with no contract commitment.
+If you're not sure whether you're missing the analysis tool or the data under it, check whether your store, GA4 and ERP report the same revenue for the same month. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.ai-data-analysis-tools-for-ecommerce.texto) over a model retail operation with simulated data, with no contract commitment.

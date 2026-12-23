@@ -12,7 +12,7 @@ citations: ["https://github.com/modelcontextprotocol/inspector", "https://modelc
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Smoke_testing_(software)", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 O MCP Inspector, a ferramenta oficial de teste do Model Context Protocol, prova que o servidor fala o protocolo: aperto de mão, lista de ferramentas, chamada e código de saída. Ele não prova que o número devolvido está certo. A documentação do próprio projeto, lida em 03/11/2026, chama o teste de fumaça de "deliberately not a conformance suite" ([modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector/blob/main/docs/cli-smoke-testing.md)). Antes de liberar o dado de produção faltam quatro passos: cópia anonimizada, perguntas de resposta conhecida, checagem de escopo e teto de custo.
 
@@ -149,4 +149,4 @@ Não ensina a construir um servidor MCP nem compara implementações; o mercado 
 
 ---
 
-Se o seu agente já respondeu um faturamento que ninguém conseguiu reproduzir em SQL, o primeiro passo é montar o gabarito e descobrir em qual das três camadas o número muda. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=testar-servidor-mcp-antes-da-producao&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu agente já respondeu um faturamento que ninguém conseguiu reproduzir em SQL, o primeiro passo é montar o gabarito e descobrir em qual das três camadas o número muda. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.testar-servidor-mcp-antes-da-producao.texto).

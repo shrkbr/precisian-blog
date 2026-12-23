@@ -122,4 +122,4 @@ The re-identification studies cited measure the US population. They show how lit
 
 ---
 
-If your AI agent reads the full customer table today, the first step is to measure which personal columns it can reach and which of its questions actually need them. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ai-agent-customer-context-without-pii&utm_content=texto) over an isolated lake, with no contract commitment.
+If your AI agent reads the full customer table today, the first step is to measure which personal columns it can reach and which of its questions actually need them. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.ai-agent-customer-context-without-pii.texto) over a model retail operation with simulated data, with no contract commitment.

@@ -125,10 +125,10 @@ The funnel has the same mismatch. `stage_id` points to a stage in the sales pipe
 
 ## Where does Precisian fit?
 
-Pipedrive isn't one of Precisian's native connectors; it comes into the lake as an additional connection, next to native sources such as Google Ads, Meta and LinkedIn. Everything lands in a data lake isolated per client on Precisian's infrastructure. The definitions of closed-won, billed and collected, and the key between deal and invoice, are written and versioned in the semantic layer. The client's own AI, BI or automation consumes them through MCP, API or a direct BI connection.
+Pipedrive isn't one of Precisian's native connectors; it comes into the lake as a connection through its open API, next to native sources such as Google Ads, Meta and LinkedIn. Everything lands in a data lake isolated per client on Precisian's infrastructure. The definitions of closed-won, billed and collected, and the key between deal and invoice, are written and versioned in the semantic layer. The client's own AI, BI or automation consumes them through MCP, API or a direct BI connection.
 
 ## What does this article not cover?
 
 Writes through the API (creating and editing deals), leads, activities and email sync.
 
-Take last quarter's closed-won deals and count how many have an invoice in the same quarter, and how far their `value` sits from the billed amount. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=pipedrive-api&utm_content=texto), with no contract commitment.
+Take last quarter's closed-won deals and count how many have an invoice in the same quarter, and how far their `value` sits from the billed amount. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.pipedrive-api.texto), with no contract commitment.

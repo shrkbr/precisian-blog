@@ -95,7 +95,7 @@ Quando o pipeline vira meta. A partir do momento em que o marketing é cobrado p
 
 E importa quando alguém pergunta à IA "qual campanha gera SQL que fecha?". A resposta exige o MQL do CRM, a campanha da plataforma de mídia e o contrato do billing, cada um com a definição da época, ligados pela mesma conta.
 
-Na Precisian, mídia, analytics e RD Station (como descrito em [MCP do RD Station](https://precisian.io/blog/pt-BR/posts/mcp-do-rd-station/)) entram no lake isolado por cliente, na infraestrutura da Precisian; outro CRM e o billing entram como conexão adicional. A regra de MQL e SQL fica registrada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) com versão e data de vigência, e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel nem a leitura do funil.
+Na Precisian, mídia, analytics e RD Station (como descrito em [MCP do RD Station](https://precisian.io/blog/pt-BR/posts/mcp-do-rd-station/)) entram no lake isolado por cliente, na infraestrutura da Precisian; outro CRM e o billing entram como conexão por API aberta. A regra de MQL e SQL fica registrada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) com versão e data de vigência, e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel nem a leitura do funil.
 
 ## O que este artigo não cobre?
 
@@ -105,4 +105,4 @@ Quando o MQL mora no RD Station Marketing e o SQL no CRM, o que cada API devolve
 
 Quando o funil mora no HubSpot, o que a API entrega de negócio e estágio está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/).
 
-Se a reunião de pipeline da sua empresa discute qualidade de lead sem saber quando a regra de MQL mudou pela última vez, o primeiro passo é escrever a regra atual com data e versão. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mql-e-sql&utm_content=texto), sem compromisso de contrato.
+Se a reunião de pipeline da sua empresa discute qualidade de lead sem saber quando a regra de MQL mudou pela última vez, o primeiro passo é escrever a regra atual com data e versão. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.mql-e-sql.texto#diagnostico), sem compromisso de contrato.

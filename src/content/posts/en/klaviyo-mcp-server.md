@@ -117,7 +117,7 @@ Then ask the assistant the same question twice: "Klaviyo-attributed revenue for 
 
 **4. Keep identifiers out of the prompt path.** Segment-level counts answer most marketing questions; profile-level reads with email and location rarely need to reach the model.
 
-Step 3 is the part Precisian handles. Shopify is one of the sources Precisian ingests automatically into a data lake isolated per customer, on Precisian's infrastructure; Klaviyo data enters the lake as an additional source. On top sits a semantic layer where "net revenue" and "email-attributed placed order value" are separate, versioned definitions, and access runs through Precisian's MCP server, the API or the customer's BI. The assistant asks for the definition by name instead of choosing which revenue to sum.
+Step 3 is the part Precisian handles. Precisian's Shopify connector is being released, with no announced date. Sources land in a data lake isolated per customer, on Precisian's infrastructure; Klaviyo data enters the lake as a connection through its open API. On top sits a semantic layer where "net revenue" and "email-attributed placed order value" are separate, versioned definitions, and access runs through Precisian's MCP server, the API or the customer's BI. The assistant asks for the definition by name instead of choosing which revenue to sum.
 
 ## When can't you fix it?
 
@@ -137,4 +137,4 @@ It doesn't cover rate limits for the MCP server: Klaviyo publishes per-endpoint 
 
 The reporting endpoints behind those numbers, and their 225-calls-a-day cap, are in [Klaviyo API](https://precisian.io/blog/en/posts/klaviyo-api/).
 
-If your assistant already reports email revenue from Klaviyo, pull November's canceled and refunded Shopify orders and check how many of them Klaviyo still credits. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=klaviyo-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If your assistant already reports email revenue from Klaviyo, pull November's canceled and refunded Shopify orders and check how many of them Klaviyo still credits. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.klaviyo-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

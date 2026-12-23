@@ -15,9 +15,9 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 7
 cta: ficha
 ---
-Para o varejo médio sem time de dados que quer perguntar no Claude, no ChatGPT ou no agente próprio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve e versiona a definição de "receita" com o seu time e conecta fonte nova em alguns dias. A Biso faz bem outra coisa: painel pronto e um agente de IA que mora dentro da plataforma. Em 27/10/2026, a página de integrações da Biso lista mais de 30 conectores, entre eles VTEX, Magento, Linx, TOTVS, Bling e Tiny ([Biso](https://www.biso.digital/conecte)).
+Para o varejo médio sem time de dados que quer perguntar no Claude, no ChatGPT ou no agente próprio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve e versiona a definição de "receita" com o seu time e conecta qualquer fonte com API aberta. A Biso faz bem outra coisa: painel pronto e um agente de IA que mora dentro da plataforma. Em 27/10/2026, a página de integrações da Biso lista mais de 30 conectores, entre eles VTEX, Magento, Linx, TOTVS, Bling e Tiny ([Biso](https://www.biso.digital/conecte)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-biso&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-biso.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
 
 Este comparativo foi escrito pela Precisian, que é uma das duas opções. Por isso os critérios vêm declarados antes da tabela, cada célula sobre a Biso tem fonte no site dela, e há uma seção sobre quando a Biso é a escolha certa.
 
@@ -25,7 +25,7 @@ Este comparativo foi escrito pela Precisian, que é uma das duas opções. Por i
 
 A **Biso** se descreve como "plataforma conversacional de inteligência de dados" para varejo ([Biso](https://www.biso.digital/), consultado em 27/10/2026). Ela junta vendas, mídia, canais e estoque numa visão única, com módulos de e-commerce, marketplace, app e loja física, e põe por cima o Agente Biso, que, nas palavras do site, "apresenta contexto, causas prováveis, ações sugeridas, área responsável e indicadores que devem ser acompanhados". As Tarefas Agendadas repetem a análise e acompanham a execução. A empresa foi fundada por Breno Berman, que é o CEO, e lançou o agente em 2025, segundo a linha do tempo da [página institucional](https://www.biso.digital/quem-somos).
 
-A **Precisian** é a camada entre os sistemas do varejo e a IA que ele já contratou. Cobre todas as camadas do dado: coleta, integração, data lake isolado por cliente, auditoria e correção, a [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) (onde as métricas têm definição única, versionada e aprovada pelo cliente) e o acesso por MCP, API e BI. O software sinaliza o erro e gente da Precisian conserta na origem. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
+A **Precisian** é a camada entre os sistemas do varejo e a IA que ele já contratou. Cobre todas as camadas do dado: coleta, integração, data lake isolado por cliente, auditoria e correção, a [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) (onde as métricas têm definição única, versionada e escrita com o cliente) e o acesso por MCP, API e BI. O software sinaliza o erro e gente da Precisian conserta na origem. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
 
 A Biso entrega a resposta dentro dela. A Precisian garante que a resposta da sua IA parte de um dado conferido.
 
@@ -35,7 +35,7 @@ O leitor que temos em mente é o varejo brasileiro de médio porte, com loja pr�
 
 1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **C2 · Dado isolado por cliente.** O dado de cada cliente vive separado ou num banco compartilhado?
-3. **C3 · Definição de métrica versionada.** Existe um lugar onde "receita", "pedido" e "ROAS" estão escritos, versionados e aprovados pelo cliente?
+3. **C3 · Definição de métrica versionada.** Existe um lugar onde "receita", "pedido" e "ROAS" estão escritos com o cliente e versionados?
 4. **C4 · Acesso pela IA do próprio cliente.** Dá para ligar o Claude ou o ChatGPT ao dado, por MCP ou API, sem passar pelo front do fornecedor?
 5. **C5 · Fontes do e-commerce brasileiro.** Conecta VTEX, Magento, ERP e mídia?
 6. **C6 · Quem opera o dado.** Há gente do fornecedor cuidando de coleta, integração e modelagem?
@@ -50,9 +50,9 @@ A qualidade do painel e a das recomendações do agente não entram na régua, p
 |---|---|---|
 | C1 · Dado auditado antes da decisão | **Não declarado**. O Agente Biso aponta "causas prováveis" de desvio de negócio; conferência e correção do dado de origem não são descritas | **Sim**: camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | **Sim**, declarado na política de privacidade: "os dados de cada cliente são armazenados separadamente" | **Sim**: data lake isolado por cliente, na infraestrutura da Precisian |
-| C3 · Definição de métrica versionada | **Não declarado**. Há dicionário de dados da API, com a estrutura de pedido aceita | **Sim**: camada semântica com definição única, versionada (data, autor, histórico) e aprovada pelo cliente |
+| C3 · Definição de métrica versionada | **Não declarado**. Há dicionário de dados da API, com a estrutura de pedido aceita | **Sim**: camada semântica com definição única, versionada (data, autor, histórico) e escrita com o cliente |
 | C4 · Acesso pela IA do próprio cliente | **Parcial**: API BaaS que recebe e devolve pedido, produto, pagamento e estoque; MCP não citado; a IA conversacional é o Agente Biso, na plataforma | **Sim**: MCP, API e BI do cliente, inclusos; sem front próprio |
-| C5 · Fontes do e-commerce brasileiro | **Sim**: VTEX, Wake, Magento, Linx, Shopify, TOTVS, Bling, Tiny, Omie, Sankhya, Anymarket, Plugg.to, Meta, Google Ads, GA4. TikTok não citado | **Sim**: dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce brasileiro | **Sim**: VTEX, Wake, Magento, Linx, Shopify, TOTVS, Bling, Tiny, Omie, Sankhya, Anymarket, Plugg.to, Meta, Google Ads, GA4. TikTok não citado | **Sim**: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não declarado** como serviço incluso; rede de agências parceiras | **Sim**: Precisian Foundation inclusa (coleta, integrações, sustentação e modelagem com o cliente) |
 | C7 · Propriedade e portabilidade | **Não declarado**. A política fixa retenção do dado do cliente até 30 dias após a rescisão; exportação não é tratada | **Sim**: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
 | C8 · Modelo comercial | Plataforma por assinatura (nossa leitura); preço não publicado, contratação por demonstração | Assinatura mensal, sem setup e sem cobrança por assento |
@@ -91,4 +91,4 @@ Não testei a plataforma da Biso nem o Agente Biso; tudo o que está aqui sobre 
 
 ---
 
-Se a sua IA já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-biso&utm_content=texto), sem compromisso de contrato.
+Se a sua IA já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biso.texto), sem compromisso de contrato.

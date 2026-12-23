@@ -91,7 +91,21 @@ const cta = resolveCta(post.data, lang, position)
       cards.forEach((c) => io.observe(c))
     }
     document.addEventListener('click', (ev) => {
-      const a = (ev.target as HTMLElement).closest<HTMLAnchorElement>('[data-cta-button]')
+      const target = ev.target as HTMLElement
+      // Link de CTA no corpo do texto: carrega `origem=blog.<slug>.<posição>`.
+      const inline = target.closest<HTMLAnchorElement>('a[href*="origem=blog."]')
+      if (inline && !inline.closest('[data-cta]') && cards[0]) {
+        w.dataLayer!.push({
+          event: 'cta_click',
+          cta_name: 'texto',
+          cta_position: 'texto',
+          post_slug: cards[0].dataset.postSlug,
+          post_lang: cards[0].dataset.postLang,
+          cta_href: inline.href,
+        })
+        return
+      }
+      const a = target.closest<HTMLAnchorElement>('[data-cta-button]')
       const card = a?.closest<HTMLElement>('[data-cta]')
       if (a && card) push('cta_click', card, { cta_button: a.dataset.ctaButton, cta_href: a.href })
     })

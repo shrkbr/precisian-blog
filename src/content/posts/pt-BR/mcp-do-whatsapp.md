@@ -12,7 +12,7 @@ citations: ["https://developers.facebook.com/blog/post/2026/09/15/whatsapp-busin
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://pt.wikipedia.org/wiki/WhatsApp", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 10
-cta: demo
+cta: newsletter
 ---
 Existe um MCP oficial do WhatsApp, e ele não lê conversa. A Meta anunciou o WhatsApp Business Tools MCP em 15/09/2026 ([blog da Meta for Developers](https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/)), e a documentação, atualizada em 29/10/2026, lista 18 ferramentas para configurar conta, número, template e webhook e para enviar mensagem ([Meta for Developers](https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp), lida em 23/11/2026). Os servidores que leem o histórico de chat são projetos de comunidade, não da Meta.
 
@@ -131,4 +131,4 @@ Registro de método: as páginas da [Meta for Developers](https://developers.fac
 
 ---
 
-Se o seu time quer perguntar à IA o que acontece no WhatsApp da loja, o primeiro passo é decidir que métrica responde a pergunta antes de decidir que servidor lê a conversa. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-whatsapp&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu time quer perguntar à IA o que acontece no WhatsApp da loja, o primeiro passo é decidir que métrica responde a pergunta antes de decidir que servidor lê a conversa. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-whatsapp.texto).

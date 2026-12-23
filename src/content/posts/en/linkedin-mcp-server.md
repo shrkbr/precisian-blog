@@ -92,7 +92,7 @@ None of LinkedIn's terms mention AI. We searched the Marketing API Terms (revise
 
 ## Where does Precisian fit?
 
-Each Precisian client gets its own lake, isolated on Precisian's infrastructure, with LinkedIn, Google Ads and Meta ingested automatically and the CRM entering as an additional connection. "Pipeline sourced by LinkedIn" is then one versioned definition in the semantic layer, with the attribution window recorded next to it. A RevOps agent asks for that definition over MCP or API, instead of calling the Marketing API live on whoever's token is at hand.
+Each Precisian client gets its own lake, isolated on Precisian's infrastructure, with LinkedIn, Google Ads and Meta ingested automatically and the CRM entering as a connection through its open API. "Pipeline sourced by LinkedIn" is then one versioned definition in the semantic layer, with the attribution window recorded next to it. A RevOps agent asks for that definition over MCP or API, instead of calling the Marketing API live on whoever's token is at hand.
 
 ## When can't it be fixed?
 
@@ -108,4 +108,4 @@ When Precisian is the wrong answer: if your team only asks LinkedIn questions th
 
 **MCP servers for member profiles and organic posting**, which use other scopes (`w_member_social`, Community Management API). **The Conversions API in depth**, covered in [LinkedIn Conversions API](https://precisian.io/blog/en/posts/linkedin-conversions-api/). **A ranking of community servers**, which we don't do.
 
-If you're about to hand LinkedIn Ads to an agent, first list the scopes it requests and who will authorize it. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=linkedin-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If you're about to hand LinkedIn Ads to an agent, first list the scopes it requests and who will authorize it. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.linkedin-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

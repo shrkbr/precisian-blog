@@ -115,7 +115,7 @@ Two more settings change the count. `attributionType` defaults to `LAST_TOUCH_BY
 4. **Validate the batch before sending.** Per the [Conversions API](https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads-reporting/conversions-api) page, one invalid record fails the whole batch of up to 5,000.
 5. **Pin the version.** Plan the move off `202601` before January 15, 2027.
 
-In a Precisian lake, isolated per client on Precisian's infrastructure, the LinkedIn data is ingested automatically and the CRM arrives as an additional connection, so the events you sent and the stages your CRM recorded sit side by side. The semantic layer then records, versioned, which number answers which question: LinkedIn's `SALES_QUALIFIED_LEAD` count under a given window, the SQL count in the CRM, or pipeline created. The [LinkedIn MCP server](https://precisian.io/blog/en/posts/linkedin-mcp-server/) article covers what an AI agent sees when it reads LinkedIn directly instead.
+In a Precisian lake, isolated per client on Precisian's infrastructure, the LinkedIn data is ingested automatically and the CRM arrives as a connection through its open API, so the events you sent and the stages your CRM recorded sit side by side. The semantic layer then records, versioned, which number answers which question: LinkedIn's `SALES_QUALIFIED_LEAD` count under a given window, the SQL count in the CRM, or pipeline created. The [LinkedIn MCP server](https://precisian.io/blog/en/posts/linkedin-mcp-server/) article covers what an AI agent sees when it reads LinkedIn directly instead.
 
 ## When can't the Conversions API fix it?
 
@@ -133,4 +133,4 @@ When Precisian is the wrong answer: if the only goal is letting LinkedIn optimiz
 
 **Insight Tag installation**, **Lead Gen Form sync** (the Lead Sync API) and **Matched Audiences** uploads, which use other endpoints and scopes. We also don't evaluate the partner integrations.
 
-If your SQL conversion in Campaign Manager doesn't match the SQLs your CRM sent, start by comparing the events sent, the events matched and the window saved on the rule for the same week. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=linkedin-conversions-api&utm_content=texto), with no contract commitment.
+If your SQL conversion in Campaign Manager doesn't match the SQLs your CRM sent, start by comparing the events sent, the events matched and the window saved on the rule for the same week. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.linkedin-conversions-api.texto), with no contract commitment.

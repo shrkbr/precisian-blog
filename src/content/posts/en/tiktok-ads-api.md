@@ -126,7 +126,7 @@ What TikTok's docs ask of a pipeline:
 
 Orders, refunds and revenue come from Shopify. TikTok only knows a purchase if the Pixel or the Events API sent it (`/event/track/`, with `event_id` for deduplication) ([Events API 2.0](https://business-api.tiktok.com/portal/docs/events-api-2.0/v1.3)).
 
-Precisian collects TikTok, Meta and Google Ads automatically into each client's lake, isolated on Precisian's infrastructure, next to the Shopify orders. Which cost and which conversion answer which question lives in the semantic layer, versioned, and the client's own AI, BI or automation reads it. It's the same discipline as [the Meta Ads API](https://precisian.io/blog/en/posts/meta-ads-api/) and [the Google Ads API](https://precisian.io/blog/en/posts/google-ads-api/).
+Precisian collects TikTok, Meta and Google Ads automatically into each client's lake, isolated on Precisian's infrastructure, next to the VTEX or Magento orders. Which cost and which conversion answer which question lives in the semantic layer, versioned, and the client's own AI, BI or automation reads it. It's the same discipline as [the Meta Ads API](https://precisian.io/blog/en/posts/meta-ads-api/) and [the Google Ads API](https://precisian.io/blog/en/posts/google-ads-api/).
 
 ## When can't it be fixed?
 
@@ -148,4 +148,4 @@ TikTok also runs an official MCP server over these endpoints, covered in [TikTok
 
 Reddit's API, open without an approval step, is covered in [Reddit Ads API](https://precisian.io/blog/en/posts/reddit-ads-api/).
 
-If the ROAS your pipeline computes for TikTok doesn't match Shopify revenue, the first step is to split `cta_conversion` from `vta_conversion` for the same month and see how much of the number is purchases without a click. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=tiktok-ads-api&utm_content=texto), with no contract commitment.
+If the ROAS your pipeline computes for TikTok doesn't match Shopify revenue, the first step is to split `cta_conversion` from `vta_conversion` for the same month and see how much of the number is purchases without a click. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.tiktok-ads-api.texto), with no contract commitment.

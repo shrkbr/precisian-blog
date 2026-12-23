@@ -12,7 +12,7 @@ citations: ["https://developers.mercadolivre.com.br/pt-br/server-mcp", "https://
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://pt.wikipedia.org/wiki/Mercado_Livre", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 O MCP oficial do Mercado Livre responde sobre a documentação para desenvolvedores, não sobre a sua conta de vendedor. Na página oficial, criada em 16/06/2025 e atualizada em 10/09/2026, o servidor `https://mcp.mercadolibre.com/devsite/v1/mcp` expõe duas ferramentas, `search_documentation` e `get_documentation_page` ([Mercado Livre Developers](https://developers.mercadolivre.com.br/pt-br/server-mcp), lida em 16/11/2026). Nenhuma das duas lê pedido, venda, anúncio, frete ou reclamação.
 
@@ -123,4 +123,4 @@ Registro de método: o portal developers.mercadolivre.com.br responde 403 a `cur
 
 ---
 
-Se o seu time já pergunta ao assistente quanto o Mercado Livre vendeu e recebe uma resposta, o primeiro passo é conferir de qual servidor ela veio e qual definição de venda ela usou. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-mercado-livre&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu time já pergunta ao assistente quanto o Mercado Livre vendeu e recebe uma resposta, o primeiro passo é conferir de qual servidor ela veio e qual definição de venda ela usou. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-mercado-livre.texto).

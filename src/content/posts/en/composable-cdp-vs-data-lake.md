@@ -98,4 +98,4 @@ It doesn't quote CDP pricing, because neither [Twilio](https://www.twilio.com/en
 
 ---
 
-If the open question in your business is "what did this campaign actually sell" rather than "who gets the next message," the first step is measuring the gap between what the ad platforms report and what your store booked. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=composable-cdp-vs-data-lake&utm_content=texto), with no contract commitment.
+If the open question in your business is "what did this campaign actually sell" rather than "who gets the next message," the first step is measuring the gap between what the ad platforms report and what your store booked. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.composable-cdp-vs-data-lake.texto), with no contract commitment.

@@ -125,10 +125,10 @@ O funil tem o mesmo descompasso. `stage_id` aponta para uma etapa do funil de ve
 
 ## Onde a Precisian entra?
 
-O Pipedrive não está entre os conectores nativos da Precisian: entra no lake como conexão adicional, ao lado do RD Station, do Google Ads e da Meta, que são nativos. Tudo cai num data lake isolado por cliente, na infraestrutura da Precisian. As definições de negócio ganho, faturado e recebido, e a chave entre negócio e nota, são registradas na camada semântica, com versão. A IA, o BI ou a automação do próprio cliente lê essas definições por MCP, API ou BI direto.
+O Pipedrive não está entre os conectores nativos da Precisian: entra no lake como conexão por API aberta, ao lado do RD Station, do Google Ads e da Meta, que são nativos. Tudo cai num data lake isolado por cliente, na infraestrutura da Precisian. As definições de negócio ganho, faturado e recebido, e a chave entre negócio e nota, são registradas na camada semântica, com versão. A IA, o BI ou a automação do próprio cliente lê essas definições por MCP, API ou BI direto.
 
 ## O que este artigo não cobre?
 
 Ficam de fora a escrita pela API (criar e editar negócios), os leads, as atividades e os e-mails do Pipedrive. O mesmo recorte para outro CRM está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/), e o lado do lead que nasce no marketing está em [API do RD Station](https://precisian.io/blog/pt-BR/posts/api-do-rd-station/).
 
-Separe, no último trimestre fechado, quantos negócios ganhos têm nota emitida no mesmo mês e quanto o `value` deles difere do valor faturado. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-pipedrive&utm_content=texto), sem compromisso de contrato.
+Separe, no último trimestre fechado, quantos negócios ganhos têm nota emitida no mesmo mês e quanto o `value` deles difere do valor faturado. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-pipedrive.texto#diagnostico), sem compromisso de contrato.

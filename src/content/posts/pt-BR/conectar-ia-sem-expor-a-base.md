@@ -12,7 +12,7 @@ citations: ["https://modelcontextprotocol.io/specification/2026-07-28/basic/auth
 about: ["https://en.wikipedia.org/wiki/Row-level_security", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 A especificação do Model Context Protocol não obriga ninguém a autenticar. O texto é literal: "Authorization is OPTIONAL for MCP implementations" ([spec MCP, revisão 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)). Conectar um agente de IA aos dados da empresa com segurança, portanto, não é seguir o protocolo, é acrescentar o que o protocolo deixou de fora.
 
@@ -109,4 +109,4 @@ Deixei de fora, de propósito, três coisas que seriam tentadoras. Uma taxonomia
 
 Nenhum dos três entra aqui. A regra é a mesma que torna este texto útil: se não dá para abrir a fonte, não dá para citar.
 
-Se um agente de IA está prestes a ganhar acesso à sua base, o primeiro passo não é escolher o servidor MCP, é conferir com que papel ele vai se conectar. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=conectar-ia-sem-expor-a-base&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente de IA está prestes a ganhar acesso à sua base, o primeiro passo não é escolher o servidor MCP, é conferir com que papel ele vai se conectar. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.conectar-ia-sem-expor-a-base.texto).

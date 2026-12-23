@@ -105,4 +105,4 @@ Não compara ferramentas de linhagem nem catálogos. Não detalha a implementaç
 
 E o exemplo de ROAS deste texto é sintético. Os quatro valores servem para mostrar o mecanismo, não para estimar a divergência de nenhuma operação real.
 
-Se o ROAS do seu relatório não bate com o que o financeiro vê e ninguém consegue dizer em qual etapa os dois se separaram, o primeiro passo é rastrear um único número até os pedidos de origem, filtro por filtro. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=linhagem-de-dados&utm_content=texto).
+Se o ROAS do seu relatório não bate com o que o financeiro vê e ninguém consegue dizer em qual etapa os dois se separaram, o primeiro passo é rastrear um único número até os pedidos de origem, filtro por filtro. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.linhagem-de-dados.texto).

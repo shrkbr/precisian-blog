@@ -95,7 +95,7 @@ E quando não precisa: com uma loja, uma plataforma de mídia e perguntas que ca
 
 ## Onde a Precisian entra?
 
-A entrega da Precisian é um data lake isolado por cliente, na infraestrutura da Precisian, com o histórico completo do contrato, conectores mantidos e a camada semântica por cima. O formato das tabelas por dentro é decisão de engenharia nossa e não muda o que importa a quem consulta: a definição de receita é uma, versionada e aprovada pelo cliente, e é lida pela IA, pela API ou pelo BI que o time já usa. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo.
+A entrega da Precisian é um data lake isolado por cliente, na infraestrutura da Precisian, com o histórico completo do contrato, conectores mantidos e a camada semântica por cima. O formato das tabelas por dentro é decisão de engenharia nossa e não muda o que importa a quem consulta: a definição de receita é uma, versionada e escrita com o cliente, e é lida pela IA, pela API ou pelo BI que o time já usa. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo.
 
 ## O que este artigo não cobre?
 
@@ -105,4 +105,4 @@ Não compara Delta Lake, Iceberg e Hudi em desempenho; os números que circulam 
 
 Como um agente de IA consulta um lakehouse Databricks por MCP está em [MCP do Databricks](https://precisian.io/blog/pt-BR/posts/mcp-do-databricks/).
 
-Se a sua operação já tem uma cópia de pedidos no lake e outra no warehouse, o primeiro passo é comparar as duas no mesmo dia e contar quantos pedidos divergem, e em qual status. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-lakehouse&utm_content=texto).
+Se a sua operação já tem uma cópia de pedidos no lake e outra no warehouse, o primeiro passo é comparar as duas no mesmo dia e contar quantos pedidos divergem, e em qual status. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.o-que-e-lakehouse.texto).

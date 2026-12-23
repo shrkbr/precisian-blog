@@ -15,9 +15,9 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
 ---
-Para o varejo de médio porte com VTEX ou Magento, ERP e vários canais, sem time de dados, que quer a própria IA respondendo com números defensáveis, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e tem dezenas de conectores prontos. A Prax faz bem outra coisa: painel pronto e CRM de WhatsApp para a loja pequena, em autosserviço. As duas ligam o Claude e o ChatGPT ao dado da loja por MCP. A Prax declara atender "mais de 2.600 lojas no Brasil" e deixar o dado disponível cerca de 3 horas depois da integração ([Prax, consultado em 27/10/2026](https://www.prax.ai)).
+Para o varejo de médio porte com VTEX ou Magento, ERP e vários canais, sem time de dados, que quer a própria IA respondendo com números defensáveis, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e tem 17 fontes prontas. A Prax faz bem outra coisa: painel pronto e CRM de WhatsApp para a loja pequena, em autosserviço. As duas ligam o Claude e o ChatGPT ao dado da loja por MCP. A Prax declara atender "mais de 2.600 lojas no Brasil" e deixar o dado disponível cerca de 3 horas depois da integração ([Prax, consultado em 27/10/2026](https://www.prax.ai)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-prax&utm_content=topo)). Os casos em que a Prax faz mais sentido estão na seção "Quando escolher a Prax, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-prax.topo)). Os casos em que a Prax faz mais sentido estão na seção "Quando escolher a Prax, e não a Precisian?", abaixo.
 
 A diferença está no que acontece antes do MCP. Na Prax, as métricas chegam prontas, definidas pelo produto, e o centro da oferta são os painéis e o CRM de WhatsApp. Na Precisian, o dado passa por uma camada de serviço que confere e corrige divergências entre fontes, e a entrega termina numa camada semântica em que "receita", "pedido" e "ROAS" estão escritos com o seu time, versionados e aprovados, sobre um data lake isolado por cliente.
 
@@ -29,7 +29,7 @@ Os critérios foram escolhidos para um leitor específico: e-commerce ou varejo 
 
 1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **C2 · Dado isolado por cliente.** O dado de cada cliente vive num ambiente separado ou num banco compartilhado?
-3. **C3 · Definição de métrica versionada.** Existe um lugar onde "receita", "pedido" e "ROAS" estão escritos, versionados e aprovados por você?
+3. **C3 · Definição de métrica versionada.** Existe um lugar onde "receita", "pedido" e "ROAS" estão escritos com o cliente e versionados?
 4. **C4 · Acesso pela IA do próprio cliente.** Dá para ligar o Claude, o ChatGPT ou o seu agente ao dado sem passar pelo painel do fornecedor?
 5. **C5 · Fontes do e-commerce brasileiro.** Conecta VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok)?
 6. **C6 · Quem opera o dado.** Há gente do fornecedor cuidando da coleta, das integrações e da modelagem?
@@ -50,9 +50,9 @@ Sobre preço, a página mostra três planos com valor "a partir de": Pro a R$ 29
 
 ## O que a Precisian entrega?
 
-A Precisian é uma plataforma de dados gerenciados e cobre todas as camadas do dado. A coleta é operada pela Precisian Foundation, inclusa: GTM, GA4, server-side, APIs de conversão, consentimento e monitoramento. O dado de cada cliente fica num data lake isolado, na infraestrutura da Precisian. Antes de chegar a quem decide, ele passa por uma camada de serviço que audita, reconcilia e corrige na origem: o software sinaliza a divergência e gente da Precisian conserta. Sobre esse dado fica a camada semântica, com entidades de negócio modeladas e métricas com definição única, versionada com data e autor, aprovada pelo cliente.
+A Precisian é uma plataforma de dados gerenciados e cobre todas as camadas do dado. A coleta é operada pela Precisian Foundation, inclusa: GTM, GA4, server-side, APIs de conversão, consentimento e monitoramento. O dado de cada cliente fica num data lake isolado, na infraestrutura da Precisian. Antes de chegar a quem decide, ele passa por uma camada de serviço que audita, reconcilia e corrige na origem: o software sinaliza a divergência e gente da Precisian conserta. Sobre esse dado fica a camada semântica, com entidades de negócio modeladas e métricas com definição única, versionada com data e autor, escrita com o cliente.
 
-São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API é conectada em alguns dias. O consumo acontece fora da Precisian, pela IA do cliente via MCP, por API ou pelo BI dele (Looker, Power BI, Metabase, Tableau). Não há front próprio. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Plataforma em operação em mais de 40 contas ativas ([Precisian](https://precisian.io)).
+São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O consumo acontece fora da Precisian, pela IA do cliente via MCP, por API ou pelo BI dele (Looker, Power BI, Metabase, Tableau). Não há front próprio. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Plataforma em operação em mais de 40 contas ativas ([Precisian](https://precisian.io)).
 
 ## Como Precisian e Prax se comparam, critério a critério?
 
@@ -60,9 +60,9 @@ São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads
 |---|---|---|
 | C1 · Dado auditado antes da decisão | **Não declarado.** O Enterprise cita "disparo de alertas", sem dizer que são alertas de erro no dado; conferência e correção entre fontes não aparecem | **Sim.** Camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | **Não declarado.** A política de privacidade diz que o dado fica "em nuvem (Brasil ou exterior)", sem citar provedor nem separação por cliente | **Sim.** Data lake isolado por cliente, na infraestrutura da Precisian |
-| C3 · Definição de métrica versionada | **Não declarado.** Métricas prontas nos painéis (CAC, ROAS, LTV, RFM, lucro); o site não menciona definição editável, aprovada ou versionada | **Sim.** Camada semântica com definição única, versionada e aprovada pelo cliente |
+| C3 · Definição de métrica versionada | **Não declarado.** Métricas prontas nos painéis (CAC, ROAS, LTV, RFM, lucro); o site não menciona definição editável, aprovada ou versionada | **Sim.** Camada semântica com definição única, versionada e escrita com o cliente |
 | C4 · Acesso pela IA do cliente | **Sim, por MCP** para Claude e ChatGPT. API pública não declarada; a documentação pública não descreve o MCP | **Sim.** MCP, API e BI do cliente, inclusos |
-| C5 · Fontes do e-commerce brasileiro | **Parcial.** VTEX, Shopify e plataformas de PME, Bling, Tiny, Mercado Livre, GA4 e as três mídias. Magento, SAP e TOTVS não aparecem | **Sim.** Dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce brasileiro | **Parcial.** VTEX, Shopify e plataformas de PME, Bling, Tiny, Mercado Livre, GA4 e as três mídias. Magento, SAP e TOTVS não aparecem | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço; consultoria de análise no Enterprise. Operação da coleta (GTM, server-side) não declarada | **Sim.** Precisian Foundation: coleta, integrações e modelagem com o cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** A política prevê cópia e portabilidade a pedido; os termos dizem que o dado não é mantido após o cancelamento, salvo obrigação legal, sem descrever a exportação | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
 | C8 · Modelo comercial | Assinatura em autosserviço, preço público "a partir de" (R$ 290 a R$ 999 em 11/12/2026), usuários ilimitados, renovação automática | Assinatura mensal, sem setup e sem cobrança por assento |
@@ -109,4 +109,4 @@ Não testei o produto da Prax: tudo o que está aqui é o que ela publica no [si
 
 ---
 
-Se o Claude da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois números e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-prax&utm_content=texto), sem compromisso de contrato.
+Se o Claude da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois números e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-prax.texto), sem compromisso de contrato.

@@ -118,4 +118,4 @@ Klaviyo's official server, and why its revenue won't match Shopify's, is in [Kla
 
 What the Admin API itself returns on orders, refunds and payouts is in [Shopify API](https://precisian.io/blog/en/posts/shopify-api/).
 
-If your assistant reports revenue and nobody can say which date, which status, and whether tax and shipping are in it, the first step is measuring the gap between that number and your books for one closed month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=shopify-mcp-servers-explained&utm_content=texto) over an isolated lake, with no contract commitment.
+If your assistant reports revenue and nobody can say which date, which status, and whether tax and shipping are in it, the first step is measuring the gap between that number and your books for one closed month. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.shopify-mcp-servers-explained.texto) over a model retail operation with simulated data, with no contract commitment.

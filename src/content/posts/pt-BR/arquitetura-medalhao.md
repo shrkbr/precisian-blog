@@ -91,7 +91,7 @@ E quando não vale: uma loja, uma plataforma de mídia e perguntas que cabem nos
 
 ## Onde a Precisian entra?
 
-A entrega da Precisian é um data lake isolado por cliente, na infraestrutura da Precisian, com histórico completo do contrato e a camada semântica por cima. Como as camadas internas são organizadas não muda o que importa ao cliente: a definição de receita é uma, versionada e aprovada por ele, e é lida pela IA, pela API ou pelo BI do próprio cliente. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo.
+A entrega da Precisian é um data lake isolado por cliente, na infraestrutura da Precisian, com histórico completo do contrato e a camada semântica por cima. Como as camadas internas são organizadas não muda o que importa ao cliente: a definição de receita é uma, versionada e escrita com o cliente, e é lida pela IA, pela API ou pelo BI do próprio cliente. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo.
 
 ## O que este artigo não cobre?
 
@@ -99,4 +99,4 @@ Não compara formatos de tabela (Delta, Iceberg, Parquet), frequência de ingest
 
 ---
 
-Se a sua equipe tem uma camada ouro e ainda assim marketing e financeiro chegam a receitas diferentes, o primeiro passo é listar quantas tabelas ouro calculam receita e com qual filtro de status cada uma faz isso. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=arquitetura-medalhao&utm_content=texto).
+Se a sua equipe tem uma camada ouro e ainda assim marketing e financeiro chegam a receitas diferentes, o primeiro passo é listar quantas tabelas ouro calculam receita e com qual filtro de status cada uma faz isso. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.arquitetura-medalhao.texto).

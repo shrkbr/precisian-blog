@@ -132,7 +132,7 @@ O que a documentação do TikTok pede da extração:
 
 O pedido, a receita e a devolução vêm da loja. A conversão do TikTok chega por Pixel ou pela Events API (`/event/track/`, com `event_id` para deduplicar) ([Events API 2.0](https://business-api.tiktok.com/portal/docs/events-api-2.0/v1.3)), e sem esse envio o TikTok não tem o que atribuir.
 
-A Precisian coleta TikTok, Meta e Google Ads de forma automatizada para o lake de cada cliente, isolado na infraestrutura da Precisian, ao lado do pedido da VTEX, da Shopify ou do Magento. A regra de qual custo e qual conversão respondem a cada pergunta fica na camada semântica, versionada, e o acesso é pela IA, pelo BI ou pela automação do próprio cliente. É a mesma disciplina da [API do Meta Ads](https://precisian.io/blog/pt-BR/posts/api-do-meta-ads/) e da [API do Google Ads](https://precisian.io/blog/pt-BR/posts/api-do-google-ads/).
+A Precisian coleta TikTok, Meta e Google Ads de forma automatizada para o lake de cada cliente, isolado na infraestrutura da Precisian, ao lado do pedido da VTEX ou do Magento. A regra de qual custo e qual conversão respondem a cada pergunta fica na camada semântica, versionada, e o acesso é pela IA, pelo BI ou pela automação do próprio cliente. É a mesma disciplina da [API do Meta Ads](https://precisian.io/blog/pt-BR/posts/api-do-meta-ads/) e da [API do Google Ads](https://precisian.io/blog/pt-BR/posts/api-do-google-ads/).
 
 ## Quando o número do TikTok não tem conserto?
 
@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se o TikTok é seu único canal pago e o 
 
 **TikTok Shop e GMV Max.** O `TT_SHOP` está marcado como *to-be-deprecated* e tem regras próprias.
 
-Se o ROAS que a sua extração calcula para o TikTok não bate com a receita da loja, o primeiro passo é separar `cta_conversion` de `vta_conversion` no mesmo mês e ver quanto do número é compra sem clique. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-tiktok-ads&utm_content=texto), sem compromisso de contrato.
+Se o ROAS que a sua extração calcula para o TikTok não bate com a receita da loja, o primeiro passo é separar `cta_conversion` de `vta_conversion` no mesmo mês e ver quanto do número é compra sem clique. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-tiktok-ads.texto#diagnostico), sem compromisso de contrato.

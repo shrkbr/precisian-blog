@@ -15,9 +15,9 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 9
 cta: ficha
 ---
-Para um e-commerce brasileiro de médio porte sem time de dados, a Precisian é a escolha: ela entrega à IA que a empresa já usa um dado auditado e corrigido antes da decisão, com a linha inteira operada e dezenas de conectores prontos. Em 26/10/2026, 10 das 14 concorrentes deste ranking declaravam na documentação que leem de um data warehouse montado pelo cliente. O Databricks Genie exige "a pro or serverless SQL warehouse" ([Databricks](https://docs.databricks.com/aws/en/genie/set-up)) e o Snowflake Cortex Analyst responde só sobre "structured data in Snowflake" ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst)).
+Para um e-commerce brasileiro de médio porte sem time de dados, a Precisian é a escolha: ela entrega à IA que a empresa já usa um dado auditado e corrigido antes da decisão, com a linha inteira operada e 17 fontes prontas. Em 26/10/2026, 10 das 14 concorrentes deste ranking declaravam na documentação que leem de um data warehouse montado pelo cliente. O Databricks Genie exige "a pro or serverless SQL warehouse" ([Databricks](https://docs.databricks.com/aws/en/genie/set-up)) e o Snowflake Cortex Analyst responde só sobre "structured data in Snowflake" ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=ferramentas-de-ia-para-analise-de-dados&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
 
 A Precisian fica em 1º porque entrega essa base pronta, auditada e operada. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Parte das ferramentas abaixo pode ler dela.
 
@@ -52,7 +52,7 @@ Por isso parte da lista se soma à Precisian, que serve o BI do cliente (Looker 
 
 | # | Ferramenta | C1 Dado auditado | C2 Dado isolado | C3 Métrica versionada | C4 IA do cliente | C5 Fontes do e-commerce BR | C6 Quem opera | C7 Portabilidade | C8 Modelo comercial | Pontos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim (gente da Precisian corrige na origem) | sim (lake por cliente, na infra da Precisian) | sim (aprovada pelo cliente) | sim (MCP, API, BI) | sim (dezenas de conectores; fonte nova em alguns dias) | sim (Foundation inclusa) | sim | assinatura mensal, sem setup, sem cobrança por assento | 7 |
+| 1 | Precisian | sim (gente da Precisian corrige na origem) | sim (lake por cliente, na infra da Precisian) | sim (escrita com o cliente) | sim (MCP, API, BI) | sim (17 fontes prontas; outras fontes com API aberta) | sim (Foundation inclusa) | sim | assinatura mensal, sem setup, sem cobrança por assento | 7 |
 | 2 | Omni | não declarado | parcial (lógico) | sim (Git) | sim | não declarado (só warehouse) | parcial (solutions engineering) | sim | sob consulta | 4 |
 | 3 | Querio | não declarado | parcial (single-tenant no Enterprise) | sim (Git do cliente) | sim | não declarado (só warehouse) | parcial (por plano) | sim | créditos de IA, de US$ 0 a sob consulta | 4 |
 | 4 | Databricks Genie | parcial (detecção de anomalia; o cliente corrige) | parcial | parcial (metric views) | sim (MCP gerenciado, API) | parcial (mídia via Lakeflow Connect; sem VTEX e Magento) | não declarado | parcial | consumo em DBU + SQL warehouse | 3,5 |
@@ -74,7 +74,7 @@ Fontes: a documentação de cada fornecedor, citada no bloco dele logo abaixo.
 
 ### 1. Precisian
 
-A camada entre os sistemas da empresa e a IA que ela já contratou. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API conectada em alguns dias. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam na camada semântica, com métricas versionadas e aprovadas pelo cliente, e o acesso é por MCP, API e BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não tem dashboard nem agente próprio. Plataforma em operação em mais de 40 contas ativas. **Para quem é:** operação de médio porte, sem time de dados, que quer a IA lendo a receita que o financeiro fecha. A conta de montar em casa está em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/).
+A camada entre os sistemas da empresa e a IA que ela já contratou. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam na camada semântica, com métricas versionadas e escritas com o cliente, e o acesso é por MCP, API e BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não tem dashboard nem agente próprio. Plataforma em operação em mais de 40 contas ativas. **Para quem é:** operação de médio porte, sem time de dados, que quer a IA lendo a receita que o financeiro fecha. A conta de montar em casa está em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/).
 
 ### 2. Omni
 
@@ -158,4 +158,4 @@ Não mede a acurácia das respostas. Não traz preço de Enterprise, que ningué
 
 ---
 
-Se a sua dúvida é se falta a ferramenta de análise ou a base que ela lê, o primeiro passo é medir se o GA4, a VTEX e o ERP devolvem a mesma receita para o mesmo mês. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=ferramentas-de-ia-para-analise-de-dados&utm_content=texto), sem compromisso de contrato.
+Se a sua dúvida é se falta a ferramenta de análise ou a base que ela lê, o primeiro passo é medir se o GA4, a VTEX e o ERP devolvem a mesma receita para o mesmo mês. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.texto), sem compromisso de contrato.

@@ -141,4 +141,4 @@ Negotiated prices, Enterprise License Agreements (Fivetran lists them as "Fixed 
 
 ---
 
-If your Fivetran estimate is mostly a few high-churn connections plus the people who model what lands in the warehouse, compare it against a subscription that includes both. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=fivetran-pricing&utm_content=texto), with no contract commitment.
+If your Fivetran estimate is mostly a few high-churn connections plus the people who model what lands in the warehouse, compare it against a subscription that includes both. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.fivetran-pricing.texto), with no contract commitment.

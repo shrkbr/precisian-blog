@@ -125,4 +125,4 @@ E não recomenda ferramenta. O problema é de definição e de dono antes de ser
 
 Na Hotmart, a venda aprovada e a venda completa depois da garantia são status diferentes: [API da Hotmart](https://precisian.io/blog/pt-BR/posts/api-da-hotmart/).
 
-O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=mesma-definicao-de-receita&utm_content=texto).
+O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mesma-definicao-de-receita.texto).

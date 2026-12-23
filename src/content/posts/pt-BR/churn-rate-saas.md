@@ -108,7 +108,7 @@ Não encontramos mediana de churn de clientes em fonte primária aberta. O que e
 
 Quando o churn sai do relatório de CS e entra na decisão de verba. Se o LTV/CAC que justifica a mídia usa um churn e o relatório do conselho usa outro, a mesma empresa defende e corta orçamento com números que não conversam. E quando a pergunta chega à IA ("o churn piorou?"), ela responde com o número que encontrar primeiro, sem saber se é de clientes ou de receita. As outras métricas que dependem dessa escolha estão no guia de [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
-Na Precisian, mídia, analytics e CRM entram no lake isolado por cliente, na infraestrutura da Precisian, e o billing entra como conexão adicional. A definição de cada churn (unidade, momento da perda, denominador, período) fica registrada e versionada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel nem a leitura do churn.
+Na Precisian, mídia, analytics e CRM entram no lake isolado por cliente, na infraestrutura da Precisian, e o billing entra como conexão por API aberta. A definição de cada churn (unidade, momento da perda, denominador, período) fica registrada e versionada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel nem a leitura do churn.
 
 ## O que este artigo não cobre?
 
@@ -116,4 +116,4 @@ Não traz mediana de churn de clientes, porque não encontramos em fonte primár
 
 O churn que o Stripe calcula, e como um agente de IA o lê, está em [MCP do Stripe](https://precisian.io/blog/pt-BR/posts/mcp-do-stripe/).
 
-Se o churn da sua empresa aparece com dois valores em duas reuniões, o primeiro passo é escrever qual é de clientes e qual é de receita, e de qual ferramenta cada um saiu. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=churn-rate-saas&utm_content=texto), sem compromisso de contrato.
+Se o churn da sua empresa aparece com dois valores em duas reuniões, o primeiro passo é escrever qual é de clientes e qual é de receita, e de qual ferramenta cada um saiu. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.churn-rate-saas.texto#diagnostico), sem compromisso de contrato.

@@ -92,7 +92,7 @@ Transformando o calendário em dado. Enquanto a data do resultado do Enem vive n
 
 **A mídia entra na mesma régua.** Gasto e cliques também se somam por semana relativa. Uma campanha que gastou mais na semana do resultado do Enem não é comparável com uma que gastou mais na mesma data civil do ano anterior.
 
-Na Precisian, mídia, GA4, CRM (RD Station) e o sistema acadêmico, que entra no lake como conexão adicional, ficam num data lake isolado por cliente, na infraestrutura da Precisian. A tabela de eventos-âncora e a definição de captação por semana relativa ficam escritas e versionadas na camada semântica, e a IA, o BI ou a automação da própria instituição consultam por MCP, API ou BI direto. O panorama do segmento está em [dados de marketing na educação](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-educacao/).
+Na Precisian, mídia, GA4, CRM (RD Station) e o sistema acadêmico, que entra no lake como conexão por API aberta, ficam num data lake isolado por cliente, na infraestrutura da Precisian. A tabela de eventos-âncora e a definição de captação por semana relativa ficam escritas e versionadas na camada semântica, e a IA, o BI ou a automação da própria instituição consultam por MCP, API ou BI direto. O panorama do segmento está em [dados de marketing na educação](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-educacao/).
 
 ## Quando a comparação não tem conserto?
 
@@ -110,4 +110,4 @@ Em quatro situações, e é melhor saber antes da reunião.
 
 Não traz a curva semanal de captação do setor, porque nenhuma fonte primária a publica: a caracterização dos dois ciclos é da Hoper, em nível de mês. Não trata do 2º ciclo (maio a setembro) em detalhe: as âncoras dele são outras e variam de instituição para instituição. E não discute previsão de captação; o diagnóstico acima é sobre ler direito o que já aconteceu.
 
-Se a sua próxima reunião de captação vai comparar janeiro com janeiro, vale chegar com o acumulado na semana relativa ao resultado do Enem. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=sazonalidade-da-captacao-de-alunos&utm_content=texto).
+Se a sua próxima reunião de captação vai comparar janeiro com janeiro, vale chegar com o acumulado na semana relativa ao resultado do Enem. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.sazonalidade-da-captacao-de-alunos.texto).

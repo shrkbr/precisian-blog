@@ -126,4 +126,4 @@ It doesn't describe the confidential computing Google announced for the gateway 
 
 It doesn't walk through each CDN beyond the summary above. Google's guide has the screens and code for each.
 
-If GA4 and your order system disagree, the first step is counting orders on both sides, day by day, before and after you change the tag's route. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-tag-gateway-for-advertisers&utm_content=texto), with no contract commitment.
+If GA4 and your order system disagree, the first step is counting orders on both sides, day by day, before and after you change the tag's route. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.google-tag-gateway-for-advertisers.texto), with no contract commitment.

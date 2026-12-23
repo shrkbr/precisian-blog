@@ -112,4 +112,4 @@ Não diz se navegadores com proteção contra rastreamento removem os parâmetro
 
 Não trata de outros parâmetros da família `gad_*` além de `gad_source` e `gad_campaignid`, porque as páginas citadas só documentam esses dois.
 
-Se a sua operação compra Google Ads e fecha venda por formulário, WhatsApp ou Pix, o primeiro passo é conferir se o `gad_campaignid` chega até o registro do pedido ou fica esquecido na URL de chegada. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=gad-source&utm_content=texto).
+Se a sua operação compra Google Ads e fecha venda por formulário, WhatsApp ou Pix, o primeiro passo é conferir se o `gad_campaignid` chega até o registro do pedido ou fica esquecido na URL de chegada. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.gad-source.texto).

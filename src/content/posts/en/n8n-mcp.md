@@ -119,4 +119,4 @@ It isn't a setup guide: n8n's [connection docs](https://docs.n8n.io/connect/conn
 
 ---
 
-If more than one n8n workflow sums your sales, start by opening each one's SQL and writing down what's in the math and what's out. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=n8n-mcp&utm_content=texto) over an isolated lake, with no contract commitment.
+If more than one n8n workflow sums your sales, start by opening each one's SQL and writing down what's in the math and what's out. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.n8n-mcp.texto) over a model retail operation with simulated data, with no contract commitment.

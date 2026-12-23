@@ -1,6 +1,6 @@
 // precisian-blog/src/lib/cta.test.ts
 import { describe, it, expect } from 'vitest'
-import { defaultCta, withUtm, resolveCta, REGUA_LIVE } from './cta'
+import { defaultCta, withOrigin, resolveCta, REGUA_LIVE } from './cta'
 
 describe('defaultCta', () => {
   it('comparativo pelo slug vira ficha', () => {
@@ -12,9 +12,9 @@ describe('defaultCta', () => {
     expect(defaultCta('vtex-ga4-nao-batem', ['vtex', 'ga4'])).toBe('regua')
     expect(defaultCta('shopify-ga4-revenue-mismatch', ['data-discrepancy'])).toBe('regua')
   })
-  it('agente / MCP / governança vira demo', () => {
-    expect(defaultCta('isolamento-por-cliente-mcp', ['mcp'])).toBe('demo')
-    expect(defaultCta('ai-data-governance', ['governance'])).toBe('demo')
+  it('agente / MCP / governança vira newsletter em pt-BR e demo em en', () => {
+    expect(defaultCta('isolamento-por-cliente-mcp', ['mcp'])).toBe('newsletter')
+    expect(defaultCta('ai-data-governance', ['governance'], 'en')).toBe('demo')
   })
   it('âncora sem tag especial vira newsletter', () => {
     expect(defaultCta('camada-semantica', ['camada-semantica'])).toBe('newsletter')
@@ -25,22 +25,20 @@ describe('defaultCta', () => {
   })
 })
 
-describe('withUtm', () => {
-  it('marca post e posição', () => {
-    const u = new URL(withUtm('https://precisian.io/precos', 'precisian-ou-nekt', 'lateral'))
-    expect(u.searchParams.get('utm_source')).toBe('blog')
-    expect(u.searchParams.get('utm_medium')).toBe('cta')
-    expect(u.searchParams.get('utm_campaign')).toBe('precisian-ou-nekt')
-    expect(u.searchParams.get('utm_content')).toBe('lateral')
+describe('withOrigin', () => {
+  it('marca post e posição sem usar UTM', () => {
+    const href = withOrigin('https://precisian.io/precos', 'precisian-ou-nekt', 'lateral')
+    expect(new URL(href).searchParams.get('origem')).toBe('blog.precisian-ou-nekt.lateral')
+    expect(href).not.toContain('utm_')
   })
   it('preserva o fragmento #diagnostico', () => {
-    const href = withUtm('https://precisian.io/#diagnostico', 'x', 'fim')
+    const href = withOrigin('https://precisian.io/#diagnostico', 'x', 'fim')
     expect(href.endsWith('#diagnostico')).toBe(true)
-    expect(href).toContain('utm_campaign=x')
+    expect(href).toContain('origem=blog.x.fim')
   })
-  it('não toca a agenda do Notion', () => {
-    const agenda = 'https://calendar.notion.so/meet/rodrigomartucci/precisian-io'
-    expect(withUtm(agenda, 'x', 'fim')).toBe(agenda)
+  it('não toca o link da agenda', () => {
+    const agenda = 'https://cal.com/martucci/precisian'
+    expect(withOrigin(agenda, 'x', 'fim')).toBe(agenda)
   })
 })
 
@@ -49,18 +47,18 @@ describe('resolveCta', () => {
     for (const cta of ['regua', 'ficha', 'demo', 'newsletter'] as const) {
       const r = resolveCta({ slug: 's', tags: [], cta }, 'en', 'fim')
       expect(r.secondary).toBeUndefined()
-      for (const b of r.buttons) expect(b.href).not.toContain('calendar.notion.so')
+      for (const b of r.buttons) expect(b.href).not.toContain('cal.com')
     }
   })
   it('segundo link (agenda) só em pt-BR, só regua/ficha, só no fim', () => {
-    expect(resolveCta({ slug: 's', tags: [], cta: 'regua' }, 'pt-BR', 'fim').secondary).toContain('calendar.notion.so')
-    expect(resolveCta({ slug: 's', tags: [], cta: 'ficha' }, 'pt-BR', 'fim').secondary).toContain('calendar.notion.so')
+    expect(resolveCta({ slug: 's', tags: [], cta: 'regua' }, 'pt-BR', 'fim').secondary).toContain('cal.com/martucci')
+    expect(resolveCta({ slug: 's', tags: [], cta: 'ficha' }, 'pt-BR', 'fim').secondary).toContain('cal.com/martucci')
     expect(resolveCta({ slug: 's', tags: [], cta: 'demo' }, 'pt-BR', 'fim').secondary).toBeUndefined()
     expect(resolveCta({ slug: 's', tags: [], cta: 'regua' }, 'pt-BR', 'lateral').secondary).toBeUndefined()
   })
-  it('regua usa o interino (demo) enquanto a Régua não existe', () => {
+  it('regua leva à conversa enquanto a Régua não existe', () => {
     const r = resolveCta({ slug: 's', tags: [], cta: 'regua' }, 'pt-BR', 'fim')
-    const esperado = REGUA_LIVE ? 'precisian.io/regua' : 'precisian.io/demonstracao'
+    const esperado = REGUA_LIVE ? 'precisian.io/regua' : '#diagnostico'
     expect(r.buttons[0].href).toContain(esperado)
   })
   it('ctaHook substitui a linha padrão', () => {

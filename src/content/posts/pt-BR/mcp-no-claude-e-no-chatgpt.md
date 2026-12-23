@@ -12,7 +12,7 @@ citations: ["https://support.claude.com/en/articles/11175166-get-started-with-cu
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Claude_(language_model)", "https://en.wikipedia.org/wiki/ChatGPT", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 No Claude, um servidor MCP entra como conector personalizado em todos os planos (Free, Pro, Max, Ultra, Team e Enterprise), com limite de um conector no Free, segundo a [Central de Ajuda da Anthropic](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) consultada em 16/11/2026. No ChatGPT, a conexão completa a servidor MCP próprio, com escrita, existe só nos planos Business e Enterprise/Edu, na web; o Pro conecta com leitura ([OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). Ligar leva minutos. A decisão que importa é qual servidor plugar.
 
@@ -132,4 +132,4 @@ Não compara a qualidade dos modelos. A diferença discutida aqui está no servi
 
 No Gemini, os lugares que aceitam servidor MCP são outros, cada um com status próprio: [MCP no Gemini](https://precisian.io/blog/pt-BR/posts/mcp-do-gemini/).
 
-Se o time já pergunta ao Claude ou ao ChatGPT quanto a loja vendeu, o primeiro passo é repetir a mesma pergunta em três conversas novas e anotar se o número muda. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-no-claude-e-no-chatgpt&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o time já pergunta ao Claude ou ao ChatGPT quanto a loja vendeu, o primeiro passo é repetir a mesma pergunta em três conversas novas e anotar se o número muda. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-no-claude-e-no-chatgpt.texto).

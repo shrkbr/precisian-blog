@@ -44,7 +44,7 @@ A Backbone Media study analyzed branded search campaigns and found that **only 1
 
 ### The real case of the 4x ROAS that became a 0.8x ROI
 
-A concrete example I see every week:
+An example with round numbers:
 
 **Meta Ads campaign:**
 - Direct ad spend: $50,000
@@ -308,7 +308,7 @@ Every quarter, redo the calculator. Compare it with the previous quarter.
 If the gap is widening, you have a growing attribution or cost problem.  
 If the gap is narrowing, congratulations: you are trimming fat and becoming more efficient.
 
-Companies that adopt this quarterly ritual tend to **cut 20-30% of inefficient budget in the first year** while keeping 90-95% of actual revenue. [Source: internal research with clients that audited hidden costs]
+The quarterly ritual exists to cut spend that never shows up in revenue. How much you can cut depends on your operation: compare before and after against your own revenue.
 
 ## Conclusion: clarity doesn't come from volume, it comes from cutting
 
@@ -324,8 +324,8 @@ And what separates an average manager from an exceptional one is not how many ch
 
 **Download the calculator and find out: is your ROI 5x or 0.5x?**
 
-Want to validate your ROI with a regional holdout and stop trusting inflated attribution? [Talk to us.](#)
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.hidden-media-costs-real-roi-calculator.texto).
 
 ---
 
-What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=hidden-media-costs-real-roi-calculator&utm_content=texto), with no contract commitment.
+What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.hidden-media-costs-real-roi-calculator.texto), with no contract commitment.

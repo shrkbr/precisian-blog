@@ -107,4 +107,4 @@ It isn't legal advice on US state privacy laws, and it doesn't compare collectio
 
 ---
 
-If your budget decisions run on the platform's conversion column instead of fulfilled orders, the first step is measuring the gap between the two. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=first-party-data-ecommerce&utm_content=texto).
+If your budget decisions run on the platform's conversion column instead of fulfilled orders, the first step is measuring the gap between the two. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.first-party-data-ecommerce.texto).

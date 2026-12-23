@@ -12,7 +12,7 @@ citations: ["https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langc
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/N8n", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 O n8n fala MCP de três jeitos, segundo a [documentação oficial](https://docs.n8n.io/connect/connect-to-n8n-mcp-server) lida em 23/11/2026: o nó `MCP Server Trigger` transforma um workflow em servidor MCP, o nó `MCP Client Tool` deixa um agente do n8n usar ferramentas de um servidor externo, e o servidor MCP da instância deixa o Claude ou o ChatGPT buscar e rodar os workflows que você habilitar. Ligar qualquer um leva minutos. O risco está no que a ferramenta devolve quando a pergunta é "quanto vendemos".
 
@@ -119,4 +119,4 @@ Não é tutorial de instalação: os passos por cliente estão nos [exemplos de 
 
 ---
 
-Se o seu n8n tem mais de um workflow somando venda, o primeiro passo é abrir o SQL de cada um e anotar o que entra e o que sai da conta. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-n8n&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu n8n tem mais de um workflow somando venda, o primeiro passo é abrir o SQL de cada um e anotar o que entra e o que sai da conta. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-n8n.texto).

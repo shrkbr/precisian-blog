@@ -12,7 +12,7 @@ citations: ["https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/mc
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Gemini_(chatbot)", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Pela documentação do Google lida em 10/12/2026, o Gemini aceita servidor MCP em seis lugares, e cada um tem transporte, dono da configuração e regra de confirmação diferentes. No Gemini CLI, o servidor entra pela chave `mcpServers` do `settings.json`, e um servidor marcado com `trust: true` "bypasses all tool call confirmations", segundo a [documentação oficial do CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/mcp-server.md) lida em 10/12/2026. Conectar é fácil; o que decide o risco é qual dado o servidor devolve e quem aprova cada chamada.
 
@@ -105,7 +105,7 @@ Depois, peça ao Gemini que mostre qual ferramenta chamou e com que argumentos c
 
 **5. Entregue métrica pronta, não tabela crua.** Nenhuma configuração do Gemini resolve isto. Se o servidor devolve linhas de pedido e eventos do GA4, o Gemini decide o que é receita a cada pergunta. Os riscos de expor fonte crua estão em [segurança de servidor MCP](https://precisian.io/blog/pt-BR/posts/seguranca-de-servidor-mcp/).
 
-É nesse último ponto que a Precisian entra. Ela coleta de forma automatizada Google Analytics, Google Ads, Meta, VTEX, Shopify e outras fontes para um data lake isolado por cliente, na infraestrutura da Precisian, com uma camada semântica onde "receita líquida" tem definição escrita e versionada. O acesso é pelo MCP da Precisian, pela API ou pelo BI do cliente. O Gemini pergunta à métrica definida, em vez de somar linhas de pedido do jeito que achar melhor. A Precisian não vende o assistente nem o painel: o Gemini, ou outra IA, continua sendo do cliente.
+É nesse último ponto que a Precisian entra. Ela coleta de forma automatizada Google Analytics, Google Ads, Meta, VTEX, Magento e outras fontes para um data lake isolado por cliente, na infraestrutura da Precisian, com uma camada semântica onde "receita líquida" tem definição escrita e versionada. O acesso é pelo MCP da Precisian, pela API ou pelo BI do cliente. O Gemini pergunta à métrica definida, em vez de somar linhas de pedido do jeito que achar melhor. A Precisian não vende o assistente nem o painel: o Gemini, ou outra IA, continua sendo do cliente.
 
 ## Quando isso não tem conserto?
 
@@ -123,4 +123,4 @@ Não é tutorial de instalação do CLI nem de criação de servidor MCP. Não a
 
 ---
 
-Se o seu time já pluga servidores no Gemini CLI, abra hoje o `settings.json` de cada máquina e procure `trust: true` antes de procurar qualquer outra coisa. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-gemini&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu time já pluga servidores no Gemini CLI, abra hoje o `settings.json` de cada máquina e procure `trust: true` antes de procurar qualquer outra coisa. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-gemini.texto).

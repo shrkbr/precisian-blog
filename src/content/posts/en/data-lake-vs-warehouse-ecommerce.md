@@ -112,4 +112,4 @@ And the question table reflects the most common usage of each architecture. A we
 
 ---
 
-If September revenue has a different number in every report your company produces, the architecture is not the first suspect. The first step is counting how many definitions of revenue exist today and which system each one lives in. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=data-lake-vs-warehouse-ecommerce&utm_content=texto), with no contract commitment.
+If September revenue has a different number in every report your company produces, the architecture is not the first suspect. The first step is counting how many definitions of revenue exist today and which system each one lives in. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.data-lake-vs-warehouse-ecommerce.texto), with no contract commitment.

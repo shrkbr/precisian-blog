@@ -123,4 +123,4 @@ E não afirma que o endpoint do Google dispara o detector de cloaking do WebKit.
 
 ---
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=server-side-tagging-vale-a-pena&utm_content=texto), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.server-side-tagging-vale-a-pena.texto#diagnostico), sem compromisso de contrato.

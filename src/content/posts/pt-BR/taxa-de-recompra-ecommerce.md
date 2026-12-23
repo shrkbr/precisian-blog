@@ -100,10 +100,10 @@ Os números do setor que dão contexto a essa leitura estão em [e-commerce no B
 
 ## Onde entra a Precisian?
 
-Recompra só se mede com histórico, e é aí que a Precisian entra. Plataforma de loja, ERP e plataformas de mídia ficam no mesmo data lake, isolado por cliente e operado pela Precisian, que guarda o histórico do contrato inteiro, além do que as plataformas de origem oferecem. Na camada semântica, "cliente", "primeira compra", "recompra" e a janela de cada categoria têm definição única, versionada e aprovada pelo cliente. O agente de IA do time de CRM que pergunta por MCP "a safra de março recomprou mais que a de fevereiro?" recebe a mesma conta que o BI recebe por API ou conexão direta. Ela não vende painel nem relatório de retenção.
+Recompra só se mede com histórico, e é aí que a Precisian entra. Plataforma de loja, ERP e plataformas de mídia ficam no mesmo data lake, isolado por cliente e operado pela Precisian, que guarda o histórico do contrato inteiro, além do que as plataformas de origem oferecem. Na camada semântica, "cliente", "primeira compra", "recompra" e a janela de cada categoria têm definição única, versionada e escrita com o cliente. O agente de IA do time de CRM que pergunta por MCP "a safra de março recomprou mais que a de fevereiro?" recebe a mesma conta que o BI recebe por API ou conexão direta. Ela não vende painel nem relatório de retenção.
 
 ## O que este artigo não cobre?
 
 **Não traz taxa de recompra média do e-commerce brasileiro**, porque não encontramos nenhuma com janela e metodologia publicadas. **Não cobre modelos preditivos de recompra** nem LTV probabilístico. **Não trata de marketplace como canal próprio**, em que a recompra é do marketplace, não da loja.
 
-Se o CAC da sua operação subiu e ninguém sabe dizer se a recompra ainda o cobre, escreva a janela, a chave de cliente e a regra de cancelamento antes de qualquer conta, e meça com elas a recompra da última safra. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=taxa-de-recompra-ecommerce&utm_content=texto), sem compromisso de contrato.
+Se o CAC da sua operação subiu e ninguém sabe dizer se a recompra ainda o cobre, escreva a janela, a chave de cliente e a regra de cancelamento antes de qualquer conta, e meça com elas a recompra da última safra. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.taxa-de-recompra-ecommerce.texto#diagnostico), sem compromisso de contrato.

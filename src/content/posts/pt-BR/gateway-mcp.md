@@ -97,7 +97,7 @@ Quatro casos em que o gateway não é a ferramenta certa, ou não basta.
 
 **Métrica sem dono.** Se a empresa não decidiu o que é receita, nenhuma camada de acesso decide por ela. O gateway só torna a divergência mais bem documentada.
 
-A Precisian não vende gateway. O que ela entrega fica antes dele: o lake isolado por cliente, na infraestrutura da Precisian, e a camada semântica com as definições aprovadas pelo cliente, acessível pelo MCP, pela API ou pelo BI dele. Se o seu problema é só governar acesso a servidores MCP de ferramentas genéricas (Slack, Jira, GitHub), um gateway resolve e a Precisian não é a resposta.
+A Precisian não vende gateway. O que ela entrega fica antes dele: o lake isolado por cliente, na infraestrutura da Precisian, e a camada semântica com as definições escritas com o cliente, acessível pelo MCP, pela API ou pelo BI dele. Se o seu problema é só governar acesso a servidores MCP de ferramentas genéricas (Slack, Jira, GitHub), um gateway resolve e a Precisian não é a resposta.
 
 ## O que este artigo não cobre?
 
@@ -105,4 +105,4 @@ Não ranqueia gateways nem compara preço: o mercado muda rápido demais para um
 
 ---
 
-Se o agente da sua operação responde "receita" com um número diferente do financeiro, o primeiro passo é medir quantas definições de receita estão expostas hoje às ferramentas dele. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=gateway-mcp&utm_content=texto).
+Se o agente da sua operação responde "receita" com um número diferente do financeiro, o primeiro passo é medir quantas definições de receita estão expostas hoje às ferramentas dele. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.gateway-mcp.texto).

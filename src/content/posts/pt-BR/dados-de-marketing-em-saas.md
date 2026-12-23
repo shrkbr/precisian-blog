@@ -115,7 +115,7 @@ Antes disso, com poucos clientes, um CRM bem preenchido e uma planilha do financ
 
 ## Onde a Precisian entra?
 
-A Precisian recebe Google Ads, Meta, LinkedIn, GA4 e RD Station num data lake isolado por cliente, na infraestrutura dela; billing, dado de produto, outro CRM e o financeiro entram no mesmo lake como conexão adicional. As chaves entre lead, oportunidade e assinatura e as definições de MQL, pipeline, MRR, churn, NRR e CAC payback ficam versionadas na camada semântica. Quem consulta é a IA, o BI ou a automação do próprio cliente, por MCP, API ou BI direto. No compromisso da Precisian com o cliente: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." As definições da camada semântica também são do cliente. A Precisian não opera mídia, não pontua lead e não entrega painel.
+A Precisian recebe Google Ads, Meta, LinkedIn, GA4 e RD Station num data lake isolado por cliente, na infraestrutura dela; billing, dado de produto, outro CRM e o financeiro entram no mesmo lake como conexão por API aberta. As chaves entre lead, oportunidade e assinatura e as definições de MQL, pipeline, MRR, churn, NRR e CAC payback ficam versionadas na camada semântica. Quem consulta é a IA, o BI ou a automação do próprio cliente, por MCP, API ou BI direto. No compromisso da Precisian com o cliente: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." As definições da camada semântica também são do cliente. A Precisian não opera mídia, não pontua lead e não entrega painel.
 
 ## Por onde continuar a leitura?
 
@@ -135,4 +135,4 @@ Os nove posts do segmento, cada um com a pergunta que responde:
 
 Não traz case: os exemplos numéricos deste post e dos posts do segmento são sintéticos e declarados. Não cobre SaaS B2C nem produto vendido só por autosserviço, em que o lead nunca passa por um vendedor. E não compara ferramentas de CRM, billing ou BI.
 
-Se o seu marketing reporta lead e o seu board pergunta por receita que fica, o primeiro passo é ligar a oportunidade do CRM à assinatura do billing e medir quanto do MRR atual encontra a campanha de origem. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=dados-de-marketing-em-saas&utm_content=texto), sem compromisso de contrato.
+Se o seu marketing reporta lead e o seu board pergunta por receita que fica, o primeiro passo é ligar a oportunidade do CRM à assinatura do billing e medir quanto do MRR atual encontra a campanha de origem. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-em-saas.texto#diagnostico), sem compromisso de contrato.

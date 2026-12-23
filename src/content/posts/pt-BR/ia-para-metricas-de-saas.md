@@ -12,7 +12,7 @@ citations: ["https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/", "https://ceti
 about: ["https://en.wikipedia.org/wiki/Software_as_a_service", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 7
-cta: demo
+cta: newsletter
 ---
 A IA responde bem a uma métrica de SaaS quando a definição está escrita; sem regra de desconto e inadimplência, até o MRR, que mora só no billing, sai errado. As perguntas que decidem verba cruzam três fontes: qual canal traz cliente com maior NRR exige mídia, CRM e billing ligados por uma definição de origem, cliente e retenção. Sem ela, o agente escolhe sozinho e devolve um número limpo. Na TIC Empresas 2025, 49% das empresas brasileiras de informação e comunicação com dez ou mais pessoas ocupadas usaram IA ([Cetic.br](https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/)).
 
@@ -82,10 +82,10 @@ E a previsão. Projetar a NRR de uma coorte de quatro meses é modelagem, e a re
 
 ## Onde a Precisian entra?
 
-A Precisian conecta Google Ads, Meta, LinkedIn, GA4 e RD Station num data lake isolado por cliente, na infraestrutura dela; o billing, o dado de produto e outro CRM entram como conexão adicional. A regra de origem, a chave entre lead, oportunidade e assinatura e as fórmulas de MRR, NRR e CAC payback ficam versionadas na camada semântica, e a IA do próprio cliente consulta por MCP, com API e BI direto para automação e painel dele. A Precisian não vende a IA, não entrega painel e não faz a leitura. O panorama do segmento está em [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
+A Precisian conecta Google Ads, Meta, LinkedIn, GA4 e RD Station num data lake isolado por cliente, na infraestrutura dela; o billing, o dado de produto e outro CRM entram como conexão por API aberta. A regra de origem, a chave entre lead, oportunidade e assinatura e as fórmulas de MRR, NRR e CAC payback ficam versionadas na camada semântica, e a IA do próprio cliente consulta por MCP, com API e BI direto para automação e painel dele. A Precisian não vende a IA, não entrega painel e não faz a leitura. O panorama do segmento está em [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
 ## O que este artigo não cobre?
 
 Não compara modelos de IA nem ferramentas de BI. Não traz número de acurácia de agente em dado de SaaS especificamente: o teste citado em MRR e ARR mede definições de negócio em geral, e não encontramos estudo público com base de SaaS. E não cobre o uso de IA dentro do produto do SaaS, que é outro problema, com outro custo.
 
-Se a sua IA já responde "quanto vendemos" e trava em "qual canal traz o cliente que fica", o que falta é a ligação entre mídia, CRM e billing com regra escrita. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ia-para-metricas-de-saas&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se a sua IA já responde "quanto vendemos" e trava em "qual canal traz o cliente que fica", o que falta é a ligação entre mídia, CRM e billing com regra escrita. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.ia-para-metricas-de-saas.texto).

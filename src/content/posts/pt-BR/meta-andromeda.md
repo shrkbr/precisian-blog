@@ -136,4 +136,4 @@ Não trata de consentimento nem de LGPD. Mandar evento pelo servidor não muda a
 
 E não descreve o funcionamento interno do GEM, o modelo de ranqueamento, além do que as teleconferências citadas dizem.
 
-Se o custo por compra mudou e ninguém sabe se foi o Andromeda ou a loja, o primeiro passo é comparar, num dia fechado, as compras e o valor que a Meta recebeu com os pedidos aprovados no ERP. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=meta-andromeda&utm_content=texto), sem compromisso de contrato.
+Se o custo por compra mudou e ninguém sabe se foi o Andromeda ou a loja, o primeiro passo é comparar, num dia fechado, as compras e o valor que a Meta recebeu com os pedidos aprovados no ERP. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.meta-andromeda.texto#diagnostico), sem compromisso de contrato.

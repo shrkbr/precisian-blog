@@ -9,7 +9,7 @@ publishedAt: 2026-04-15T17:55:16.872Z
 tags: ["MMM", "validacao-modelo", "holdout-test", "incrementalidade", "marketing-analytics", "geo-experiment", "media-mix-modeling", "testing"]
 readingTimeMinutes: 10
 llmSummary: "Explains how to validate Marketing Mix Models using regional holdout tests before cutting media budgets. Covers why in-sample MAPE fails, how to design proper geographic holdouts, key validation metrics, and rare cases where holdout can be skipped."
-draft: false
+draft: true
 cta: regua
 ---
 A verdade que ninguém gosta de ouvir: seu vendor de MMM entregou um modelo com R² de 0.94 e MAPE de 3.8%. O relatório tem 47 slides. As curvas de saturação estão lindas. E você não tem **ideia** se pode confiar naquele número que diz pra cortar 40% do budget de TV.
@@ -207,4 +207,4 @@ E quem terceiriza validação pro vendor que vendeu o modelo vira operador de bo
 
 ---
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=validacao-mmm-holdout-regional&utm_content=texto), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.validacao-mmm-holdout-regional.texto#diagnostico), sem compromisso de contrato.

@@ -106,4 +106,4 @@ One deliberate omission: there is a widely circulated anecdote about a multi-age
 
 There is also a real gap in the record. No Tier 1 source has published incident data on runaway agent warehouse cost. The strongest available evidence is indirect and, I would argue, sufficient: vendors do not hard-code a three-minute timeout and a 3,000-row cap against a hypothetical problem.
 
-If an agent is about to get access to your warehouse, the first step is reading your current defaults rather than picking a tool. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=query-cost-guardrails&utm_content=texto) over an isolated lake, with no contract commitment.
+If an agent is about to get access to your warehouse, the first step is reading your current defaults rather than picking a tool. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.query-cost-guardrails.texto) over a model retail operation with simulated data, with no contract commitment.

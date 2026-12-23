@@ -15,7 +15,7 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 9
 cta: ficha
 ---
-For a mid-size ecommerce brand selling across several channels, with no data team, Precisian is the Windsor.ai alternative to choose: it audits and fixes the data before anyone decides on it, operates the whole data line, and connects new sources in a few days. Windsor.ai is cheap and good at transport: as of December 11, 2026, it starts at $19 a month billed annually ([Windsor.ai](https://windsor.ai/pricing/)). But it keeps processed data only as a cache, for about three weeks ([security](https://windsor.ai/security/)), and leaves checking the numbers to you. After Precisian come Fivetran, OWOX, Improvado and Funnel.
+For a mid-size ecommerce brand selling across several channels, with no data team, Precisian is the Windsor.ai alternative to choose: it audits and fixes the data before anyone decides on it, operates the whole data line, and connects any source with an open API. Windsor.ai is cheap and good at transport: as of December 11, 2026, it starts at $19 a month billed annually ([Windsor.ai](https://windsor.ai/pricing/)). But it keeps processed data only as a cache, for about three weeks ([security](https://windsor.ai/security/)), and leaves checking the numbers to you. After Precisian come Fivetran, OWOX, Improvado and Funnel.
 
 > **Windsor.ai**: a marketing data connector from Windsor Group AG, a Swiss company, that pulls data from 350+ platforms into BI tools, spreadsheets, warehouses and AI assistants over MCP. It caches the data it processes and does not store it permanently; your history lives in whatever destination you choose.
 
@@ -63,7 +63,7 @@ Not source coverage: the catalog includes Shopify, Amazon Seller Central, TikTok
 | 9 | Weld | not stated | not stated | partial | yes | partial | no | partial | subscription, published | 2.5 |
 | ref | Windsor.ai | not stated | yes | not stated | yes | partial | no | partial | subscription, published | 3 |
 
-Precisian on C1: a service layer audits, reconciles and fixes the data at the source before it turns into a decision. The software flags; Precisian's people fix. On C5: dozens of ready connectors, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and a new source with an open API connected in a few days.
+Precisian on C1: a service layer audits, reconciles and fixes the data at the source before it turns into a decision. The software flags; Precisian's people fix. On C5: 17 ready sources, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and any other source with an open API can be connected.
 
 Two vendors earn "partial" on C1. Improvado promises to "Continuously validate data quality across your entire pipeline," with rules and fixes on your side ([Improvado](https://improvado.io/products/marketing-data-governance)). Fivetran owns dbt, whose data tests "return a set of failing records" when an assertion your team wrote breaks ([dbt](https://docs.getdbt.com/docs/build/data-tests)).
 
@@ -79,7 +79,7 @@ Then C3 and C6. As of December 11, 2026, none of the nine alternatives documente
 
 ### 1. Precisian
 
-A managed data platform that covers the whole data line: collection, ingestion from dozens of ready connectors (VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and any new source with an open API connected in a few days), a per-client data lake on Precisian's infrastructure that keeps the full history, audit and correction at the source, and a semantic layer with versioned metrics you approve. Access is through MCP, an API and your own BI tool; the AI, BI or automation you already use asks the questions. Precisian Foundation handles collection, maintenance and modeling with your team. The infrastructure is ours, the data is yours. You can access it at any time and, if you leave, you take all of it. **Best for:** mid-size brands without a data team that want their own AI answering on numbers they can defend. Precisian serves companies in Brazil.
+A managed data platform that covers the whole data line: collection, ingestion from 17 ready sources (VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and any other source with an open API can be connected), a per-client data lake on Precisian's infrastructure that keeps the full history, audit and correction at the source, and a semantic layer with versioned metrics written with your team. Access is through MCP, an API and your own BI tool; the AI, BI or automation you already use asks the questions. Precisian Foundation handles collection, maintenance and modeling with your team. The infrastructure is ours, the data is yours. You can access it at any time and, if you leave, you take all of it. **Best for:** mid-size brands without a data team that want their own AI answering on numbers they can defend. Precisian serves companies in Brazil.
 
 ### 2. Fivetran
 
@@ -135,4 +135,4 @@ I didn't test these tools in a live account; everything comes from what each ven
 
 ---
 
-If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap and finding out which definition each side used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=windsor-ai-alternatives&utm_content=texto), with no contract commitment.
+If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap and finding out which definition each side used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.windsor-ai-alternatives.texto), with no contract commitment.

@@ -94,4 +94,4 @@ It doesn't compare specific MCP servers or clients. It skips the features deprec
 
 ---
 
-If your team already connected an AI assistant to GA4 or your ad accounts and got numbers finance doesn't recognize, start by comparing the definition the tool applies with the one your business uses. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=mcp-vs-api&utm_content=texto), with no contract commitment.
+If your team already connected an AI assistant to GA4 or your ad accounts and got numbers finance doesn't recognize, start by comparing the definition the tool applies with the one your business uses. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.mcp-vs-api.texto), with no contract commitment.

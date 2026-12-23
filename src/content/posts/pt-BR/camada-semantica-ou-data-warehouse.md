@@ -19,7 +19,7 @@ Camada semântica e data warehouse não competem: um guarda e calcula, o outro d
 
 > **Data warehouse**: onde o dado é armazenado e as consultas são executadas. **Camada semântica**: onde está escrito o que cada métrica significa, de forma que todo sistema que a reporta leia a mesma regra.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=camada-semantica-ou-data-warehouse&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.camada-semantica-ou-data-warehouse.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 Este post compara os dois. A definição completa, campo a campo, está em [o que é camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
 
@@ -116,4 +116,4 @@ A nomenclatura de entidades, dimensões e métricas segue a do dbt porque virou 
 
 E um limite no número citado: o teste de abril mede acurácia de resposta num benchmark, com e sem contexto semântico. Ele não mede retorno financeiro, não mede tempo de implementação e não foi feito na sua base. Trate-o como evidência de direção, não como promessa de resultado.
 
-Se duas áreas da sua empresa reportam números diferentes para a mesma métrica, o problema não é o warehouse. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=camada-semantica-ou-data-warehouse&utm_content=texto), sem compromisso de contrato.
+Se duas áreas da sua empresa reportam números diferentes para a mesma métrica, o problema não é o warehouse. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.camada-semantica-ou-data-warehouse.texto), sem compromisso de contrato.

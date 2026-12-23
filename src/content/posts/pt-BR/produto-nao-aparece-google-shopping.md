@@ -1,5 +1,5 @@
 ---
-title: "Por que seu produto não aparece no Google Shopping"
+title: "Produto não aparece no Google Shopping: como achar a causa"
 description: "No Brasil o preço tem que incluir imposto; nos EUA, excluir. Seguir tutorial americano dispara reprovação preventiva."
 slug: "produto-nao-aparece-google-shopping"
 lang: "pt-BR"
@@ -140,4 +140,4 @@ Não afirma que "Pendente" e "Em análise" são o mesmo estado. Os dois termos a
 
 E não traz data de atualização das páginas citadas. Nenhuma delas expõe data visível de publicação. Tudo aqui está datado por **quando eu li**, em setembro de 2026, que é a única afirmação honesta possível sobre a atualidade dessas fontes.
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=produto-nao-aparece-google-shopping&utm_content=texto), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.produto-nao-aparece-google-shopping.texto#diagnostico), sem compromisso de contrato.

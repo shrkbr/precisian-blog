@@ -126,4 +126,4 @@ It does not compare catalog or documentation tools. It does not walk through a f
 
 ---
 
-If your AI answers "revenue" and nobody can say which revenue it used, the first step is to count how many definitions of that number are circulating today. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=marketing-data-dictionary&utm_content=texto).
+If your AI answers "revenue" and nobody can say which revenue it used, the first step is to count how many definitions of that number are circulating today. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.marketing-data-dictionary.texto).

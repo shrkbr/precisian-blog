@@ -133,4 +133,4 @@ Email adds one more revenue figure to the list, covered in [Klaviyo MCP server](
 
 Why Klaviyo's revenue depends on the conversion metric you pick is in [Klaviyo API](https://precisian.io/blog/en/posts/klaviyo-api/).
 
-If your agent, with Google Ads, Meta and GA4 connected, says paid media drove nearly everything the store sold, the first step is to run one closed week against your order system and measure the overlap. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=three-mcps-three-revenues&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent, with Google Ads, Meta and GA4 connected, says paid media drove nearly everything the store sold, the first step is to run one closed week against your order system and measure the overlap. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.three-mcps-three-revenues.texto) over a model retail operation with simulated data, with no contract commitment.

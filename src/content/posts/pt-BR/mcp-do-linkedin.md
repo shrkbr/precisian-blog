@@ -12,7 +12,7 @@ citations: ["https://www.linkedin.com/posts/manuel-kekeisen_linkedins-mcp-server
 about: ["https://pt.wikipedia.org/wiki/LinkedIn", "https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Em 10/12/2026, o LinkedIn não documenta nenhum servidor MCP no Microsoft Learn, onde fica a documentação da Marketing API, e a organização `linkedin` no GitHub não tem repositório de MCP. O que existe é um anúncio: em 04/09/2026, um funcionário do LinkedIn escreveu em [post público](https://www.linkedin.com/posts/manuel-kekeisen_linkedins-mcp-server-beta-activity-7501590303192072192-I7fb) que a empresa lançou um *"LinkedIn MCP Server Beta"*, em beta inicial, sem documentação oficial até a data desta leitura. Os servidores de anúncios da comunidade, e o beta pelo que o anúncio descreve, leem o que a Marketing API entrega ao token de uma pessoa. A receita do CRM só entra por dois caminhos documentados: um CRM da lista do LinkedIn ligado ao Business Manager, ou a conversão enviada de volta pela Conversions API.
 
@@ -117,4 +117,4 @@ Quando a Precisian não é a resposta: se a única pergunta é sobre a própria 
 
 **O MCP para perfil e publicação orgânica**, que usa outros escopos (`w_member_social`, Community Management API). **A Conversions API em detalhe.** **Comparação entre servidores da comunidade**, que não fazemos.
 
-Se você está para entregar o LinkedIn a um agente, comece listando quais escopos ele pede e qual papel tem quem vai autorizar. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-linkedin&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se você está para entregar o LinkedIn a um agente, comece listando quais escopos ele pede e qual papel tem quem vai autorizar. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-linkedin.texto).

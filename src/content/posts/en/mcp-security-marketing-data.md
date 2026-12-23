@@ -111,4 +111,4 @@ It doesn't compare community MCP servers for Google Ads or Meta, because they ch
 
 ---
 
-If you can't say today which scopes the agent connected to your ad accounts carries, the first step is filling in the six-check table above, one account at a time. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=mcp-security-marketing-data&utm_content=texto) over an isolated lake, with no contract commitment.
+If you can't say today which scopes the agent connected to your ad accounts carries, the first step is filling in the six-check table above, one account at a time. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.mcp-security-marketing-data.texto) over a model retail operation with simulated data, with no contract commitment.

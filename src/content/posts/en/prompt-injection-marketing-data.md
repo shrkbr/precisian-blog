@@ -114,4 +114,4 @@ It deliberately omits NIST's taxonomy. The publication exists and is authoritati
 
 It also omits a widely repeated benchmark figure for one defensive pattern, which traced only to secondary sources, and any list of "safe UTM characters," which is convention rather than documented platform policy.
 
-If your agent reads campaign metadata, the first question is not which filter to add. It is whether that same agent can take an action. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=prompt-injection-marketing-data&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent reads campaign metadata, the first question is not which filter to add. It is whether that same agent can take an action. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.prompt-injection-marketing-data.texto) over a model retail operation with simulated data, with no contract commitment.

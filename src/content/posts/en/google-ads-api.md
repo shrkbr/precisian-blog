@@ -128,7 +128,7 @@ On extraction, four rules taken from Google's own pages:
 3. **Snapshot the action settings.** Store `conversion_action` on every load. When someone flips an action from primary to secondary, the history shows the break.
 4. **Send booked revenue back.** `RETRACTION` and `RESTATEMENT` adjustments fix a conversion already recorded, ideally matched by `order_id` ([Upload adjustments](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments), updated November 13, 2026). For new offline imports, Google warns that since June 15, 2026, new implementations *"must use the Data Manager API instead of the Google Ads API"* ([Upload clicks](https://developers.google.com/google-ads/api/docs/conversions/upload-clicks)). The hashed first-party data route is in [enhanced conversions in Google Ads](https://precisian.io/blog/en/posts/enhanced-conversions/).
 
-Precisian collects Google Ads, Meta and LinkedIn data automatically into each customer's data lake, isolated per customer on Precisian's infrastructure, next to the orders from Shopify or VTEX. The sales rule is written once in the semantic layer, and the customer queries it from their own AI, an API or their BI tool.
+Precisian collects Google Ads, Meta and LinkedIn data automatically into each customer's data lake, isolated per customer on Precisian's infrastructure, next to the orders from Magento or VTEX. The sales rule is written once in the semantic layer, and the customer queries it from their own AI, an API or their BI tool.
 
 ## When can't it be fixed?
 
@@ -148,4 +148,4 @@ When Precisian is the wrong answer: if Google Ads is your only paid channel, you
 
 **Client libraries and setup.** Language-specific steps change with every version and live in Google's official libraries.
 
-If the revenue the API credits to Google Ads doesn't match your paid orders, start by measuring the distance between `conversions_value_by_conversion_date` and Shopify for the same month, in the same time zone. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-ads-api&utm_content=texto), with no contract commitment.
+If the revenue the API credits to Google Ads doesn't match your paid orders, start by measuring the distance between `conversions_value_by_conversion_date` and Shopify for the same month, in the same time zone. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.google-ads-api.texto), with no contract commitment.

@@ -129,4 +129,4 @@ It isn't a setup guide for any server and doesn't recommend one. It doesn't comp
 
 ---
 
-If an AI agent already has access to your GTM, start by opening User Management and checking which permission its account holds on the container. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-tag-manager-mcp&utm_content=texto) over an isolated lake, with no contract commitment.
+If an AI agent already has access to your GTM, start by opening User Management and checking which permission its account holds on the container. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.google-tag-manager-mcp.texto) over a model retail operation with simulated data, with no contract commitment.

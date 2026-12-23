@@ -114,7 +114,7 @@ O `OpportunityHistory` é somente leitura e é apagado junto com a oportunidade;
 
 **Respeite a cota da org.** Histórico vai por Bulk API 2.0, que não consome lote em job de consulta; a carga diária vai pela REST com filtro de `CloseDate`, lendo `Sforce-Limit-Info` a cada resposta.
 
-Para valer igual no CRM, no ERP e na mídia, essas definições ficam fora do Salesforce, versionadas numa camada semântica. Na Precisian, o Salesforce entra no lake de cada cliente como conexão adicional, ao lado das fontes nativas de mídia e de pedido, num ambiente isolado na infraestrutura da Precisian. A definição de ganho, de venda fechada e de receita reconhecida fica versionada na camada semântica, e a IA, o BI ou a automação do próprio cliente consultam por MCP, API ou BI direto. O cruzamento com o custo de mídia de um ciclo de vendas longo está em [atribuição B2B em ciclo longo](https://precisian.io/blog/pt-BR/posts/atribuicao-b2b-ciclo-longo/).
+Para valer igual no CRM, no ERP e na mídia, essas definições ficam fora do Salesforce, versionadas numa camada semântica. Na Precisian, o Salesforce entra no lake de cada cliente como conexão por API aberta, ao lado das fontes nativas de mídia e de pedido, num ambiente isolado na infraestrutura da Precisian. A definição de ganho, de venda fechada e de receita reconhecida fica versionada na camada semântica, e a IA, o BI ou a automação do próprio cliente consultam por MCP, API ou BI direto. O cruzamento com o custo de mídia de um ciclo de vendas longo está em [atribuição B2B em ciclo longo](https://precisian.io/blog/pt-BR/posts/atribuicao-b2b-ciclo-longo/).
 
 ## Quando isso não tem conserto?
 
@@ -130,4 +130,4 @@ Para valer igual no CRM, no ERP e na mídia, essas definições ficam fora do Sa
 
 Não cobre escrita pela API, os fluxos OAuth um a um nem o modelo de previsão (`ForecastCategory`). A pontuação de lead com receita fechada está em [lead scoring com dado de receita](https://precisian.io/blog/pt-BR/posts/lead-scoring-com-dado-de-receita/), e a mesma pergunta para outro CRM, em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/).
 
-Rode hoje o agrupamento por `HasOpportunityLineItem` sobre os ganhos do último trimestre e anote quanto do total foi digitado e quanto veio do catálogo: é o primeiro número a levar para a reunião de receita. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-salesforce&utm_content=texto), sem compromisso de contrato.
+Rode hoje o agrupamento por `HasOpportunityLineItem` sobre os ganhos do último trimestre e anote quanto do total foi digitado e quanto veio do catálogo: é o primeiro número a levar para a reunião de receita. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-salesforce.texto#diagnostico), sem compromisso de contrato.

@@ -12,7 +12,7 @@ citations: ["https://arxiv.org/abs/2604.25149", "https://developers.rdstation.co
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 7
-cta: demo
+cta: newsletter
 ---
 A IA na captação de alunos responde às perguntas que a instituição de fato decide (qual campanha traz aluno que rematricula, qual polo tem o pior custo por matrícula paga, onde a bolsa troca aluno pagante por bolsista) quando mídia, CRM e sistema acadêmico seguem uma definição escrita de lead, matrícula e aluno. Sem a definição, ela calcula certo sobre a regra errada. Num teste de abril de 2026 com três modelos, sobre um conjunto de dados de varejo, dar as definições de negócio como contexto elevou a acurácia de 45,5–50,5% para 67,7–68,7% ([Rumiantsau e Fokeev, 2026](https://arxiv.org/abs/2604.25149)). O gargalo parece ser o modelo e está na definição.
 
@@ -82,10 +82,10 @@ Quando a instituição já paga uma IA e alguém tenta fazer a ela as perguntas 
 
 A partir daí, cada resposta errada custa uma decisão de verba. Com 66,3% dos ingressantes de graduação entrando em curso a distância em 2025 ([INEP, Notas Estatísticas do Censo 2025](https://download.inep.gov.br/publicacoes/institucionais/estatisticas_e_indicadores/notas_estatisticas_censo_escolar_da_educacao_superior_2025.pdf), p. 21), a disputa por aluno passa pela mídia, e a verba de mídia é dividida pelas respostas que a equipe aceita como certas.
 
-Na Precisian, mídia (Google Ads, Meta, TikTok), GA4, CRM (RD Station) e o sistema acadêmico e financeiro, que entra no lake como conexão adicional, ficam num data lake isolado por cliente, na infraestrutura da Precisian. As definições de matrícula paga, origem, rematrícula e mensalidade líquida ficam versionadas na camada semântica, e a IA que a instituição já usa consulta por MCP; o BI e a automação, por API ou BI direto. A Precisian não vende painel nem relatório. O panorama do segmento está em [dados de marketing na educação](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-educacao/).
+Na Precisian, mídia (Google Ads, Meta, TikTok), GA4, CRM (RD Station) e o sistema acadêmico e financeiro, que entra no lake como conexão por API aberta, ficam num data lake isolado por cliente, na infraestrutura da Precisian. As definições de matrícula paga, origem, rematrícula e mensalidade líquida ficam versionadas na camada semântica, e a IA que a instituição já usa consulta por MCP; o BI e a automação, por API ou BI direto. A Precisian não vende painel nem relatório. O panorama do segmento está em [dados de marketing na educação](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-educacao/).
 
 ## O que este artigo não cobre?
 
 Não compara ferramentas de IA nem modelos. Não trata de IA no ensino (tutoria, correção, plágio). E não traz número de ganho de captação com IA, porque não há fonte primária que o publique e porque a Precisian não promete resultado.
 
-Se a sua instituição já tem IA e ainda não sabe responder qual campanha traz aluno que rematricula, o teste é fazer a pergunta e conferir com a secretaria. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ia-na-captacao-de-alunos&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se a sua instituição já tem IA e ainda não sabe responder qual campanha traz aluno que rematricula, o teste é fazer a pergunta e conferir com a secretaria. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.ia-na-captacao-de-alunos.texto).

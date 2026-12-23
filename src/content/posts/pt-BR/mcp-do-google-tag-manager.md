@@ -12,7 +12,7 @@ citations: ["https://github.com/google/mcp", "https://docs.cloud.google.com/mcp/
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Google_Tag_Manager", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 O Google não publica um servidor MCP oficial do Google Tag Manager. Em 29/11/2026, o Tag Manager não aparecia no [repositório de servidores MCP do Google](https://github.com/google/mcp) nem na [lista de servidores MCP gerenciados do Google Cloud](https://docs.cloud.google.com/mcp/supported-products). Os servidores que existem são de terceiros e chamam a [Tag Manager API v2](https://developers.google.com/tag-platform/tag-manager/api/reference/rest), que cria workspace, edita tag, gera versão e publica o contêiner. O agente consegue fazer tudo o que a conta Google que o autorizou consegue.
 
@@ -129,4 +129,4 @@ Não é tutorial de instalação de nenhum servidor e não recomenda nenhum dele
 
 ---
 
-Se um agente de IA já tem acesso ao seu GTM, o primeiro passo é abrir o gerenciamento de usuários e ver com que permissão a conta dele entra no contêiner. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-google-tag-manager&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente de IA já tem acesso ao seu GTM, o primeiro passo é abrir o gerenciamento de usuários e ver com que permissão a conta dele entra no contêiner. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-google-tag-manager.texto).

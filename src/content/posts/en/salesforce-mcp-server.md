@@ -125,4 +125,4 @@ It isn't a setup guide; the client steps for Claude, ChatGPT, Cursor and Postman
 
 The REST API and SOQL underneath, with the org-wide daily quota, are in [Salesforce API](https://precisian.io/blog/en/posts/salesforce-api/).
 
-If your agent answers "revenue" from Salesforce and the number doesn't tie to the invoices, the first step is listing which field it read and which system finance closes from. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=salesforce-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent answers "revenue" from Salesforce and the number doesn't tie to the invoices, the first step is listing which field it read and which system finance closes from. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.salesforce-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

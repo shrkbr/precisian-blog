@@ -12,7 +12,7 @@ citations: ["https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia
 about: ["https://en.wikipedia.org/wiki/Artificial_intelligence", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 6
-cta: demo
+cta: newsletter
 ---
 A IA já está na área comercial da indústria brasileira: em 2024, 41,9% das 10.167 indústrias com 100 ou mais pessoas ocupadas usavam inteligência artificial, e 75,2% delas a usavam na comercialização ([IBGE, PINTEC Semestral 2024](https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-noticias/noticias/44551-de-2022-a-2024-percentual-de-empresas-industriais-utilizando-inteligencia-artificial-subiu-de-16-9-para-41-9)). Falta o dado com significado. As perguntas comerciais que decidem verba cruzam ERP, sell-out, CRM e mídia, e a IA responde errado enquanto cada fonte define venda, cliente e região do seu jeito.
 
@@ -95,7 +95,7 @@ Quando três condições aparecem juntas: a indústria vende por canal indireto,
 
 ## Onde a Precisian entra?
 
-Faturamento e pedido do SAP, leads do RD Station, mídia de Google Ads, Meta e LinkedIn e pedidos de VTEX ou Shopify entram no mesmo data lake, isolado por cliente na infra da Precisian; o sell-out de distribuidor e varejo entra como conexão adicional. As definições de venda, região, cliente e janela ficam escritas e versionadas na camada semântica, e a IA, o BI ou a automação do próprio cliente consulta essas definições por MCP, API ou BI direto. Painel e leitura não fazem parte da entrega; o que chega à IA que a indústria já tem é o dado com significado.
+Leads do RD Station, mídia de Google Ads, Meta e LinkedIn e pedidos de VTEX ou Magento entram no mesmo data lake, isolado por cliente na infra da Precisian; ERP e sell-out de distribuidor e varejo podem entrar quando a origem tem API aberta, depois de validação técnica. As definições de venda, região, cliente e janela ficam escritas e versionadas na camada semântica, e a IA, o BI ou a automação do próprio cliente consulta essas definições por MCP, API ou BI direto. Painel e leitura não fazem parte da entrega; o que chega à IA que a indústria já tem é o dado com significado.
 
 ## O que este artigo não cobre?
 
@@ -105,4 +105,4 @@ Faturamento e pedido do SAP, leads do RD Station, mídia de Google Ads, Meta e L
 
 **Casos de clientes.** Nenhuma pergunta da tabela vem de cliente; os exemplos numéricos da série são sintéticos.
 
-Se a sua IA já está paga e ainda chama de venda o faturamento ao distribuidor, o primeiro passo é escrever o que a empresa chama de região e de venda. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ia-na-industria-perguntas-comerciais&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se a sua IA já está paga e ainda chama de venda o faturamento ao distribuidor, o primeiro passo é escrever o que a empresa chama de região e de venda. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.ia-na-industria-perguntas-comerciais.texto).

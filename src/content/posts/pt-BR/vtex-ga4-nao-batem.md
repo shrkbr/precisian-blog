@@ -1,5 +1,5 @@
 ---
-title: "VTEX e GA4 não batem: as três definições de receita que ninguém alinhou"
+title: "VTEX e GA4 com receita diferente: 3 causas e como conferir"
 description: "GA4 exclui frete e imposto da receita; VTEX e Shopify incluem. Três definições diferentes, documentadas, produzem três números."
 slug: "vtex-ga4-nao-batem"
 lang: "pt-BR"
@@ -116,4 +116,4 @@ Também não cobre implementação de server-side, nem o caso específico de mar
 
 Se a extração do GA4 é feita pela API, os avisos que mudam o número entre uma leitura e outra estão em [API do Google Analytics](https://precisian.io/blog/pt-BR/posts/api-do-google-analytics/).
 
-Se seus dois painéis divergem e ninguém sabe qual está certo, comece escrevendo as três definições de receita antes de abrir qualquer ferramenta. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=vtex-ga4-nao-batem&utm_content=texto), sem compromisso de contrato.
+Se seus dois painéis divergem e ninguém sabe qual está certo, comece escrevendo as três definições de receita antes de abrir qualquer ferramenta. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.vtex-ga4-nao-batem.texto#diagnostico), sem compromisso de contrato.

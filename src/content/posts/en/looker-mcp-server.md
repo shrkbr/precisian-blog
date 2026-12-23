@@ -98,7 +98,7 @@ And LookML governs only as well as it is written. A measure that sums gross orde
 3. **Authenticate as the person or as a narrow service account**, not with an admin's key.
 4. **Write the definitions before you connect the agent.** If "revenue" means net of returns and canceled orders, that rule has to exist as a LookML measure. Comparing that to a warehouse alone is the subject of [semantic layer vs data warehouse](https://precisian.io/blog/en/posts/semantic-layer-vs-data-warehouse/).
 
-Precisian's part is the data Looker models: it collects Google Ads, Meta, TikTok, Shopify and the other sources into each client's lake, isolated on Precisian's infrastructure, and keeps the metric definitions in a versioned semantic layer. The client's own AI, BI or automation reads it through MCP, API or a direct BI connection, which can include Looker. [MCP server vs BI tool](https://precisian.io/blog/en/posts/mcp-server-vs-bi-tool/) weighs when an agent should query a BI tool's model and when it should use a server built for agents.
+Precisian's part is the data Looker models: it collects Google Ads, Meta, TikTok, Magento and the other sources into each client's lake, isolated on Precisian's infrastructure, and keeps the metric definitions in a versioned semantic layer. The client's own AI, BI or automation reads it through MCP, API or a direct BI connection, which can include Looker. [MCP server vs BI tool](https://precisian.io/blog/en/posts/mcp-server-vs-bi-tool/) weighs when an agent should query a BI tool's model and when it should use a server built for agents.
 
 ## When doesn't the MCP server help?
 
@@ -116,4 +116,4 @@ If every source already lands in your warehouse, your LookML is reviewed and Loo
 
 Setup steps are in [Google's documentation](https://docs.cloud.google.com/looker/docs/mcp). Out of scope here: Looker Studio, Conversational Analytics, Gemini in Looker and third-party Looker MCP servers.
 
-List which tools are on and whose credentials the agent uses; that pair decides what it can read in Looker and what it can rewrite. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=looker-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+List which tools are on and whose credentials the agent uses; that pair decides what it can read in Looker and what it can rewrite. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.looker-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

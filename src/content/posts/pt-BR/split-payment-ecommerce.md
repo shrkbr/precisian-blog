@@ -138,4 +138,4 @@ Três coisas ficaram de fora por falta de fonte oficial. A data em que o split p
 
 Valor do produto, total pago pelo comprador e valor líquido recebido aparecem em campos separados na [API do Mercado Pago](https://precisian.io/blog/pt-BR/posts/api-do-mercado-pago/).
 
-Se o seu ERP ainda não grava a chave de acesso da nota no pedido, comece por ela, porque é a coluna que vai ligar o extrato à venda quando o split chegar ao varejo. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=split-payment-ecommerce&utm_content=texto), sem compromisso de contrato.
+Se o seu ERP ainda não grava a chave de acesso da nota no pedido, comece por ela, porque é a coluna que vai ligar o extrato à venda quando o split chegar ao varejo. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.split-payment-ecommerce.texto#diagnostico), sem compromisso de contrato.

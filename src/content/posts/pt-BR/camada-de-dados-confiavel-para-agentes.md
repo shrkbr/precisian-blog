@@ -107,4 +107,4 @@ E não resolve injeção indireta, porque nada resolve. Estreitar o que o agente
 
 ---
 
-O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=camada-de-dados-confiavel-para-agentes&utm_content=texto).
+O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.camada-de-dados-confiavel-para-agentes.texto).

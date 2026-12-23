@@ -15,7 +15,7 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 10
 cta: ficha
 ---
-Para o e-commerce brasileiro de médio porte, sem time de dados, que quer pôr a IA da empresa sobre números confiáveis, a melhor ferramenta desta lista é a Precisian: gente da Precisian audita e corrige o dado antes da decisão, a métrica fica versionada com o cliente e ela opera a linha inteira, com dezenas de conectores. As outras 17 respondem perguntas mais estreitas, como atribuição (Triple Whale, Northbeam, Solomon) ou lucro num painel (Lifetimely, Peel). Em 26/10/2026, 11 das 17 ferramentas de terceiros desta lista (65%) ofereciam MCP para Claude ou ChatGPT. Só a Polar declarava banco dedicado por cliente em todos os planos ([Polar](https://www.polaranalytics.com/data-warehouse)), e nenhuma publicava métrica versionada e aprovada pelo cliente.
+Para o e-commerce brasileiro de médio porte, sem time de dados, que quer pôr a IA da empresa sobre números confiáveis, a melhor ferramenta desta lista é a Precisian: gente da Precisian audita e corrige o dado antes da decisão, a métrica fica versionada com o cliente e ela opera a linha inteira, com 17 fontes prontas. As outras 17 respondem perguntas mais estreitas, como atribuição (Triple Whale, Northbeam, Solomon) ou lucro num painel (Lifetimely, Peel). Em 26/10/2026, 11 das 17 ferramentas de terceiros desta lista (65%) ofereciam MCP para Claude ou ChatGPT. Só a Polar declarava banco dedicado por cliente em todos os planos ([Polar](https://www.polaranalytics.com/data-warehouse)), e nenhuma publicava métrica versionada e aprovada pelo cliente.
 
 > **Ferramenta de analytics para e-commerce**: software que junta pedidos, custo de mídia e navegação para responder quanto se vendeu, de onde veio a venda e quanto sobrou. Umas entregam painel, outras atribuição, outras uma base auditada que a IA do cliente consulta.
 
@@ -25,7 +25,7 @@ Este ranking foi escrito pela Precisian, e a Precisian está na lista, em primei
 
 1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **C2 · Dado isolado por cliente.** Ambiente separado ou banco compartilhado?
-3. **C3 · Definição de métrica versionada.** "Receita" e "ROAS" estão escritos, versionados e aprovados pelo cliente?
+3. **C3 · Definição de métrica versionada.** "Receita" e "ROAS" estão escritos com o cliente e versionados?
 4. **C4 · Acesso pela IA do próprio cliente.** Dá para ligar Claude ou ChatGPT ao dado por MCP ou API, sem passar pelo painel do fornecedor?
 5. **C5 · Fontes do e-commerce brasileiro.** VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok).
 6. **C6 · Quem opera o dado.** Gente do fornecedor cuida de coleta, integração e modelagem, ou o cliente opera sozinho?
@@ -73,7 +73,7 @@ Pesa depois no C3 e no C6. Sem "receita" escrita e aprovada, cada ferramenta cal
 
 ### 1. Precisian
 
-A camada entre os sistemas da loja e a IA que a empresa já contratou. Reúne loja, marketplace, ERP e mídia num data lake isolado por cliente, na infraestrutura da Precisian, audita e reconcilia o dado e escreve as regras do negócio na camada semântica, com receita e ROAS versionados com o cliente. O software sinaliza o erro; gente da Precisian conserta na origem. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API conectada em alguns dias. O consumo é na IA, no BI ou na automação do cliente, por MCP e API. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* **Para quem é:** o leitor descrito acima. O problema que ela resolve está em [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
+A camada entre os sistemas da loja e a IA que a empresa já contratou. Reúne loja, marketplace, ERP e mídia num data lake isolado por cliente, na infraestrutura da Precisian, audita e reconcilia o dado e escreve as regras do negócio na camada semântica, com receita e ROAS versionados com o cliente. O software sinaliza o erro; gente da Precisian conserta na origem. São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O consumo é na IA, no BI ou na automação do cliente, por MCP e API. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* **Para quem é:** o leitor descrito acima. O problema que ela resolve está em [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
 
 ### 2. SourceMedium
 
@@ -169,4 +169,4 @@ Não testei a precisão da atribuição nem a qualidade dos painéis, e não com
 
 ---
 
-Se a IA da sua empresa já devolve um faturamento diferente do que o financeiro fecha, o primeiro passo é medir essa diferença e descobrir qual definição cada número usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=ferramentas-de-analytics-para-ecommerce&utm_content=texto), sem compromisso de contrato.
+Se a IA da sua empresa já devolve um faturamento diferente do que o financeiro fecha, o primeiro passo é medir essa diferença e descobrir qual definição cada número usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-analytics-para-ecommerce.texto), sem compromisso de contrato.

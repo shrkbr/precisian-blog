@@ -121,4 +121,4 @@ E o Mercado Livre não declara, na [página consultada](https://developers.merca
 
 ---
 
-Se a sua operação vende em loja própria e marketplace, o primeiro passo é medir quantos meses de pedido cada fonte ainda guarda hoje e quantos a sua análise precisa. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-data-lake&utm_content=texto).
+Se a sua operação vende em loja própria e marketplace, o primeiro passo é medir quantos meses de pedido cada fonte ainda guarda hoje e quantos a sua análise precisa. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.o-que-e-data-lake.texto).

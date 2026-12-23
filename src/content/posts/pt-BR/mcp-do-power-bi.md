@@ -12,7 +12,7 @@ citations: ["https://learn.microsoft.com/en-us/power-bi/developer/mcp/mcp-server
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Microsoft_Power_BI", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 O MCP do Power BI deixa um agente de IA consultar o modelo semântico em DAX e, num segundo servidor, criar e alterar medidas, tabelas e relacionamentos. A visão geral da Microsoft, atualizada em 24/09/2026, separa os dois papéis: o **Power BI Authoring MCP server** cria e muda modelos, e o **Fabric IQ** responde perguntas sobre eles ([Microsoft Learn](https://learn.microsoft.com/en-us/power-bi/developer/mcp/mcp-servers-overview)). Nenhum dos dois confere se a medida `Receita` está certa: o agente repete o DAX que encontrou.
 
@@ -120,4 +120,4 @@ Não é tutorial de instalação; o passo a passo muda a cada versão e está na
 
 ---
 
-Se o agente ligado ao Power BI responde "receita" e o número não fecha com o financeiro, o primeiro passo é ler o DAX da medida e conferir o que ela soma, antes de discutir o agente. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-power-bi&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o agente ligado ao Power BI responde "receita" e o número não fecha com o financeiro, o primeiro passo é ler o DAX da medida e conferir o que ela soma, antes de discutir o agente. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-power-bi.texto).

@@ -128,7 +128,7 @@ Na extração, quatro regras tiradas da documentação:
 3. **Guarde a configuração das ações.** Salve `conversion_action` a cada carga. Quando alguém muda uma ação de primária para secundária, o histórico mostra a quebra.
 4. **Devolva o faturado ao Google.** Ajustes `RETRACTION` e `RESTATEMENT` corrigem conversão já registrada, de preferência pelo `order_id` ([Upload adjustments](https://developers.google.com/google-ads/api/docs/conversions/upload-adjustments), atualizada em 13/11/2026). Para importação offline nova, a doc avisa que desde 15/06/2026 implementações novas *"must use the Data Manager API instead of the Google Ads API"* ([Upload clicks](https://developers.google.com/google-ads/api/docs/conversions/upload-clicks)). O caminho do dado próprio com hash está em [conversões otimizadas do Google Ads](https://precisian.io/blog/pt-BR/posts/conversoes-otimizadas-google-ads/).
 
-A Precisian coleta Google Ads, Meta e LinkedIn de forma automatizada para o data lake do cliente, isolado por cliente na infraestrutura da Precisian, ao lado do pedido da VTEX ou da Shopify. A regra de venda fica escrita uma vez na camada semântica, e o cliente consulta pela própria IA, por API ou pelo BI dele.
+A Precisian coleta Google Ads, Meta e LinkedIn de forma automatizada para o data lake do cliente, isolado por cliente na infraestrutura da Precisian, ao lado do pedido da VTEX ou do Magento. A regra de venda fica escrita uma vez na camada semântica, e o cliente consulta pela própria IA, por API ou pelo BI dele.
 
 ## Quando isso não tem conserto?
 
@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se você só compra Google Ads, vende só
 
 A mesma leitura para o Pinterest, em que o gasto vem na moeda da conta, está em [API do Pinterest](https://precisian.io/blog/pt-BR/posts/api-do-pinterest-ads/).
 
-Se a receita que a API atribui ao Google Ads não fecha com o pedido faturado, o primeiro passo é medir a distância entre `conversions_value_by_conversion_date` e o ERP no mesmo mês, no mesmo fuso. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-google-ads&utm_content=texto), sem compromisso de contrato.
+Se a receita que a API atribui ao Google Ads não fecha com o pedido faturado, o primeiro passo é medir a distância entre `conversions_value_by_conversion_date` e o ERP no mesmo mês, no mesmo fuso. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-google-ads.texto#diagnostico), sem compromisso de contrato.

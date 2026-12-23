@@ -101,4 +101,4 @@ Não compara fornecedores de camada semântica, e não entra em implementação 
 
 E um limite honesto no número citado: o teste de abril mede acurácia de resposta com e sem contexto semântico, num benchmark. Ele não mede retorno financeiro, e este artigo não afirma nenhum.
 
-Se duas áreas da sua empresa reportam números diferentes para a mesma métrica, o primeiro passo não é escolher ferramenta: é escrever um contrato de métrica para a métrica mais disputada e achar o dono dela. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=camada-semantica&utm_content=texto).
+Se duas áreas da sua empresa reportam números diferentes para a mesma métrica, o primeiro passo não é escolher ferramenta: é escrever um contrato de métrica para a métrica mais disputada e achar o dono dela. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.camada-semantica.texto).

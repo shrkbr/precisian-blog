@@ -118,4 +118,4 @@ And it leaves the legal layer around personal data entirely aside. That sits on 
 
 ---
 
-If an AI agent already reads production data in your company, the first step is knowing exactly what it can, and cannot, reach. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=mcp-for-ecommerce-analytics&utm_content=texto) over an isolated lake, with no contract commitment.
+If an AI agent already reads production data in your company, the first step is knowing exactly what it can, and cannot, reach. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.mcp-for-ecommerce-analytics.texto) over a model retail operation with simulated data, with no contract commitment.

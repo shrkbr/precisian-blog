@@ -107,4 +107,4 @@ Não é orientação jurídica sobre base legal de tratamento, e não compara fe
 
 ---
 
-Se a sua operação toma decisão de verba com a coluna de conversões da plataforma e não com o pedido faturado, o primeiro passo é medir a distância entre os dois. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=dado-proprio-first-party-data&utm_content=texto).
+Se a sua operação toma decisão de verba com a coluna de conversões da plataforma e não com o pedido faturado, o primeiro passo é medir a distância entre os dois. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.dado-proprio-first-party-data.texto).

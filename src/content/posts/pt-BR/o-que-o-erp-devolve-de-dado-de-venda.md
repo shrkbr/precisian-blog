@@ -122,4 +122,4 @@ Na indústria, o mesmo pedido do ERP mede a compra do distribuidor, não a do co
 
 O caso do SAP S/4HANA, em que o valor líquido da fatura vem sem imposto, está em [API do SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=o-que-o-erp-devolve-de-dado-de-venda&utm_content=texto), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.o-que-o-erp-devolve-de-dado-de-venda.texto#diagnostico), sem compromisso de contrato.

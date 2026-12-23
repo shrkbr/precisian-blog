@@ -12,7 +12,7 @@ citations: ["https://github.com/googleanalytics/google-analytics-mcp", "https://
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Google_Analytics", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 O MCP do Google Analytics devolve o número que o GA4 já carrega, com modelagem, limiar e `(not set)` incluídos, e o assistente responde como se fosse contagem. O servidor oficial lê o GA4 pela Data API, e a documentação do Google, atualizada em 13/10/2026, diz que essa API respeita a identidade de relatório da propriedade, e que contagem de usuários, deduplicação e modelagem de dados seguem essa configuração ([Google Analytics Data API](https://developers.google.com/analytics/devguides/reporting/data/v1)). Se a propriedade usa a identidade combinada, parte do número é estimativa, e nada na resposta avisa.
 
@@ -135,4 +135,4 @@ Não é tutorial de instalação; o passo a passo está no [README](https://gith
 
 O que está por baixo do servidor, com cotas, limiar e linha (other), está em [API do Google Analytics](https://precisian.io/blog/pt-BR/posts/api-do-google-analytics/).
 
-Se o assistente ligado ao GA4 responde "vendas" e o número não fecha com a VTEX, o primeiro passo é medir a diferença entre a receita do GA4 e o pedido faturado, mês a mês, com marketplace e WhatsApp na conta. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-google-analytics&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o assistente ligado ao GA4 responde "vendas" e o número não fecha com a VTEX, o primeiro passo é medir a diferença entre a receita do GA4 e o pedido faturado, mês a mês, com marketplace e WhatsApp na conta. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-google-analytics.texto).

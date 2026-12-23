@@ -113,4 +113,4 @@ Não diz se o `wbraid` é exclusivo por clique. Não encontrei frase do Google s
 
 Não confirma se a lista de campanhas compatíveis com `gbraid` ainda vale: a página é de março de 2023.
 
-Se a sua loja compra Google Ads e boa parte do tráfego chega de iPhone, o primeiro passo é abrir um pedido recente e verificar se o `gbraid` ou o `wbraid` da URL de chegada está gravado nele. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=gbraid&utm_content=texto).
+Se a sua loja compra Google Ads e boa parte do tráfego chega de iPhone, o primeiro passo é abrir um pedido recente e verificar se o `gbraid` ou o `wbraid` da URL de chegada está gravado nele. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.gbraid.texto).

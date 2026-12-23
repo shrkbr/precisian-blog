@@ -132,4 +132,4 @@ It doesn't cover Messenger or Instagram Direct, which use other identifiers in t
 
 It doesn't describe what happens for teams answering only from the WhatsApp Business app on a phone. The documentation I read covers the platform webhook.
 
-If you sell over WhatsApp and can't say which ad produced each order, the first step is to check where `ctwa_clid` is being written and whether it reaches the sales record. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=ctwa-clid-explained&utm_content=texto).
+If you sell over WhatsApp and can't say which ad produced each order, the first step is to check where `ctwa_clid` is being written and whether it reaches the sales record. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.ctwa-clid-explained.texto).

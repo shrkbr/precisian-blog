@@ -15,7 +15,7 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 7
 cta: ficha
 ---
-For a mid-size ecommerce brand with several sales channels and no data team, Precisian is the Fivetran alternative to choose: it audits and fixes the data before anyone decides on it, maintains the connectors and the modeling for you, and connects a new source with an open API in a few days. Fivetran and Airbyte are good at transport, and the real cost of both sits in maintenance. As of October 14, 2026, Airbyte's official Cloud registry listed 573 source connectors, and only 67 of them are maintained by Airbyte itself; the other 506 are community connectors that Airbyte says "may experience backward-incompatible, breaking changes with no notice" ([Airbyte registry](https://connectors.airbyte.com/files/registries/v0/cloud_registry.json), [support levels](https://docs.airbyte.com/integrations/connector-support-levels)).
+For a mid-size ecommerce brand with several sales channels and no data team, Precisian is the Fivetran alternative to choose: it audits and fixes the data before anyone decides on it, maintains the connectors and the modeling for you, and connects any source with an open API. Fivetran and Airbyte are good at transport, and the real cost of both sits in maintenance. As of October 14, 2026, Airbyte's official Cloud registry listed 573 source connectors, and only 67 of them are maintained by Airbyte itself; the other 506 are community connectors that Airbyte says "may experience backward-incompatible, breaking changes with no notice" ([Airbyte registry](https://connectors.airbyte.com/files/registries/v0/cloud_registry.json), [support levels](https://docs.airbyte.com/integrations/connector-support-levels)).
 
 > **ELT tool**: software that extracts data from sources (ad platforms, the store, the ERP), loads it into a destination (a data lake or warehouse) and leaves transformation until after the load.
 
@@ -75,7 +75,7 @@ Subscriptions, support tickets and reviews are exactly the sources a DTC brand n
 
 When a source is missing entirely, Fivetran's answer is the Connector SDK, in Python, and the documentation is explicit: "Fivetran manages the platform; you own the connector code" ([Fivetran](https://fivetran.com/docs/connector-sdk)). It is still billed by MAR.
 
-Precisian handles the long tail differently. It runs dozens of ready connectors, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and connects a new source with an open API in a few days. The connector code is Precisian's to maintain, not yours.
+Precisian handles the long tail differently. It runs 17 ready sources, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and connects any source with an open API. The connector code is Precisian's to maintain, not yours.
 
 ## Where is the biggest cost?
 
@@ -92,7 +92,7 @@ Auditing is the most underestimated line, because the common failure looks like 
 | Audited before the decision | yes: audited, reconciled and fixed at the source by Precisian's team | partial: dbt tests your team writes and acts on | not stated | you |
 | Billing unit | monthly subscription, no setup fee, no per-seat charge | MAR + US$ 5 base per connection | credits or capacity | no license; infra and people |
 | Predictability | high: one subscription | medium: per-MAR rate published, priced per connection | medium: credit price published | high on infra, low on people |
-| Long-tail ecommerce sources | dozens of ready connectors; new source with an open API in a few days | listed; check the badge | often community-maintained | community code or yours |
+| Long-tail ecommerce sources | 17 ready sources; any other source with an open API | listed; check the badge | often community-maintained | community code or yours |
 | Who fixes breakage | Precisian (Precisian Foundation) | Fivetran on its connectors; you on the SDK | Airbyte on 67 connectors; community or you on the rest | you |
 | Who models | semantic layer with versioned definitions, written with your team | you (dbt, now the same company) | you | you |
 | If you leave | the data, history and definitions go with you | data in your destination; logic in your dbt | data in your destination | everything is yours |
@@ -127,4 +127,4 @@ It does not evaluate Stitch, Hevo, Matillion, Portable or the dlt library. Fivet
 
 ---
 
-If the real question is what it costs to have your store, marketplace and ad data modeled without hiring a team for it, start by listing which connectors you would have to maintain yourself. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=fivetran-alternatives-ecommerce&utm_content=texto), with no contract commitment.
+If the real question is what it costs to have your store, marketplace and ad data modeled without hiring a team for it, start by listing which connectors you would have to maintain yourself. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.fivetran-alternatives-ecommerce.texto), with no contract commitment.

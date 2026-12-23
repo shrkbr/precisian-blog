@@ -109,7 +109,7 @@ Sources: [`searchAnalytics.query` reference](https://developers.google.com/webma
 
 **5. A click isn't a session, and neither is a sale.** "Organic click" (Search Console), "organic session" (GA4) and "organic revenue" (paid orders) are three metrics, and an agent with no written definition can treat them as one. Write each one down with a name, a source and a rule, which is [what goes into a semantic layer](https://precisian.io/blog/en/posts/what-goes-into-a-semantic-layer/). When the definition gets invented in every conversation, you get [metric hallucination](https://precisian.io/blog/en/posts/metric-hallucination/).
 
-Precisian sits lower in the stack: Google Analytics, Google Ads, Shopify, Magento and SAP data lands in a data lake isolated per customer, on Precisian's infrastructure, with a semantic layer on top. The customer's own AI does the asking, over MCP, API or a direct BI connection. An agent asking "how much did organic sell" reads a defined metric, and the community MCP server keeps answering "which page lost rankings".
+Precisian sits lower in the stack: Google Analytics, Search Console, Google Ads, VTEX and Magento data lands in a data lake isolated per customer, on Precisian's infrastructure, with a semantic layer on top. The customer's own AI does the asking, over MCP, API or a direct BI connection. An agent asking "how much did organic sell" reads a defined metric, and the community MCP server keeps answering "which page lost rankings".
 
 ## When can't it be fixed?
 
@@ -131,4 +131,4 @@ It isn't an install guide, and it doesn't assess the security or maintenance of 
 
 The API underneath, with its 25,000-row pages and the rows it never returns, is in [Google Search Console API](https://precisian.io/blog/en/posts/google-search-console-api/).
 
-If your agent already answers SEO questions, start by asking it for the same total twice, with and without the query dimension, and write down the gap. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-search-console-mcp&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent already answers SEO questions, start by asking it for the same total twice, with and without the query dimension, and write down the gap. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.google-search-console-mcp.texto) over a model retail operation with simulated data, with no contract commitment.

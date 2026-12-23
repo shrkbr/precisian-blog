@@ -27,6 +27,13 @@ export default defineConfig({
       en: 'pt-BR',
     },
   },
+  // Posts retirados (draft: true) que ainda recebem visita: levam ao texto vivo
+  // mais proximo. Em saida estatica isto e um meta refresh com canonical, nao 301.
+  redirects: {
+    '/pt-BR/posts/validacao-mmm-holdout-regional': '/blog/pt-BR/posts/roas-soma-maior-que-faturamento/',
+    '/en/posts/regional-holdout-mmm-validation-test': '/blog/en/posts/roas-exceeds-actual-revenue/',
+    '/pt-BR/posts/consultorias-de-dados-de-marketing-brasil': '/blog/pt-BR/posts/construir-ou-contratar-data-lake/',
+  },
   integrations: [
     mdx(),
     sitemap({

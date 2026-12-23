@@ -15,11 +15,11 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
 ---
-Para o e-commerce médio com loja, marketplace e ERP, sem time de dados, que quer a IA da diretoria respondendo receita, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e conecta fonte nova em alguns dias. A Solomon faz bem outra coisa: atribuição de mídia com painel pronto, contratada sozinha. Em 26/10/2026, a [Solomon](https://www.solomon.com.br/) declara 6 modelos de atribuição, mais de 400 marcas atendidas e configuração "em menos de 5 minutos".
+Para o e-commerce médio com loja, marketplace e ERP, sem time de dados, que quer a IA da diretoria respondendo receita, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e conecta qualquer fonte com API aberta. A Solomon faz bem outra coisa: atribuição de mídia com painel pronto, contratada sozinha. Em 26/10/2026, a [Solomon](https://www.solomon.com.br/) declara 6 modelos de atribuição, mais de 400 marcas atendidas e configuração "em menos de 5 minutos".
 
 > **Solomon**: plataforma brasileira (SOLOMON BRASIL LTDA, São José dos Campos, SP) de atribuição, analytics e IA para e-commerce, com pixel próprio, dashboards, agentes de IA e conector MCP para Claude e ChatGPT, vendida em autosserviço ([solomon.com.br](https://www.solomon.com.br/), consultado em 26/10/2026). Não confundir com a Solomono, agência web, nem com projetos de cripto de nome parecido.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-solomon&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Solomon e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-solomon.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Solomon e não a Precisian?", abaixo.
 
 ## O que cada uma faz?
 
@@ -52,9 +52,9 @@ Cada célula é o que o fornecedor declara em fonte própria, lida em 26/10/2026
 |---|---|---|
 | C1 · Dado auditado antes da decisão | Parcial: o Tracking declara vendas aprovadas "sem duplicadas, canceladas ou pendentes" e a home fala em "indicadores auditados"; correção na origem por gente do fornecedor não declarada | Sim: camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | Parcial: "Segregação Lógica (Single-Tenant)" e processamento "em endpoints isolados" para o treino de IA; banco ou ambiente físico separado não declarado | Sim: lake isolado por cliente, na infraestrutura da Precisian |
-| C3 · Métrica versionada | Parcial: "KPI's Layer" de "indicadores auditados" e habilidades que guardam "o jeito de calcular margem"; versão, histórico e aprovação não declarados | Sim: camada semântica com definição única, versionada (data, autor, histórico) e aprovada pelo cliente |
+| C3 · Métrica versionada | Parcial: "KPI's Layer" de "indicadores auditados" e habilidades que guardam "o jeito de calcular margem"; versão, histórico e aprovação não declarados | Sim: camada semântica com definição única, versionada (data, autor, histórico) e escrita com o cliente |
 | C4 · Acesso pela IA do cliente | Sim: conector MCP para Claude e ChatGPT; API de leitura para BI não documentada | Sim: MCP, API e conexão com o BI do cliente, inclusos |
-| C5 · Fontes do e-commerce BR | Sim: 31 integrações, entre elas VTEX, Magento, Bling, Meta, Google Ads e TikTok Ads; GA4 não listado | Sim: dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce BR | Sim: 31 integrações, entre elas VTEX, Magento, Bling, Meta, Google Ads e TikTok Ads; GA4 não listado | Sim: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | Não declarado: autosserviço ("sem desenvolvedor") com suporte em horário comercial | Sim: coleta, integrações, server-side, sustentação e modelagem inclusas (Precisian Foundation) |
 | C7 · Propriedade e portabilidade | Parcial: cliente é controlador; exportação do histórico da loja não descrita; exclusão "normalmente, após 90 dias da rescisão" | Sim: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
 | C8 · Modelo comercial | Assinatura mensal em três planos por faixa de faturamento; preço não publicado | Assinatura mensal, sem setup, sem cobrança por assento; condições em /precos |
@@ -105,4 +105,4 @@ Não avalia a qualidade dos modelos de atribuição da Solomon nem a precisão d
 
 ---
 
-Se a receita que a sua IA devolve não bate com a do ERP, o primeiro passo é medir a distância entre as duas e descobrir que definição cada uma usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-solomon&utm_content=texto), sem compromisso de contrato.
+Se a receita que a sua IA devolve não bate com a do ERP, o primeiro passo é medir a distância entre as duas e descobrir que definição cada uma usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-solomon.texto), sem compromisso de contrato.

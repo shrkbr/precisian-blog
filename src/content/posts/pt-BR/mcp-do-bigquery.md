@@ -12,7 +12,7 @@ citations: ["https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp", "htt
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/BigQuery", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 10
-cta: demo
+cta: newsletter
 ---
 O MCP do BigQuery deixa um agente de IA listar datasets, ler o esquema das tabelas e rodar SQL no seu projeto, mas não sabe o que cada coluna significa para o negócio. O servidor remoto do Google, em `https://bigquery.googleapis.com/mcp`, expõe nove ferramentas, corta a consulta em três minutos e devolve no máximo 3.000 linhas ([Google Cloud](https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp), página atualizada em 29/10/2026). O esquema de entrada da ferramenta de SQL não aceita teto de bytes por consulta, e a definição de "receita" continua sendo escrita pelo agente, a cada pergunta.
 
@@ -155,4 +155,4 @@ Não é tutorial de instalação: a configuração de cada cliente está na [doc
 
 No Databricks, os servidores MCP são hospedados pela plataforma e herdam os grants do Unity Catalog: [MCP do Databricks](https://precisian.io/blog/pt-BR/posts/mcp-do-databricks/).
 
-Se o agente ligado ao BigQuery responde "faturamento de ontem" e o número muda na quarta, o primeiro passo é comparar a soma do export do GA4 com o pedido faturado no ERP, dia a dia, com cancelamento e marketplace na conta. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-bigquery&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o agente ligado ao BigQuery responde "faturamento de ontem" e o número muda na quarta, o primeiro passo é comparar a soma do export do GA4 com o pedido faturado no ERP, dia a dia, com cancelamento e marketplace na conta. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-bigquery.texto).

@@ -122,7 +122,7 @@ None of that decides what "revenue" means. If the server returns order lines and
 
 ## Where does Precisian fit?
 
-Precisian works on the data side of that last problem. Each customer gets a data lake isolated on Precisian's infrastructure, with Google Analytics, Google Ads, Meta and Shopify ingested automatically, and a semantic layer where "net revenue" is written down once and versioned. Gemini reaches it through Precisian's MCP server or the API and asks for the defined metric instead of summing order lines its own way. The assistant stays the customer's; Precisian doesn't sell one.
+Precisian works on the data side of that last problem. Each customer gets a data lake isolated on Precisian's infrastructure, with Google Analytics, Google Ads, Meta and Magento ingested automatically, and a semantic layer where "net revenue" is written down once and versioned. Gemini reaches it through Precisian's MCP server or the API and asks for the defined metric instead of summing order lines its own way. The assistant stays the customer's; Precisian doesn't sell one.
 
 ## When can't this be fixed?
 
@@ -140,4 +140,4 @@ It's not a CLI install guide or a tutorial on building an MCP server. It doesn't
 
 ---
 
-If your team already wires servers into Gemini CLI, grep every `settings.json` for `"trust": true` before you look at anything else. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=gemini-mcp&utm_content=texto) over an isolated lake, with no contract commitment.
+If your team already wires servers into Gemini CLI, grep every `settings.json` for `"trust": true` before you look at anything else. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.gemini-mcp.texto) over a model retail operation with simulated data, with no contract commitment.

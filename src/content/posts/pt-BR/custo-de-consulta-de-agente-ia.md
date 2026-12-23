@@ -12,7 +12,7 @@ citations: ["https://docs.cloud.google.com/bigquery/docs/best-practices-costs", 
 about: ["https://pt.wikipedia.org/wiki/Data_warehouse", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 O Databricks entrega `STATEMENT_TIMEOUT` com padrão de sistema de **172.800 segundos**, ou seja, dois dias ([Databricks](https://docs.databricks.com/aws/en/sql/language-manual/parameters/statement_timeout)). Esse padrão foi escrito para gente, que percebe. Um agente de IA consultando o mesmo warehouse não percebe nada: ele produz SQL válido, envia, lê o resultado e envia o próximo.
 
@@ -132,4 +132,4 @@ E cita o estudo de custo como preprint, porque é. Está aqui pelo desenho e pel
 
 ---
 
-Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=custo-de-consulta-de-agente-ia&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.custo-de-consulta-de-agente-ia.texto).

@@ -133,4 +133,4 @@ It also carries no statistic on how many companies run conflicting definitions. 
 
 What a CRM API returns as deal value, and why it isn't revenue, is in [HubSpot API](https://precisian.io/blog/en/posts/hubspot-api/). Pipedrive's version of the same question is in [Pipedrive API](https://precisian.io/blog/en/posts/pipedrive-api/).
 
-What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=marketing-finance-revenue-definition&utm_content=texto).
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.marketing-finance-revenue-definition.texto).

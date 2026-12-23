@@ -112,7 +112,7 @@ Sources: [OpportunityStage](https://developer.salesforce.com/docs/platform/objec
 
 **Treat the quota as shared.** Backfill through Bulk API 2.0, whose query jobs don't consume batches; run the nightly delta through REST filtered on `CloseDate`, and read `Sforce-Limit-Info` on every response.
 
-To hold the same way in the CRM, the ERP and your ad data, those definitions sit outside Salesforce, versioned in a semantic layer. With Precisian, Salesforce comes into each client's lake as an additional connection, alongside the native ad and order sources, in an environment isolated on Precisian's infrastructure. The definitions of won, booked and recognized are versioned in the semantic layer, and the client's own AI, BI or automation queries them through MCP, API or a direct BI connection. The same pull from a different CRM is in [HubSpot API](https://precisian.io/blog/en/posts/hubspot-api/).
+To hold the same way in the CRM, the ERP and your ad data, those definitions sit outside Salesforce, versioned in a semantic layer. With Precisian, Salesforce comes into each client's lake as a connection through its open API, alongside the native ad and order sources, in an environment isolated on Precisian's infrastructure. The definitions of won, booked and recognized are versioned in the semantic layer, and the client's own AI, BI or automation queries them through MCP, API or a direct BI connection. The same pull from a different CRM is in [HubSpot API](https://precisian.io/blog/en/posts/hubspot-api/).
 
 ## When can't it be fixed?
 
@@ -128,4 +128,4 @@ To hold the same way in the CRM, the ERP and your ad data, those definitions sit
 
 It doesn't cover writes through the API, a walkthrough of each OAuth flow, or forecasting with `ForecastCategory`.
 
-Run the `HasOpportunityLineItem` grouping on last quarter's closed-won total and see how much of it a rep typed and how much the price book calculated. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=salesforce-api&utm_content=texto), with no contract commitment.
+Run the `HasOpportunityLineItem` grouping on last quarter's closed-won total and see how much of it a rep typed and how much the price book calculated. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.salesforce-api.texto), with no contract commitment.

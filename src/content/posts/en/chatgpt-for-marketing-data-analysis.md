@@ -127,4 +127,4 @@ And it doesn't address the privacy question of uploading customer records into a
 
 ---
 
-If your team has already moved budget on a ROAS that came out of a GA4 export in an AI chat, the first step is measuring how far that export's revenue sits from the revenue finance closed for the same period. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=chatgpt-for-marketing-data-analysis&utm_content=texto) over an isolated lake, with no contract commitment.
+If your team has already moved budget on a ROAS that came out of a GA4 export in an AI chat, the first step is measuring how far that export's revenue sits from the revenue finance closed for the same period. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.chatgpt-for-marketing-data-analysis.texto) over a model retail operation with simulated data, with no contract commitment.

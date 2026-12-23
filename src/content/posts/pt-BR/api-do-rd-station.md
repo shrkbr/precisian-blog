@@ -122,7 +122,7 @@ Sobre o último item, a documentação diz que `remaining_time` vem em milissegu
 
 ## Onde a Precisian entra?
 
-O RD Station é um dos conectores nativos da Precisian, ao lado de Google Analytics, Google Ads, Meta, VTEX, Shopify, Magento e SAP. O dado do RD Station entra num data lake isolado por cliente, na infraestrutura da Precisian, junto com a venda da plataforma de e-commerce ou do ERP. A chave entre lead, negociação e pedido, e as definições de MQL, oportunidade e venda, ficam escritas e versionadas na camada semântica. Quem consome é a IA, o BI ou a automação do próprio cliente, por MCP, API ou BI direto.
+O RD Station é um dos conectores nativos da Precisian, ao lado de Google Analytics, Google Ads, Meta, VTEX e Magento. O dado do RD Station entra num data lake isolado por cliente, na infraestrutura da Precisian, junto com a venda da plataforma de e-commerce ou do ERP. A chave entre lead, negociação e pedido, e as definições de MQL, oportunidade e venda, ficam escritas e versionadas na camada semântica. Quem consome é a IA, o BI ou a automação do próprio cliente, por MCP, API ou BI direto.
 
 ## O que este artigo não cobre?
 
@@ -130,4 +130,4 @@ Não detalha os servidores MCP da RD Station, tratados no post próprio. Não co
 
 Quando a venda fecha no Pipedrive e não no RD Station CRM, o caminho é a [API do Pipedrive](https://precisian.io/blog/pt-BR/posts/api-do-pipedrive/).
 
-Se o relatório de leads do marketing e o de oportunidades do comercial nunca fecham na mesma conta, comece medindo quantos leads do mês têm origem gravada e quantos deles aparecem como negociação no CRM. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-rd-station&utm_content=texto), sem compromisso de contrato.
+Se o relatório de leads do marketing e o de oportunidades do comercial nunca fecham na mesma conta, comece medindo quantos leads do mês têm origem gravada e quantos deles aparecem como negociação no CRM. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-rd-station.texto#diagnostico), sem compromisso de contrato.

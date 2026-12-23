@@ -107,4 +107,4 @@ Não confirma se o Safari remove o `fbclid` especificamente. O teste leva minuto
 
 Não trata da configuração de janela de atribuição no Gerenciador de Anúncios nem de eventos de app.
 
-Se a sua operação compra Meta Ads e vende por Pix, boleto ou WhatsApp, o primeiro passo é verificar se o `fbc` chega até o registro do pedido ou morre no cookie do navegador. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=fbclid&utm_content=texto).
+Se a sua operação compra Meta Ads e vende por Pix, boleto ou WhatsApp, o primeiro passo é verificar se o `fbc` chega até o registro do pedido ou morre no cookie do navegador. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.fbclid.texto).

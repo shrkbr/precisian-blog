@@ -136,4 +136,4 @@ It doesn't cover consent or privacy law. Sending an event from your server doesn
 
 And it doesn't describe how GEM, the ranking model, works beyond what the cited earnings calls say.
 
-If your cost per purchase moved and nobody knows whether it was Andromeda or your store, start by comparing one closed day of purchases and value that Meta received against the paid orders in your order system. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=meta-andromeda-signal-quality&utm_content=texto), with no contract commitment.
+If your cost per purchase moved and nobody knows whether it was Andromeda or your store, start by comparing one closed day of purchases and value that Meta received against the paid orders in your order system. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.meta-andromeda-signal-quality.texto), with no contract commitment.

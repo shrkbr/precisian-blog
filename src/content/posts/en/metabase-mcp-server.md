@@ -108,7 +108,7 @@ API keys change the identity question. A Metabase API key carries *"the same per
 
 With `execute_sql` off, a question the query builder can't express stays out of reach unless a saved question already answers it, so the definitions those questions need have to exist somewhere the agent can read. How a direct SQL server handles the same choice is covered in the [Postgres MCP server](https://precisian.io/blog/en/posts/postgres-mcp-server/), and the contrast with a server that routes every query through a modeling layer is the [Looker MCP server](https://precisian.io/blog/en/posts/looker-mcp-server/).
 
-Precisian sits upstream of whatever BI the client runs, Metabase included. Each client gets its own lake on Precisian's infrastructure, isolated from every other client, fed by native connectors for Google Ads, Meta and Shopify among others. Revenue, spend and the rest live there as versioned definitions in a semantic layer, and the client's AI, BI or automation reads them through MCP, the API or a direct BI connection. For where that consumption belongs, inside a BI tool or through a server built for agents, see [MCP server vs BI tool](https://precisian.io/blog/en/posts/mcp-server-vs-bi-tool/).
+Precisian sits upstream of whatever BI the client runs, Metabase included. Each client gets its own lake on Precisian's infrastructure, isolated from every other client, fed by native connectors for Google Ads, Meta and Magento among others. Revenue, spend and the rest live there as versioned definitions in a semantic layer, and the client's AI, BI or automation reads them through MCP, the API or a direct BI connection. For where that consumption belongs, inside a BI tool or through a server built for agents, see [MCP server vs BI tool](https://precisian.io/blog/en/posts/mcp-server-vs-bi-tool/).
 
 ## When can't it be fixed inside Metabase?
 
@@ -126,4 +126,4 @@ A separate data platform is unnecessary if all your data already sits in one war
 
 Connection steps are in [Metabase's MCP documentation](https://www.metabase.com/docs/latest/ai/mcp). Out of scope: Metabot, Metabase's own assistant, which generates SQL but *"won't run the query"* ([Metabot](https://www.metabase.com/docs/latest/ai/metabot)); headless embedding with JWT; and community MCP servers.
 
-Check which groups have native-query permission; that setting decides whether an agent answers from your metrics or writes its own SQL. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=metabase-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+Check which groups have native-query permission; that setting decides whether an agent answers from your metrics or writes its own SQL. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.metabase-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

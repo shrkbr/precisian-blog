@@ -122,4 +122,4 @@ It isn't an installation guide; the client commands for Claude Code, Codex, Curs
 
 ---
 
-If your agent reports Stripe "revenue" and nobody can say whether it's gross, net, or in cents, the first step is the tie-out by `reporting_category` and currency against your store's net sales. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=stripe-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent reports Stripe "revenue" and nobody can say whether it's gross, net, or in cents, the first step is the tie-out by `reporting_category` and currency against your store's net sales. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.stripe-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

@@ -121,4 +121,4 @@ Não cobre o AI Max para campanhas do Shopping nem as campanhas de pesquisa para
 
 Não afirma se há como recusar a atualização automática de fevereiro de 2027: o anúncio do Google não descreve essa opção.
 
-Se a sua campanha ganhou conversões depois do AI Max, o primeiro passo é contar quantas delas o ERP faturou, na conta inteira e não só na campanha. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ai-max-google-ads&utm_content=texto), sem compromisso de contrato.
+Se a sua campanha ganhou conversões depois do AI Max, o primeiro passo é contar quantas delas o ERP faturou, na conta inteira e não só na campanha. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ai-max-google-ads.texto#diagnostico), sem compromisso de contrato.

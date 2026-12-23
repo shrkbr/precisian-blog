@@ -94,7 +94,7 @@ Ligando as fontes que já existem e escrevendo, uma vez, o que cada palavra quer
 
 **O consumo.** A pergunta é feita na IA, no BI ou na automação que a instituição já usa. A IA que lê a definição devolve o mesmo número para o diretor de captação e para o CFO; a que não lê escolhe o campo mais parecido com "matrícula" em cada sistema.
 
-Na Precisian, essas fontes ficam num data lake isolado por cliente, na infraestrutura da Precisian, com o sistema acadêmico e o financeiro entrando como conexão adicional. As definições do segmento ficam versionadas na camada semântica, e a IA, o BI ou a automação da instituição consultam por MCP, API ou BI direto. A Precisian não vende painel, relatório nem leitura, e não opera mídia. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo.
+Na Precisian, essas fontes ficam num data lake isolado por cliente, na infraestrutura da Precisian, com o sistema acadêmico e o financeiro entrando como conexão por API aberta. As definições do segmento ficam versionadas na camada semântica, e a IA, o BI ou a automação da instituição consultam por MCP, API ou BI direto. A Precisian não vende painel, relatório nem leitura, e não opera mídia. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo.
 
 ## O que dados de marketing na educação não são?
 
@@ -130,4 +130,4 @@ Não trata da educação básica, cuja captação segue outro calendário e outr
 
 Para quem vende curso pela Hotmart, venda, comissão e reembolso saem da API explicada em [API da Hotmart](https://precisian.io/blog/pt-BR/posts/api-da-hotmart/).
 
-Para uma captação avaliada por custo por lead, o começo é pôr matrícula paga e rematrícula na mesma linha da campanha que trouxe o aluno. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=dados-de-marketing-na-educacao&utm_content=texto), sem compromisso de contrato.
+Para uma captação avaliada por custo por lead, o começo é pôr matrícula paga e rematrícula na mesma linha da campanha que trouxe o aluno. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-na-educacao.texto#diagnostico), sem compromisso de contrato.

@@ -120,7 +120,7 @@ Then ask the same revenue question in three fresh conversations and compare agai
 
 **4. The spreadsheet as output, not source.** The team can keep reading the monthly close in Sheets. The revenue rule is what moves out: written once, with a name, a version and an owner, in a semantic layer, with the spreadsheet receiving the finished number. What goes into one is in [what goes into a semantic layer](https://precisian.io/blog/en/posts/what-goes-into-a-semantic-layer/), and how to secure the server that serves it is in [MCP security for marketing data](https://precisian.io/blog/en/posts/mcp-security-marketing-data/).
 
-This is where Precisian fits, and where it doesn't. Precisian has no MCP connector for Google Sheets. Data from Google Ads, Meta, Google Analytics and Shopify (among the sources Precisian ingests automatically) lands in a data lake isolated per customer, on Precisian's infrastructure, with a semantic layer on top and access through Precisian's MCP server, API or the customer's BI. The agent asks the defined metric for "net revenue from November's Shopify orders", not a cell. If Sheets is where an export connector drops your data today, the trade-off is covered in [Supermetrics alternatives for AI data](https://precisian.io/blog/en/posts/supermetrics-alternatives-ai-data/).
+This is where Precisian fits, and where it doesn't. Precisian has no MCP connector for Google Sheets. Data from Google Ads, Meta, Google Analytics and Magento (among the sources Precisian ingests automatically) lands in a data lake isolated per customer, on Precisian's infrastructure, with a semantic layer on top and access through Precisian's MCP server, API or the customer's BI. The agent asks the defined metric for "net revenue from November's orders", not a cell. If Sheets is where an export connector drops your data today, the trade-off is covered in [Supermetrics alternatives for AI data](https://precisian.io/blog/en/posts/supermetrics-alternatives-ai-data/).
 
 ## When can't it be fixed?
 
@@ -138,4 +138,4 @@ It isn't a step-by-step setup guide: client-by-client steps are in the [configur
 
 ---
 
-If an agent of yours already reads the month-end spreadsheet, start by opening the revenue column's formula and writing down who edited it this month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-sheets-mcp&utm_content=texto) over an isolated lake, with no contract commitment.
+If an agent of yours already reads the month-end spreadsheet, start by opening the revenue column's formula and writing down who edited it this month. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.google-sheets-mcp.texto) over a model retail operation with simulated data, with no contract commitment.

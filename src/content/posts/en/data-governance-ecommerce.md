@@ -95,4 +95,4 @@ It is not legal advice. Whether CCPA or another state privacy law applies to you
 
 It does not compare catalog or data quality tools, and it does not summarize the DMBOK. The scope is the minimum for a mid-sized ecommerce operation. A regulated business, such as a bank or a healthcare company, needs more than this.
 
-If marketing and finance bring different numbers to the same meeting, the first step is to pick the most contested metric and write its five records. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=data-governance-ecommerce&utm_content=texto) over an isolated lake, with no contract commitment.
+If marketing and finance bring different numbers to the same meeting, the first step is to pick the most contested metric and write its five records. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.data-governance-ecommerce.texto) over a model retail operation with simulated data, with no contract commitment.

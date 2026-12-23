@@ -105,7 +105,7 @@ Do mais barato ao mais estrutural.
 
 ## Onde a Precisian entra?
 
-Pedido e faturamento do SAP, leads do RD Station e gasto de LinkedIn, Google Ads e Meta entram no mesmo data lake, isolado por cliente na infra da Precisian. O registro das conversas de atendimento e a planilha de pedido entram como conexão adicional. A definição de "pedido B2B originado por mídia", com a janela e a chave que a indústria escolheu, fica escrita e versionada na camada semântica, e a IA, o BI ou a automação do próprio cliente lê essa definição por MCP, API ou BI direto. O que sai dali é dado com o significado já decidido pela indústria, não painel nem relatório.
+Leads do RD Station e gasto de LinkedIn, Google Ads e Meta entram no mesmo data lake, isolado por cliente na infra da Precisian. Pedido e faturamento do ERP e o registro das conversas de atendimento podem entrar quando a origem tem API aberta, depois de validação técnica. A definição de "pedido B2B originado por mídia", com a janela e a chave que a indústria escolheu, fica escrita e versionada na camada semântica, e a IA, o BI ou a automação do próprio cliente lê essa definição por MCP, API ou BI direto. O que sai dali é dado com o significado já decidido pela indústria, não painel nem relatório.
 
 ## O que este artigo não cobre?
 
@@ -115,4 +115,4 @@ Pedido e faturamento do SAP, leads do RD Station e gasto de LinkedIn, Google Ads
 
 **Escolha de plataforma de portal B2B.** Não há comparativo aqui.
 
-Se o seu comercial fecha pedido por WhatsApp e e-mail e o marketing não consegue dizer qual campanha trouxe qual CNPJ, o primeiro passo é contar quantos pedidos do último trimestre têm o canal de entrada preenchido no ERP. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ecommerce-b2b-industria&utm_content=texto), sem compromisso de contrato.
+Se o seu comercial fecha pedido por WhatsApp e e-mail e o marketing não consegue dizer qual campanha trouxe qual CNPJ, o primeiro passo é contar quantos pedidos do último trimestre têm o canal de entrada preenchido no ERP. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ecommerce-b2b-industria.texto#diagnostico), sem compromisso de contrato.

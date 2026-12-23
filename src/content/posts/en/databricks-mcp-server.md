@@ -124,7 +124,7 @@ In this made-up example, Genie reports the Shopify-only figure in the same tone 
 
 **No one to own the model.** The servers are managed by Databricks; the metric views, Genie Agents and grants aren't. Without an owner, they drift the first time a source table changes.
 
-If your data already lives in Databricks and you have people to model it, Genie One over curated metric views is a strong setup, and you don't need another platform. Precisian fits the other case: a team without that capacity that needs Shopify, Amazon, the ad platforms and the ERP in one data lake, isolated per customer on Precisian's infrastructure, with revenue defined once, together with your team, in a semantic layer Precisian keeps running, served to the assistant you already use through MCP, API or BI. For the same question on other warehouses, see [Snowflake MCP server](https://precisian.io/blog/en/posts/snowflake-mcp-server/) and [BigQuery MCP server](https://precisian.io/blog/en/posts/bigquery-mcp-server/).
+If your data already lives in Databricks and you have people to model it, Genie One over curated metric views is a strong setup, and you don't need another platform. Precisian fits the other case: a team without that capacity that needs the store, the ad platforms and the ERP in one data lake, isolated per customer on Precisian's infrastructure, with revenue defined once, together with your team, in a semantic layer Precisian keeps running, served to the assistant you already use through MCP, API or BI. For the same question on other warehouses, see [Snowflake MCP server](https://precisian.io/blog/en/posts/snowflake-mcp-server/) and [BigQuery MCP server](https://precisian.io/blog/en/posts/bigquery-mcp-server/).
 
 ## What does this article not cover?
 
@@ -132,4 +132,4 @@ It isn't an installation guide; [Databricks' MCP documentation](https://docs.dat
 
 ---
 
-If an agent on Databricks answers "revenue" and the number doesn't tie to what finance closed, start by listing which server it called and which metric view, if any, it used. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=databricks-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If an agent on Databricks answers "revenue" and the number doesn't tie to what finance closed, start by listing which server it called and which metric view, if any, it used. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.databricks-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

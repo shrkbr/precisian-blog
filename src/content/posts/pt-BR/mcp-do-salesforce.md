@@ -12,7 +12,7 @@ citations: ["https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mc
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://pt.wikipedia.org/wiki/Salesforce", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 10
-cta: demo
+cta: newsletter
 ---
 Sim, o Salesforce tem MCP oficial: os Salesforce Hosted MCP Servers, hospedados pela própria Salesforce, em disponibilidade geral desde 29/04/2026 para *"every Enterprise Edition org and above"*, segundo o [anúncio do GA](https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available). A IA lê o CRM com a permissão de quem autenticou: segurança de campo, permissão de objeto e regras de compartilhamento valem em toda chamada. A escolha que importa é qual servidor ligar, e nenhum deles sabe, por conta própria, o que um campo como `Amount` significa para o seu negócio: isso só chega à IA se o admin escrever a orientação no esquema.
 
@@ -102,7 +102,7 @@ Na instalação, seis regras tiradas da documentação da Salesforce:
 5. **Escreva a orientação de negócio no esquema.** Se a sua receita mora em um campo customizado, diga isso onde o `getObjectSchema` lê.
 6. **Planeje a migração da ECA** para agente registrado no Headless Toolkit App antes de 08/12/2027, prazo da [doc de configuração](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/setup-overview.md).
 
-A quinta regra cobre um objeto por vez. Quando a pergunta cruza CRM, ERP e mídia, a definição de receita precisa morar fora do Salesforce, num lugar versionado e igual para todas as fontes. É isso que chamamos de camada semântica. Na Precisian, o Salesforce entra no lake de cada cliente como conexão adicional, ao lado das fontes de mídia e de pedido, num ambiente isolado na infraestrutura da Precisian; a camada semântica guarda a definição de receita, oportunidade e lead aprovada pelo cliente, e a IA, o BI ou a automação dele consultam por MCP, API ou BI direto. Ela não substitui o modelo de permissão do Salesforce, que continua valendo dentro do CRM.
+A quinta regra cobre um objeto por vez. Quando a pergunta cruza CRM, ERP e mídia, a definição de receita precisa morar fora do Salesforce, num lugar versionado e igual para todas as fontes. É isso que chamamos de camada semântica. Na Precisian, o Salesforce entra no lake de cada cliente como conexão por API aberta, ao lado das fontes de mídia e de pedido, num ambiente isolado na infraestrutura da Precisian; a camada semântica guarda a definição de receita, oportunidade e lead escrita com o cliente, e a IA, o BI ou a automação dele consultam por MCP, API ou BI direto. Ela não substitui o modelo de permissão do Salesforce, que continua valendo dentro do CRM.
 
 ## Quando isso não tem conserto?
 
@@ -122,4 +122,4 @@ Quando a Precisian não é a resposta: se a pergunta é operacional e mora intei
 
 Por baixo do servidor está a REST API, com SOQL sobre `Opportunity` e cota diária por org: [API do Salesforce](https://precisian.io/blog/pt-BR/posts/api-do-salesforce/).
 
-Se a sua equipe já pergunta ao Salesforce pela IA, o primeiro passo é rodar a mesma pergunta de receita no CRM e no financeiro e medir a distância entre as duas somas. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-salesforce&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se a sua equipe já pergunta ao Salesforce pela IA, o primeiro passo é rodar a mesma pergunta de receita no CRM e no financeiro e medir a distância entre as duas somas. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-salesforce.texto).

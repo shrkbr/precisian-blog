@@ -98,4 +98,4 @@ It does not compare semantic layer vendors, and it does not cover implementation
 
 One honest limit on the number cited: the April benchmark measures answer accuracy with and without semantic context. It does not measure financial return, and this article claims none.
 
-If two teams in your company report different numbers for the same metric, the first step is not picking a tool. It is writing one metric contract for the most contested metric and naming its owner. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-goes-into-a-semantic-layer&utm_content=texto).
+If two teams in your company report different numbers for the same metric, the first step is not picking a tool. It is writing one metric contract for the most contested metric and naming its owner. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-goes-into-a-semantic-layer.texto).

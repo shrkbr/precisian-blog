@@ -143,7 +143,7 @@ In the pipeline:
 3. **Keep your own history.** v3 Sponsored Brands only goes back 60 days; v1 reaches 24 months daily and 6 years monthly. Anything older than that and unsaved is gone.
 4. **Never add attributed sales to orders.** Comparing Amazon to your Shopify store by channel is its own problem, covered in [LTV by channel, marketplace vs own store](https://precisian.io/blog/en/posts/ltv-by-channel-marketplace-own-store/).
 
-At Precisian, Amazon Ads is a source that enters the lake as an additional connection, alongside the native ones (Google Ads, Meta, Shopify), in a lake isolated per client on Precisian's infrastructure. Which window and which sale answers each question lives in the semantic layer, versioned, and the client's own AI, BI or automation queries it over MCP, API or direct BI. The same discipline applies to Google, as we describe in [the Google Ads API](https://precisian.io/blog/en/posts/google-ads-api/).
+At Precisian, Amazon Ads is a source that enters the lake as a connection through its open API, alongside the native ones (Google Ads, Meta, Magento), in a lake isolated per client on Precisian's infrastructure. Which window and which sale answers each question lives in the semantic layer, versioned, and the client's own AI, BI or automation queries it over MCP, API or direct BI. The same discipline applies to Google, as we describe in [the Google Ads API](https://precisian.io/blog/en/posts/google-ads-api/).
 
 ## When can't it be fixed?
 
@@ -163,4 +163,4 @@ When Precisian is the wrong answer: if you sell only on Amazon, read the console
 
 Amazon's MCP server, in open beta, puts these same calls behind an AI agent: [Amazon Ads MCP server](https://precisian.io/blog/en/posts/amazon-ads-mcp-server/).
 
-If your Amazon ROAS doesn't match what the business collected, start by splitting one month into attributed sales, by window and click date, and SP-API orders. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=amazon-ads-api&utm_content=texto), with no contract commitment.
+If your Amazon ROAS doesn't match what the business collected, start by splitting one month into attributed sales, by window and click date, and SP-API orders. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.amazon-ads-api.texto), with no contract commitment.
