@@ -19,7 +19,7 @@ Para o e-commerce de médio porte com vários canais e sem time de dados, que pr
 
 > **Rastreamento server-side**: coleta em que o evento (compra, lead, carrinho) passa por um servidor antes de seguir para a plataforma de mídia ou para o banco de dados, em vez de depender só do pixel no navegador. Reduz a perda por bloqueador de anúncio e por restrição de cookie. Não define, sozinho, o que conta como venda.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.topo)). Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.topo)). Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
 
 ## Quais critérios usamos nesta comparação?
 

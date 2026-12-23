@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte, em VTEX ou Magento, com marketpla
 
 > **Triple Whale**: plataforma americana de analytics e atribuição para e-commerce, fundada em 2021, que se descreve como "the AI operating system for ecommerce" ([pricing](https://www.triplewhale.com/pricing); [about](https://www.triplewhale.com/about)). Junta pixel próprio, atribuição multi-touch, warehouse gerenciado, painéis, um agente de IA que age nas contas de anúncio (Moby) e um servidor MCP.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
 
 ## Quais critérios usei para comparar?
 

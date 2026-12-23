@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Dadosfera**: plataforma brasileira de dados, IA e analytics, de Belo Horizonte, operada pela Data Sprints Processamento de Dados Ltda. Reúne coleta, data warehouse sobre Snowflake, transformação em Python, catálogo com linhagem, BI em Metabase, notebooks e data apps, com assistente de IA embutido e serviços profissionais vendidos à parte. Nasceu em 2019 como a consultoria DataSprints ([Dadosfera, quem somos](https://dadosfera.ai/quem-somos/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-dadosfera.topo)). Os poucos casos em que a Dadosfera é a escolha certa estão na seção "Quando escolher a Dadosfera e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-dadosfera.topo)). Os poucos casos em que a Dadosfera é a escolha certa estão na seção "Quando escolher a Dadosfera e não a Precisian?", abaixo.
 
 Das plataformas brasileiras, a Dadosfera é a mais parecida com a Precisian na arquitetura: as duas juntam fontes, guardam o dado num ambiente gerenciado e vendem gente junto com software. A diferença está no que acontece antes do dado ser usado, em quem opera e em como a IA do cliente chega até ele. Quem escreveu este texto fui eu, da Precisian, por isso os critérios vêm declarados antes da comparação.
 

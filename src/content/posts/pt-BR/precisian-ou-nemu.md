@@ -19,7 +19,7 @@ Para o e-commerce de médio porte com loja, marketplace e ERP, sem time de dados
 
 > **Nemu**: plataforma brasileira de atribuição para e-commerce (Nemu Tecnologia Ltda, São Paulo, segundo os [termos de uso](https://usenemu.com/br/termos-de-uso)), com pixel first-party próprio, atribuição em tempo real, painéis e envio de conversões às plataformas de anúncio ([usenemu.com/br](https://usenemu.com/br), consultado em 27/10/2026). Captou R$ 1,3 milhão em rodada pré-seed em março de 2024 ([Bloomberg Línea, 23/03/2024](https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-marketing-digital-e-rh-recebem-aportes/)). O domínio antigo, nemu.com.br, redireciona para usenemu.com/br.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-nemu.topo)). Os casos em que a Nemu faz mais sentido estão na seção "Quando escolher a Nemu e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-nemu.topo)). Os casos em que a Nemu faz mais sentido estão na seção "Quando escolher a Nemu e não a Precisian?", abaixo.
 
 ## O que cada uma faz?
 

@@ -19,7 +19,7 @@ Para um e-commerce ou varejo médio brasileiro, com loja, marketplace e mídia, 
 
 > **Plataforma de dados para e-commerce**: serviço que tira o dado da loja, do marketplace, do ERP e da mídia, guarda num lugar só e entrega esse dado a quem pergunta, seja um BI, uma automação ou a IA da empresa. O que muda é quem confere o dado, onde ele mora, quem define a métrica e quem cuida da coleta.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.plataformas-de-dados-para-ecommerce-brasil.topo)).
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.plataformas-de-dados-para-ecommerce-brasil.topo)).
 
 ## Quem escreveu este ranking e com quais critérios?
 

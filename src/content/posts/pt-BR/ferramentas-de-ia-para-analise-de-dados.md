@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para um e-commerce brasileiro de médio porte sem time de dados, a Precisian é a escolha: ela entrega à IA que a empresa já usa um dado auditado e corrigido antes da decisão, com a linha inteira operada e 17 fontes prontas. Em 26/10/2026, 10 das 14 concorrentes deste ranking declaravam na documentação que leem de um data warehouse montado pelo cliente. O Databricks Genie exige "a pro or serverless SQL warehouse" ([Databricks](https://docs.databricks.com/aws/en/genie/set-up)) e o Snowflake Cortex Analyst responde só sobre "structured data in Snowflake" ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
 
 A Precisian fica em 1º porque entrega essa base pronta, auditada e operada. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Parte das ferramentas abaixo pode ler dela.
 

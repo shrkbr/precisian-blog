@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o e-commerce médio sem time de dados que quer a IA respondendo a receita com a definição do financeiro, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve a métrica com o seu time, serve tudo por MCP e conecta qualquer fonte com API aberta. A Adveronix faz bem outra coisa: puxa várias contas de anúncio para o Google Sheets sem custo para começar. Em 16/11/2026, a listagem da Adveronix na Google Workspace Marketplace soma mais de 259 mil instalações, nota 4,8 em 1.426 avaliações, e declara "Free of charge with paid features" ([Google Workspace Marketplace](https://workspace.google.com/marketplace/app/adveronix/523964251627)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-adveronix.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Adveronix e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-adveronix.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Adveronix e não a Precisian?", abaixo.
 
 > **Adveronix**: complemento do Google Sheets que importa dados de Google Ads, Facebook Ads, GA4, TikTok Ads, Shopify, Mercado Livre e dezenas de outras fontes para a planilha, com agendamento de atualização. O site se descreve como "a digital services company providing analytics, marketing reports analysis and development" ([Adveronix](https://adveronix.com/)).
 

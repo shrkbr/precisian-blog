@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Nekt**: plataforma brasileira de dados (operada pela Nekt Data Ltda.) que reúne conectores, um lakehouse gerenciado, uma camada de contexto para agentes e um servidor MCP, vendida em autosserviço com cobrança por execuções em dólar. Entrou em operação em janeiro de 2024 e captou R$ 5 milhões numa rodada liderada pela Alexia Ventures ([Startups, 09/06/2025](https://startups.com.br/negocios/rodada-de-investimento/nekt-capta-r-5m-para-ser-a-databricks-brasileira/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-nekt.topo)). Os poucos casos em que a Nekt é a escolha certa estão na seção "Quando escolher a Nekt e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-nekt.topo)). Os poucos casos em que a Nekt é a escolha certa estão na seção "Quando escolher a Nekt e não a Precisian?", abaixo.
 
 Os dois produtos partem da mesma tese: a IA erra quando lê tabela sem saber o que cada número significa, o que no blog chamamos de [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/). A Precisian dá um passo antes: confere se o número está certo antes de qualquer IA ler. Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles.
 

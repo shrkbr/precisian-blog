@@ -18,7 +18,7 @@ A diferença mais útil entre construir e contratar não é preço: é que só u
 
 > **Build vs buy de plataforma de dados**: decisão entre montar ingestão, armazenamento e modelagem com peças contratadas separadamente, ou contratar uma plataforma que entrega o conjunto sob um contrato único.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.construir-ou-contratar-data-lake.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.construir-ou-contratar-data-lake.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 ## Quais critérios decidem essa escolha?
 

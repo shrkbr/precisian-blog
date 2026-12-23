@@ -19,7 +19,7 @@ O conector basta quando quem lê o número é uma pessoa diante de uma planilha,
 
 > **Conector de dados de marketing**: ferramenta que extrai métricas das APIs de plataformas (Google Ads, Meta, GA4, TikTok) e as entrega num destino, como planilha, Looker Studio, data warehouse ou, desde 2026, um assistente de IA via MCP. Ele copia a definição de cada plataforma; não cria uma definição da empresa.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 ## Quais critérios importam nessa escolha?
 

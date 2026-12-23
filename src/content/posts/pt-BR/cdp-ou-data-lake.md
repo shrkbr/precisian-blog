@@ -19,7 +19,7 @@ CDP (customer data platform) é, pela definição de 2026 do CDP Institute, "sof
 > **CDP (customer data platform)**: software que junta os dados de um mesmo cliente vindos de várias fontes num perfil único e persistente, e entrega esse perfil a outros sistemas, normalmente ferramentas de e-mail, mídia e atendimento.
 > **Data lake**: repositório que recebe o dado como a fonte entrega, de todas as fontes, sem esquema imposto na escrita, para análise posterior.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.cdp-ou-data-lake.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.cdp-ou-data-lake.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 O CDP Institute lista o que um produto precisa fazer para merecer o nome: ingerir dado de qualquer fonte, capturar o detalhe completo, construir perfis unificados e persistentes e disponibilizar esse dado a qualquer outro sistema ([CDP Institute](https://www.cdpinstitute.org/learning-center/what-is-a-cdp/)). O sujeito de tudo isso é o **cliente**. O sujeito de um data lake é a **operação**: pedido, gasto de mídia, devolução, frete, estoque. Essa diferença decide a compra.
 

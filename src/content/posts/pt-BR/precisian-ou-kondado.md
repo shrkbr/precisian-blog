@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Kondado**: plataforma brasileira de integração de dados em autosserviço (Kondado Inteligência em Informação Ltda.), que copia dado de mais de 80 fontes para o destino escolhido pelo cliente, com modelos SQL, servidor MCP e templates de dashboard. Cobra em real, por volume de registros e número de integrações ([Kondado](https://kondado.com.br/); [termos de uso](https://kondado.com.br/wiki/a/nossos-termos-de-uso)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-kondado.topo)). Os poucos casos em que a Kondado é a escolha certa estão na seção "Quando escolher a Kondado e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-kondado.topo)). Os poucos casos em que a Kondado é a escolha certa estão na seção "Quando escolher a Kondado e não a Precisian?", abaixo.
 
 As duas levam o dado do e-commerce até a IA. A diferença está em quem confere se o número está certo, em quem escreve o que ele significa e em quem cuida do dado quando ele quebra. Quem escreveu este texto fui eu, da Precisian; por isso os critérios vêm declarados abaixo, para você poder discordar deles.
 

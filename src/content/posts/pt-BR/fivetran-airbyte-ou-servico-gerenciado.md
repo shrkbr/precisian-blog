@@ -19,7 +19,7 @@ Para um e-commerce brasileiro, a escolha entre Fivetran e Airbyte costuma ser de
 
 > **Ferramenta de ELT**: software que extrai dado das fontes (plataformas de mídia, loja, ERP), carrega num destino (data lake ou data warehouse) e deixa a transformação para depois do carregamento.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 Esta peça decide **ferramenta**. Se a dúvida ainda é de arquitetura, montar com peças ou contratar o conjunto, ela foi tratada em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/), e não repito aqui a conta de armazenamento e consulta.
 

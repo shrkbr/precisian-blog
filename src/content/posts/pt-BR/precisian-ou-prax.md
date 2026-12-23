@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o varejo de médio porte com VTEX ou Magento, ERP e vários canais, sem time de dados, que quer a própria IA respondendo com números defensáveis, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e tem 17 fontes prontas. A Prax faz bem outra coisa: painel pronto e CRM de WhatsApp para a loja pequena, em autosserviço. As duas ligam o Claude e o ChatGPT ao dado da loja por MCP. A Prax declara atender "mais de 2.600 lojas no Brasil" e deixar o dado disponível cerca de 3 horas depois da integração ([Prax, consultado em 27/10/2026](https://www.prax.ai)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-prax.topo)). Os casos em que a Prax faz mais sentido estão na seção "Quando escolher a Prax, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-prax.topo)). Os casos em que a Prax faz mais sentido estão na seção "Quando escolher a Prax, e não a Precisian?", abaixo.
 
 A diferença está no que acontece antes do MCP. Na Prax, as métricas chegam prontas, definidas pelo produto, e o centro da oferta são os painéis e o CRM de WhatsApp. Na Precisian, o dado passa por uma camada de serviço que confere e corrige divergências entre fontes, e a entrega termina numa camada semântica em que "receita", "pedido" e "ROAS" estão escritos com o seu time, versionados e aprovados, sobre um data lake isolado por cliente.
 

@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o varejo médio sem time de dados que quer perguntar no Claude, no ChatGPT ou no agente próprio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve e versiona a definição de "receita" com o seu time e conecta qualquer fonte com API aberta. A Biso faz bem outra coisa: painel pronto e um agente de IA que mora dentro da plataforma. Em 27/10/2026, a página de integrações da Biso lista mais de 30 conectores, entre eles VTEX, Magento, Linx, TOTVS, Bling e Tiny ([Biso](https://www.biso.digital/conecte)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-biso.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-biso.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
 
 Este comparativo foi escrito pela Precisian, que é uma das duas opções. Por isso os critérios vêm declarados antes da tabela, cada célula sobre a Biso tem fonte no site dela, e há uma seção sobre quando a Biso é a escolha certa.
 

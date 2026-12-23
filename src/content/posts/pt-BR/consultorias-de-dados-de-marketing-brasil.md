@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte, com vários canais e sem time de 
 
 > **Consultoria de dados de marketing**: empresa que vende, por projeto ou por fee, o trabalho de coletar, integrar, modelar e interpretar o dado de mídia, site e vendas de outra empresa. A entrega é trabalho de gente; a ferramenta, quando existe, vem junto ou é de parceiro.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.topo)).
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.topo)).
 
 ## Quem escreveu este ranking e com quais critérios?
 

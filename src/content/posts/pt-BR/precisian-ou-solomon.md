@@ -19,7 +19,7 @@ Para o e-commerce médio com loja, marketplace e ERP, sem time de dados, que que
 
 > **Solomon**: plataforma brasileira (SOLOMON BRASIL LTDA, São José dos Campos, SP) de atribuição, analytics e IA para e-commerce, com pixel próprio, dashboards, agentes de IA e conector MCP para Claude e ChatGPT, vendida em autosserviço ([solomon.com.br](https://www.solomon.com.br/), consultado em 26/10/2026). Não confundir com a Solomono, agência web, nem com projetos de cripto de nome parecido.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-solomon.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Solomon e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-solomon.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Solomon e não a Precisian?", abaixo.
 
 ## O que cada uma faz?
 

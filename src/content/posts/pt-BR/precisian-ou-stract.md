@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados que quer a IA respondendo a receita c
 
 > **Stract**: conector brasileiro de dados de marketing, com sede em Curitiba, que extrai dados de Facebook Ads, Google Ads, TikTok Ads, GA4, Hotmart, RD Station e outras fontes para Google Sheets, Looker Studio, WhatsApp, BigQuery, PostgreSQL, MySQL e ferramentas de IA via MCP. O próprio site se apresenta como "Alternativa ao Supermetrics e Adveronix" ([Stract](https://stract.to/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-stract.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Stract e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-stract.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Stract e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a sua dúvida ainda é de categoria, se basta um conector ou se você precisa de uma plataforma de dados, ela está respondida em [Supermetrics, Windsor.ai ou plataforma de dados](https://precisian.io/blog/pt-BR/posts/supermetrics-windsor-ou-plataforma-de-dados/). Aqui a comparação é um a um.
 

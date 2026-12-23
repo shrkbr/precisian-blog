@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o e-commerce ou varejo de médio porte com VTEX ou Magento, marketplace e mídia paga, sem time de dados, que quer usar IA sobre os números, a Precisian é a escolha: ela audita, reconcilia e corrige o dado entre loja, ERP e mídia antes de ele virar decisão, modela a métrica em torno de pedido, Pix e marketplace, e tem 17 fontes prontas. A ROQT faz bem outra coisa: uma plataforma horizontal que roda na nuvem do cliente, com Power BI, chat próprio e ciência de dados. Em 27/10/2026, a ROQT declara que a plataforma dela "fica no ambiente da sua empresa, na nuvem que ela já usa", que liga Claude e ChatGPT aos dados por MCP e que atende indústria, saúde, construção e serviços ([ROQT](https://www.roqt.com.br/plataforma-de-dados-e-ia)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-roqt.topo)). Os casos em que a ROQT faz mais sentido estão na seção "Quando não escolher a Precisian (e escolher a ROQT)?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-roqt.topo)). Os casos em que a ROQT faz mais sentido estão na seção "Quando não escolher a Precisian (e escolher a ROQT)?", abaixo.
 
 A ROQT escreve "uma só versão do número para a empresa inteira". A Precisian escreve "dados que sua IA pode confiar". Os dois sites usam o mesmo vocabulário (número único, governança, MCP, operação contínua), então a comparação abaixo vai pelos fatos que cada empresa declara, critério a critério, com a fonte de cada célula.
 

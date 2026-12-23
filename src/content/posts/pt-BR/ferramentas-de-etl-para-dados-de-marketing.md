@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA
 
 > **Ferramenta de ETL** (*extract, transform, load*): software que extrai dado de várias fontes, como plataformas de anúncio, loja e ERP, e carrega num destino, como warehouse, planilha ou BI. As de marketing hoje fazem quase sempre ELT: carregam primeiro e transformam no destino. Ela move o dado. Quem decide o que "receita" significa continua sendo você.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-etl-para-dados-de-marketing.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher uma ferramenta de ETL e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-etl-para-dados-de-marketing.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher uma ferramenta de ETL e não a Precisian?", abaixo.
 
 ## Quem escreveu este ranking e com quais critérios?
 

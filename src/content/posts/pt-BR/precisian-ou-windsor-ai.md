@@ -19,7 +19,7 @@ Para um e-commerce médio brasileiro, com vários canais e sem time de dados, qu
 
 > **Windsor.ai**: conector de dados de marketing da Windsor Group AG, empresa suíça, que puxa dados de mais de 350 plataformas e os entrega em ferramenta de BI, planilha, data warehouse e assistente de IA via MCP. O dado processado fica no Windsor só como cache; o histórico permanente mora no destino que o cliente escolher ([Windsor.ai](https://windsor.ai/); [segurança](https://windsor.ai/security/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-windsor-ai.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que o Windsor.ai é a escolha certa estão em "Quando escolher o Windsor.ai e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-windsor-ai.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que o Windsor.ai é a escolha certa estão em "Quando escolher o Windsor.ai e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a sua dúvida ainda é de categoria, se basta um conector ou se você precisa de uma plataforma de dados, ela está respondida em [Supermetrics, Windsor.ai ou plataforma de dados](https://precisian.io/blog/pt-BR/posts/supermetrics-windsor-ou-plataforma-de-dados/). Aqui a comparação é um a um.
 
