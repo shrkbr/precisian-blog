@@ -109,7 +109,7 @@ In this made-up example, the agent answers $900,000 with the same tone it would 
 
 **No team to own the model.** The server is managed; the semantic view isn't. If nobody owns it, it drifts the first time a table changes.
 
-If your data already lives in Snowflake and you have people to model it, the managed server plus semantic views is a strong setup, and you don't need another platform. Precisian fits the other case: a team without that capacity that needs Shopify, Amazon, ads and the ERP in one data lake, isolated per customer on Precisian's infrastructure, with revenue defined once, together with your team, in a semantic layer Precisian keeps running, served to the assistant you already use through MCP, API or BI. The definitions are yours and leave with you. For the same question in BigQuery, see [BigQuery MCP server](https://precisian.io/blog/en/posts/bigquery-mcp-server/); for Databricks, see [Databricks MCP server](https://precisian.io/blog/en/posts/databricks-mcp-server/).
+If your data already lives in Snowflake and you have people to model it, the managed server plus semantic views is a strong setup, and you don't need another platform. Precisian fits the other case: a team without that capacity that needs the store, ads and the ERP in one data lake, isolated per customer on Precisian's infrastructure, with revenue defined once, together with your team, in a semantic layer Precisian keeps running, served to the assistant you already use through MCP, API or BI. The definitions are yours and leave with you. For the same question in BigQuery, see [BigQuery MCP server](https://precisian.io/blog/en/posts/bigquery-mcp-server/); for Databricks, see [Databricks MCP server](https://precisian.io/blog/en/posts/databricks-mcp-server/).
 
 ## What does this article not cover?
 
@@ -117,4 +117,4 @@ It isn't an installation guide; the [Snowflake documentation](https://docs.snowf
 
 ---
 
-If the agent connected to Snowflake answers "revenue" and the number doesn't tie to what finance closed, the first step is listing which channels and adjustments the semantic view leaves out, month by month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=snowflake-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If the agent connected to Snowflake answers "revenue" and the number doesn't tie to what finance closed, the first step is listing which channels and adjustments the semantic view leaves out, month by month. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.snowflake-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

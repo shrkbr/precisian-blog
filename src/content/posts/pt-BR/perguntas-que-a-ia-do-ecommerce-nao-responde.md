@@ -12,7 +12,7 @@ citations: ["https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/", "https://ceti
 about: ["https://pt.wikipedia.org/wiki/Intelig%C3%AAncia_artificial", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 A IA do e-commerce responde bem o que mora num sistema só, como "quanto vendi esta semana", e erra as perguntas que decidem verba e margem, porque elas cruzam pedido, custo, mídia e devolução, e ninguém escreveu como esses números se juntam. O limite está no dado, não no modelo. A TIC Empresas 2025 do Cetic.br mostra que 17% das empresas de comércio usaram IA em 2025 ([Cetic.br, tabela H9, set/2026](https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/)); entre elas, 66% aplicaram em automatização de processos e 23% em aprendizado de máquina para predição e análise de dados ([tabela H9A](https://cetic.br/pt/tics/pesquisa/2025/empresas/H9A/)). Na nossa leitura, o uso ainda se concentra onde uma fonte basta.
 
@@ -85,7 +85,7 @@ Quando duas condições se juntam. A primeira é a empresa já pagar por uma IA 
 
 Para testar hoje, faça à sua IA a pergunta 2 da tabela e compare com o número que o financeiro fechou no mês. Se ela não souber de onde tirar o faturamento, ou se tirar e der um número diferente sem explicar por quê, a pergunta precisa de definição antes de precisar de modelo melhor.
 
-A Precisian não vende a IA nem o painel; ela entrega a parte que falta entre os dois. Pedido (VTEX, Shopify ou Magento), ERP (SAP, ou outro como conexão adicional), Google Ads, Meta, TikTok, GA4 e as demais fontes ficam num data lake de cada cliente, isolado dos outros e hospedado na infraestrutura da Precisian, e as definições de receita, margem, cliente novo e canal são escritas com o time do cliente numa camada semântica versionada, incluída na mensalidade. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo. O modelo que a empresa já usa faz as dez perguntas por MCP; o BI e a automação, por API ou conexão direta.
+A Precisian não vende a IA nem o painel; ela entrega a parte que falta entre os dois. Pedido (VTEX ou Magento), ERP (com API aberta, depois de validação técnica), Google Ads, Meta, TikTok, GA4 e as demais fontes ficam num data lake de cada cliente, isolado dos outros e hospedado na infraestrutura da Precisian, e as definições de receita, margem, cliente novo e canal são escritas com o time do cliente numa camada semântica versionada, incluída na mensalidade. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo. O modelo que a empresa já usa faz as dez perguntas por MCP; o BI e a automação, por API ou conexão direta.
 
 ## O que este artigo não cobre?
 
@@ -93,4 +93,4 @@ Não compara modelos de IA nem ferramentas de BI. Não traz percentual de acerto
 
 O panorama completo do segmento, com os números de mercado, está em [dados de marketing no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
 
-Se a sua IA já responde quanto você vendeu e ainda não responde quanto sobrou, a pergunta 1 da tabela é um bom começo. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=perguntas-que-a-ia-do-ecommerce-nao-responde&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se a sua IA já responde quanto você vendeu e ainda não responde quanto sobrou, a pergunta 1 da tabela é um bom começo. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.perguntas-que-a-ia-do-ecommerce-nao-responde.texto).

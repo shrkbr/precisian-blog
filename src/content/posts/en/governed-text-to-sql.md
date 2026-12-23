@@ -194,4 +194,4 @@ Omni's post lists other figures on the topic, which I used only as pointers. One
 
 Metabase's official MCP server ships an `execute_sql` tool next to its metrics, covered in [Metabase MCP server](https://precisian.io/blog/en/posts/metabase-mcp-server/).
 
-If your agent returns revenue without saying which column it used, the first step is to measure the gap between its answers and finance's close on a handful of golden questions. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=governed-text-to-sql&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent returns revenue without saying which column it used, the first step is to measure the gap between its answers and finance's close on a handful of golden questions. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.governed-text-to-sql.texto) over a model retail operation with simulated data, with no contract commitment.

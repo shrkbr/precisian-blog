@@ -88,4 +88,4 @@ It doesn't say whether ChatGPT sends a referrer. OpenAI doesn't document it, and
 
 It doesn't guarantee which channel the session lands in for your property. The GA4 section is a deduction from Google's docs; your own Traffic acquisition report is the proof.
 
-If your GA4 shows `chatgpt.com / (not set)` and nobody knows which channel those sessions roll up into, the first step is to open session source / medium and check the channel group before drawing any conclusion about AI. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=utm-source-chatgpt-com&utm_content=texto).
+If your GA4 shows `chatgpt.com / (not set)` and nobody knows which channel those sessions roll up into, the first step is to open session source / medium and check the channel group before drawing any conclusion about AI. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.utm-source-chatgpt-com.texto).

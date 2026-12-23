@@ -12,7 +12,7 @@ citations: ["https://arxiv.org/abs/2403.15879", "https://arxiv.org/abs/2506.0903
 about: ["https://pt.wikipedia.org/wiki/Alucina%C3%A7%C3%A3o_(intelig%C3%AAncia_artificial)", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Num comparativo que pune SQL errado, um sistema que se recusa a responder **todas** as perguntas marca 50%, e os melhores fluxos reais de texto-para-SQL marcam entre **29,8% e 54,5%**, dependendo de quão duramente o erro é cobrado ([TrustSQL](https://arxiv.org/abs/2403.15879)). A recusa universal, que é um sistema completamente inútil, bate a maioria deles.
 
@@ -120,4 +120,4 @@ E não resolve o caso em que a resposta certa depende de dado que a empresa não
 
 ---
 
-Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ensinar-a-ia-a-dizer-nao-sei&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.ensinar-a-ia-a-dizer-nao-sei.texto).

@@ -97,7 +97,7 @@ It isn't a guarantee of attribution. With consent denied, cookies blocked or the
 
 When Microsoft Advertising spend is large enough that someone asks whether it pays, and the sale doesn't close on the page where UET fires: phone orders, quotes, or B2B accounts on net terms. In those cases the `msclkid` has to be saved with the lead or the order, as its own field, and sent back within the 90-day upload limit ([Microsoft Advertising Help](https://help.ads.microsoft.com/apex/index/3/en/56852)).
 
-The number that decides the account is the paid order matched to its click. Microsoft's conversion column and GA4's both stop short of it. At Precisian, Microsoft Advertising enters the lake as an additional connection, next to the store and GA4 data, in a per-client isolated lake on our infrastructure. The rule for which click gets the order becomes a versioned definition in the semantic layer, and the client's own AI, BI or automation queries it over MCP, API or a direct BI connection.
+The number that decides the account is the paid order matched to its click. Microsoft's conversion column and GA4's both stop short of it. At Precisian, Microsoft Advertising enters the lake as a connection through its open API, next to the store and GA4 data, in a per-client isolated lake on our infrastructure. The rule for which click gets the order becomes a versioned definition in the semantic layer, and the client's own AI, BI or automation queries it over MCP, API or a direct BI connection.
 
 ## What does this article not cover?
 
@@ -107,4 +107,4 @@ It doesn't say whether Google's Consent Mode settings carry over to UET. They're
 
 It doesn't cover importing campaigns from Google Ads into Microsoft, which moves campaign settings, not GA4 data.
 
-If your Microsoft Advertising leads close by phone or by quote, the first step is to check whether the `msclkid` reaches the order record or dies on the landing page. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-msclkid&utm_content=texto).
+If your Microsoft Advertising leads close by phone or by quote, the first step is to check whether the `msclkid` reaches the order record or dies on the landing page. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-is-msclkid.texto).

@@ -122,7 +122,7 @@ O que cada escolha de configuração faz com o número está em [MRR e ARR](http
 
 ## Onde a Precisian entra?
 
-O MRR do financeiro e o do Billing podem ser números diferentes; o problema é quando só um deles está escrito. A camada semântica da Precisian guarda os dois lado a lado, versionados, junto com a receita bruta em `amount`, a líquida em `net` e o agrupamento por `reporting_category`. O Stripe chega ao lake do cliente, isolado na infraestrutura da Precisian, como conexão adicional; a mídia que explica a venda vem dos conectores nativos de Google Ads, Meta e LinkedIn. Essas definições ficam abertas, pelo servidor MCP e pela API, para o agente de IA, o BI ou a automação do cliente. Quando a receita inteira passa pelo Stripe e o MRR do Billing é o que o financeiro usa, a reconciliação de repasses do Stripe já basta. Os indicadores de SaaS que juntam billing, mídia e CRM estão em [dados de marketing em SaaS](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
+O MRR do financeiro e o do Billing podem ser números diferentes; o problema é quando só um deles está escrito. A camada semântica da Precisian guarda os dois lado a lado, versionados, junto com a receita bruta em `amount`, a líquida em `net` e o agrupamento por `reporting_category`. O Stripe chega ao lake do cliente, isolado na infraestrutura da Precisian, como conexão por API aberta; a mídia que explica a venda vem dos conectores nativos de Google Ads, Meta e LinkedIn. Essas definições ficam abertas, pelo servidor MCP e pela API, para o agente de IA, o BI ou a automação do cliente. Quando a receita inteira passa pelo Stripe e o MRR do Billing é o que o financeiro usa, a reconciliação de repasses do Stripe já basta. Os indicadores de SaaS que juntam billing, mídia e CRM estão em [dados de marketing em SaaS](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
 ## O que este artigo não cobre?
 
@@ -132,4 +132,4 @@ O MRR do financeiro e o do Billing podem ser números diferentes; o problema é 
 
 **A Queries API.** O SQL livre sobre os dados da conta é um terceiro produto de dados; a página da Stripe diz que ele não tem cobrança até 23/02/2027 e que a cobrança por uso começa em 24/02/2027 ([Queries API](https://docs.stripe.com/data/api/queries)).
 
-Se o relatório do mês soma charges, refaça a mesma soma pelas balance transactions do período e anote quanto da diferença vem de `refund` e quanto de contestação. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-stripe&utm_content=texto), sem compromisso de contrato.
+Se o relatório do mês soma charges, refaça a mesma soma pelas balance transactions do período e anote quanto da diferença vem de `refund` e quanto de contestação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-stripe.texto#diagnostico), sem compromisso de contrato.

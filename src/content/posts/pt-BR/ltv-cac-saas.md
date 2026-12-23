@@ -96,10 +96,10 @@ Quando o LTV/CAC entra na decisão de verba. Se o número aparece na apresentaç
 
 Importa mais ainda quando a pergunta desce ao canal: qual origem traz cliente que fica? Responder exige ligar o lead no CRM ao contrato no billing e à campanha na plataforma de mídia, com a mesma definição de churn para todos. O mapa completo dessas fontes está em [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
-Na Precisian, mídia, analytics e CRM entram no lake isolado por cliente, na infraestrutura da Precisian, e o billing entra como conexão adicional. A fórmula escolhida para LTV, churn e CAC fica registrada e versionada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel nem a leitura do número.
+Na Precisian, mídia, analytics e CRM entram no lake isolado por cliente, na infraestrutura da Precisian, e o billing entra como conexão por API aberta. A fórmula escolhida para LTV, churn e CAC fica registrada e versionada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e a IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel nem a leitura do número.
 
 ## O que este artigo não cobre?
 
 Não traz LTV/CAC mediano de SaaS, brasileiro ou estrangeiro, porque não encontramos mediana publicada com metodologia. Não trata de LTV com desconto a valor presente além da menção da Bessemer, nem de modelos preditivos de churn, que pedem histórico por cliente e merecem texto próprio.
 
-Se o LTV/CAC da sua empresa existe em duas versões, uma do marketing e outra do financeiro, o primeiro passo é descobrir qual churn está em cada uma. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ltv-cac-saas&utm_content=texto), sem compromisso de contrato.
+Se o LTV/CAC da sua empresa existe em duas versões, uma do marketing e outra do financeiro, o primeiro passo é descobrir qual churn está em cada uma. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ltv-cac-saas.texto#diagnostico), sem compromisso de contrato.

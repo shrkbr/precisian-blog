@@ -173,7 +173,7 @@ On the extraction side:
 
 ## Where does Precisian fit?
 
-Shopify is one of Precisian's native connectors: orders land in a lake isolated per client, on Precisian's infrastructure, alongside Google Ads, Meta and other sources, and the Lake keeps the history of the whole contract, beyond what the source platforms offer. The revenue definition, with its field, status and currency, is versioned in the semantic layer, where the client's own AI, BI or automation reads it over MCP, API or a direct BI connection. Why the store and GA4 disagree in the first place is in [Shopify vs GA4 revenue](https://precisian.io/blog/en/posts/shopify-ga4-revenue-mismatch/), and the same order-data questions for Amazon are in [the Amazon SP-API](https://precisian.io/blog/en/posts/amazon-sp-api-sales-data/).
+Precisian's Shopify connector is being released, with no announced date. Once connected, orders land in a lake isolated per client, on Precisian's infrastructure, alongside Google Ads, Meta and other sources, and the Lake keeps the history of the whole contract, beyond what the source platforms offer. The revenue definition, with its field, status and currency, is versioned in the semantic layer, where the client's own AI, BI or automation reads it over MCP, API or a direct BI connection. Why the store and GA4 disagree in the first place is in [Shopify vs GA4 revenue](https://precisian.io/blog/en/posts/shopify-ga4-revenue-mismatch/), and the same order-data questions for Amazon are in [the Amazon SP-API](https://precisian.io/blog/en/posts/amazon-sp-api-sales-data/).
 
 ## What does this article not cover?
 
@@ -181,4 +181,4 @@ Shopify is one of Precisian's native connectors: orders land in a lake isolated 
 
 **The Storefront API and Shopify's MCP servers.** What the buyer-side and developer MCP servers can and can't answer about sales is in [Shopify MCP servers explained](https://precisian.io/blog/en/posts/shopify-mcp-servers-explained/).
 
-Run October, now closed, through `currentTotalPriceSet`, `netPaymentSet` and payout `net`, and see which gap is returns and which is fees. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=shopify-api&utm_content=texto), with no contract commitment.
+Run October, now closed, through `currentTotalPriceSet`, `netPaymentSet` and payout `net`, and see which gap is returns and which is fees. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.shopify-api.texto), with no contract commitment.

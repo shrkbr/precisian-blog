@@ -12,7 +12,7 @@ citations: ["https://modelcontextprotocol.io/specification/2026-07-28/basic/auth
 about: ["https://pt.wikipedia.org/wiki/Multilocat%C3%A1rio", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 Dar acesso aos seus dados a uma agência, a um parceiro ou a outra marca do grupo por meio de um agente de IA é um problema de locatário antes de ser um problema de IA. A especificação do MCP tem **1 frase normativa** sobre isso, e ela elimina justamente o padrão que a maioria das implementações tenta primeiro: *"servidores MCP NÃO DEVEM usar sessões para autenticação"* ([spec MCP, revisão 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)).
 
@@ -128,4 +128,4 @@ E não trata da camada contratual. O que um contrato com agência deve prever so
 
 ---
 
-Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=isolamento-por-cliente-mcp&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.isolamento-por-cliente-mcp.texto).

@@ -140,4 +140,4 @@ And it doesn't claim logging prevents a leak. A log makes a query reconstructibl
 
 ---
 
-If nobody on your team can say what the agent queried last week, the first step is measuring how many of its queries reach the warehouse with no person attached. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=mcp-logging-agent-audit-log&utm_content=texto) over an isolated lake, with no contract commitment.
+If nobody on your team can say what the agent queried last week, the first step is measuring how many of its queries reach the warehouse with no person attached. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.mcp-logging-agent-audit-log.texto) over a model retail operation with simulated data, with no contract commitment.

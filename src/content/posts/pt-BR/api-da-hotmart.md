@@ -117,7 +117,7 @@ Fixar qual dessas camadas é "faturamento", qual é "receita" e qual é "caixa" 
 
 ## Onde a Precisian entra?
 
-Quando o custo de anúncio é dividido pela venda, a venda precisa chegar sem os reembolsos. Meta, Google Ads e TikTok têm conector nativo na Precisian, e a Hotmart entra como conexão adicional no lake do produtor, isolado na infraestrutura da Precisian. A camada semântica registra, versionadas, três definições: faturamento em `price.value`, receita do produtor na comissão `PRODUCER` e receita após a garantia, só com venda `COMPLETE`. É dali que o agente de IA, o BI ou a automação do produtor lê, pelo servidor MCP ou pela API. Para um produtor com um curso, vendas só na Hotmart e nenhum anúncio a comparar, o relatório da plataforma já responde.
+Quando o custo de anúncio é dividido pela venda, a venda precisa chegar sem os reembolsos. Meta, Google Ads e TikTok têm conector nativo na Precisian, e a Hotmart entra como conexão por API aberta no lake do produtor, isolado na infraestrutura da Precisian. A camada semântica registra, versionadas, três definições: faturamento em `price.value`, receita do produtor na comissão `PRODUCER` e receita após a garantia, só com venda `COMPLETE`. É dali que o agente de IA, o BI ou a automação do produtor lê, pelo servidor MCP ou pela API. Para um produtor com um curso, vendas só na Hotmart e nenhum anúncio a comparar, o relatório da plataforma já responde.
 
 ## O que este artigo não cobre?
 
@@ -125,4 +125,4 @@ Quando o custo de anúncio é dividido pela venda, a venda precisa chegar sem os
 
 **A escrita em assinaturas.** Cancelar, reativar, trocar plano e mudar o dia de cobrança são endpoints de escrita, fora do escopo de leitura deste texto.
 
-Pegue um mês já fechado e consulte três vezes: com `transaction_status=REFUNDED`, com `CHARGEBACK` e com `PARTIALLY_REFUNDED`. A soma, descontando nas `PARTIALLY_REFUNDED` só a parte devolvida, é o que um relatório gravado antes dos reembolsos contou como venda e que a consulta sem filtro de hoje já não mostra. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-da-hotmart&utm_content=texto), sem compromisso de contrato.
+Pegue um mês já fechado e consulte três vezes: com `transaction_status=REFUNDED`, com `CHARGEBACK` e com `PARTIALLY_REFUNDED`. A soma, descontando nas `PARTIALLY_REFUNDED` só a parte devolvida, é o que um relatório gravado antes dos reembolsos contou como venda e que a consulta sem filtro de hoje já não mostra. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-da-hotmart.texto#diagnostico), sem compromisso de contrato.

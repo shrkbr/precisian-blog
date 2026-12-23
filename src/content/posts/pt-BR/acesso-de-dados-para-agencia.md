@@ -12,7 +12,7 @@ citations: ["https://support.google.com/analytics/answer/9305587", "https://supp
 about: ["https://pt.wikipedia.org/wiki/Controle_de_acesso", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 O GA4 oferece 5 papéis e 2 restrições de dado que quase ninguém usa, entre elas uma que esconde métrica de receita e outra que esconde métrica de custo ([Google](https://support.google.com/analytics/answer/9305587)). O padrão de mercado, mesmo assim, é conceder Administrador e seguir a vida.
 
@@ -122,4 +122,4 @@ Não afirma que os papéis do Google Ads têm definições narrativas. A página
 
 E não trata de acesso a dado pessoal sob a ótica de operador e controlador, que é uma camada jurídica inteira em cima desta, e merece o próprio texto.
 
-Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=acesso-de-dados-para-agencia&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente de IA já lê dado de produção na sua empresa, o primeiro passo é saber exatamente o que ele consegue, e não consegue, alcançar. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.acesso-de-dados-para-agencia.texto).

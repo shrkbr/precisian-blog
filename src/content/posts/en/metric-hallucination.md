@@ -88,4 +88,4 @@ This article does not cover implementation in any specific tool, and it does not
 
 One honest limit on the data cited: the April benchmark measures accuracy with and without semantic context. It does not publish an isolated hallucination rate per model, so this article does not claim one. Anyone who needs that cut will have to measure it in their own operation.
 
-If two reports inside your company disagree and nobody can say which is right, start by inventorying which definitions are implicit, before picking any agent. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=metric-hallucination&utm_content=texto).
+If two reports inside your company disagree and nobody can say which is right, start by inventorying which definitions are implicit, before picking any agent. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.metric-hallucination.texto).

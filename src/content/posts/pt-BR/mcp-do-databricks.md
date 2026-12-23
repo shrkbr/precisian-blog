@@ -12,7 +12,7 @@ citations: ["https://docs.databricks.com/aws/en/agents/mcp-tools/built-in-mcp-se
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Databricks", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 O Databricks hospeda os próprios servidores MCP: os servidores gerenciados do gateway moram no schema `system.ai`, cada um como um securable do Unity Catalog, chamado pelo Unity Gateway, e o agente só alcança o que os grants de quem chama permitem ([Databricks](https://docs.databricks.com/aws/en/agents/mcp-tools/built-in-mcp-services), página de 04/12/2026, lida em 10/12/2026). Para pergunta de negócio, o recomendado é o `system.ai.genie_one_mcp`, em disponibilidade geral. O `system.ai.dbsql`, em Beta, roda leitura e escrita e não sabe o que "receita" quer dizer.
 
@@ -105,7 +105,7 @@ Fontes: [MCPs do Databricks](https://docs.databricks.com/aws/en/agents/mcp-tools
 
 ## Onde a Precisian entra?
 
-A Precisian resolve a mesma pergunta fora do Databricks. Dado de Google Ads, Meta, Google Analytics, VTEX, Shopify, SAP e RD Station, fontes que ela conecta de forma automatizada, fica num ambiente separado para cada cliente, na infraestrutura da Precisian, e a definição de receita é versionada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), acessível pelo servidor MCP ou pela API. Quem já tem Databricks, um time que cura metric views e um dono para a definição de receita tem esse caminho dentro da própria plataforma e não precisa contratar outro. A diferença entre as arquiteturas está em [o que é lakehouse](https://precisian.io/blog/pt-BR/posts/o-que-e-lakehouse/).
+A Precisian resolve a mesma pergunta fora do Databricks. Dado de Google Ads, Meta, Google Analytics, VTEX, Magento e RD Station, fontes que ela conecta de forma automatizada, fica num ambiente separado para cada cliente, na infraestrutura da Precisian, e a definição de receita é versionada na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), acessível pelo servidor MCP ou pela API. Quem já tem Databricks, um time que cura metric views e um dono para a definição de receita tem esse caminho dentro da própria plataforma e não precisa contratar outro. A diferença entre as arquiteturas está em [o que é lakehouse](https://precisian.io/blog/pt-BR/posts/o-que-e-lakehouse/).
 
 ## Quando isso não tem conserto?
 
@@ -123,4 +123,4 @@ Não é guia de instalação por cliente, que está nas páginas citadas. Não c
 
 ---
 
-Se dois agentes no mesmo workspace devolvem duas receitas, rode `databricks grants get-effective mcp_service system.ai.dbsql --principal <usuário>`, o mesmo comando do Genie One apontado para outro securable, e veja quem, além do time de dados, consegue chamar o servidor de SQL. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-databricks&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se dois agentes no mesmo workspace devolvem duas receitas, rode `databricks grants get-effective mcp_service system.ai.dbsql --principal <usuário>`, o mesmo comando do Genie One apontado para outro securable, e veja quem, além do time de dados, consegue chamar o servidor de SQL. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-databricks.texto).

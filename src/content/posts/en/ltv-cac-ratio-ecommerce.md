@@ -136,4 +136,4 @@ It does not say whether the Repeat Purchase report is available in every Amazon 
 
 And it does not cover predictive LTV models. They are legitimate, but they depend on clean order data, which is what this article is about.
 
-If your LTV:CAC looks healthy and cash flow disagrees, the first step is recomputing CAC with new customers from your own order data instead of platform conversions. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ltv-cac-ratio-ecommerce&utm_content=texto), with no contract commitment.
+If your LTV:CAC looks healthy and cash flow disagrees, the first step is recomputing CAC with new customers from your own order data instead of platform conversions. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.ltv-cac-ratio-ecommerce.texto), with no contract commitment.

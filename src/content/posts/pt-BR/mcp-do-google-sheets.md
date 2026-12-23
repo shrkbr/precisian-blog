@@ -12,7 +12,7 @@ citations: ["https://developers.google.com/workspace/release-notes", "https://de
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Google_Sheets", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Sim, existe MCP oficial do Google Sheets. O servidor remoto `https://sheetsmcp.googleapis.com/mcp/v1` entrou em prévia para desenvolvedores em 13/07/2026 e ficou em disponibilidade geral em 24/11/2026, segundo as [notas de versão do Google Workspace](https://developers.google.com/workspace/release-notes) lidas em 29/11/2026. As 9 ferramentas dele leem células e metadados e também escrevem: valores, fórmulas, linhas e abas inteiras. A IA age com as permissões de quem conectou, e o risco começa aí.
 
@@ -138,4 +138,4 @@ Não é tutorial passo a passo: os detalhes por cliente estão na [doc de config
 
 ---
 
-Se um agente seu já lê a planilha de fechamento, o primeiro passo é abrir a fórmula da coluna de receita e anotar quem a editou neste mês. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-google-sheets&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se um agente seu já lê a planilha de fechamento, o primeiro passo é abrir a fórmula da coluna de receita e anotar quem a editou neste mês. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-google-sheets.texto).

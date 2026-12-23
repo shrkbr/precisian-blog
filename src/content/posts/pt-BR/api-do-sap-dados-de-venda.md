@@ -119,7 +119,7 @@ A mesma armadilha em ERP brasileiro, com campo e tabela do Protheus, está em [A
 
 ## Onde a Precisian entra?
 
-O SAP está na lista de fontes que a Precisian conecta de forma automatizada, com Google Ads, Meta, LinkedIn, VTEX e RD Station. O dado que sai dele vai para um lake exclusivo do cliente, hospedado pela Precisian, sem dividir banco com outra empresa. "Pedido", "faturado líquido" e "receita com imposto" viram três definições com nome próprio na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), versionadas e auditáveis, e cada área consulta a sua sem renomear a da outra. A IA, o BI ou a automação do cliente lê essas definições pelo servidor MCP ou pela API. A Precisian não opera mídia nem entrega painel.
+A Precisian não tem conector pronto para SAP. Conectamos qualquer fonte que tenha API aberta, depois de uma validação técnica. O dado que entra por esse caminho vai para um lake exclusivo do cliente, hospedado pela Precisian, sem dividir banco com outra empresa. "Pedido", "faturado líquido" e "receita com imposto" viram três definições com nome próprio na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), versionadas e auditáveis, e cada área consulta a sua sem renomear a da outra. A IA, o BI ou a automação do cliente lê essas definições pelo servidor MCP ou pela API. A Precisian não opera mídia nem entrega painel.
 
 ## Quando isso não tem conserto?
 
@@ -137,4 +137,4 @@ Não ensina a criar o arranjo de comunicação passo a passo, que muda por vers�
 
 ---
 
-Se o total de "venda do SAP" que chega ao marketing fica acima do fechamento, conte quantos pedidos do mês ainda estão com `OverallOrdReltdBillgStatus` em aberto e quantas notas G2 a soma ignorou. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-sap-dados-de-venda&utm_content=texto), sem compromisso de contrato.
+Se o total de "venda do SAP" que chega ao marketing fica acima do fechamento, conte quantos pedidos do mês ainda estão com `OverallOrdReltdBillgStatus` em aberto e quantas notas G2 a soma ignorou. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-sap-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

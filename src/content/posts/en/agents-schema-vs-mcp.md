@@ -103,4 +103,4 @@ Two limits on what is asserted here. The MCP project's documentation makes no re
 
 There is also no practitioner counter-perspective in this article. I looked for one, and the two independent analyses I found were unreachable. A comparison built only from the parties' own documentation has that limitation by construction, and you should weigh it accordingly.
 
-If your agents disagree about a number, neither of these standards is your first move. Write the definition down first. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=agents-schema-vs-mcp&utm_content=texto), with no contract commitment.
+If your agents disagree about a number, neither of these standards is your first move. Write the definition down first. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.agents-schema-vs-mcp.texto), with no contract commitment.

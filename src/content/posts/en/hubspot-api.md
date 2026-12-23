@@ -118,7 +118,7 @@ Sources: the [pipelines](https://developers.hubspot.com/docs/api-reference/lates
 
 **Extract with a service key, by period.** For unattended jobs, a service key with `crm.objects.deals.read` and searches sliced below 10,000 results each.
 
-That's the layer Precisian works on. HubSpot enters a customer's lake as an additional source, next to native connectors such as Google Ads, LinkedIn and Shopify, in a data lake isolated per customer on Precisian's infrastructure. In the semantic layer, "closed-won bookings" and "recognized revenue" are two versioned definitions, and the customer's own AI, BI or automation asks for each by name through MCP, the API or a direct BI connection. If your team asks HubSpot questions through an assistant instead, what the official server reads is in [HubSpot MCP server](https://precisian.io/blog/en/posts/hubspot-mcp-server/).
+That's the layer Precisian works on. HubSpot enters a customer's lake as a connection through its open API, next to native connectors such as Google Ads, LinkedIn and Magento, in a data lake isolated per customer on Precisian's infrastructure. In the semantic layer, "closed-won bookings" and "recognized revenue" are two versioned definitions, and the customer's own AI, BI or automation asks for each by name through MCP, the API or a direct BI connection. If your team asks HubSpot questions through an assistant instead, what the official server reads is in [HubSpot MCP server](https://precisian.io/blog/en/posts/hubspot-mcp-server/).
 
 ## When can't you fix it?
 
@@ -134,4 +134,4 @@ When Precisian is the wrong answer: if HubSpot is the only system anyone reads f
 
 It doesn't cover writing to the CRM (`crm.objects.deals.write`) or webhooks, which service keys don't support. It doesn't cover HubSpot's invoice, payment or subscription objects. The same opportunity-to-revenue question for the other big CRM is in [Salesforce API](https://precisian.io/blog/en/posts/salesforce-api/), and the governance side of an AI agent reading Salesforce is in [Salesforce MCP server](https://precisian.io/blog/en/posts/salesforce-mcp-server/).
 
-Pull this quarter's closed-won deals with `propertiesWithHistory=dealstage` and list the ones that reached closed won in the first week of October: each is a candidate for a September signature reported as a Q4 win. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=hubspot-api&utm_content=texto), with no contract commitment.
+Pull this quarter's closed-won deals with `propertiesWithHistory=dealstage` and list the ones that reached closed won in the first week of October: each is a candidate for a September signature reported as a Q4 win. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.hubspot-api.texto), with no contract commitment.

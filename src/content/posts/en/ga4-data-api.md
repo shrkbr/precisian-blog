@@ -144,4 +144,4 @@ Sending events in, rather than reading reports out, is the job of the [GA4 Measu
 
 For search data before the click, see [Google Search Console API](https://precisian.io/blog/en/posts/google-search-console-api/).
 
-If your GA4 pull doesn't match the UI, the first step is to rerun the same query, read the whole `ResponseMetaData` block and see which warnings came back on, and in which time zone and currency. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ga4-data-api&utm_content=texto), with no contract commitment.
+If your GA4 pull doesn't match the UI, the first step is to rerun the same query, read the whole `ResponseMetaData` block and see which warnings came back on, and in which time zone and currency. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.ga4-data-api.texto), with no contract commitment.

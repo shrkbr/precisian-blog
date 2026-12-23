@@ -111,7 +111,7 @@ Em quatro situações, e vale reconhecer cada uma antes de gastar trimestre com 
 
 ## Onde a Precisian entra?
 
-A Precisian recebe RD Station, Google Ads, LinkedIn e Meta num data lake isolado por cliente, na infraestrutura dela; o billing e o dado de produto entram no mesmo lake como conexão adicional. A definição de "contrato retido", a regra do score e a chave entre lead e contrato ficam versionadas na camada semântica, e quem consulta é a IA, o BI ou a automação do próprio cliente, por MCP, API ou BI direto. A Precisian não pontua lead, não opera campanha e não entrega painel.
+A Precisian recebe RD Station, Google Ads, LinkedIn e Meta num data lake isolado por cliente, na infraestrutura dela; o billing e o dado de produto entram no mesmo lake como conexão por API aberta. A definição de "contrato retido", a regra do score e a chave entre lead e contrato ficam versionadas na camada semântica, e quem consulta é a IA, o BI ou a automação do próprio cliente, por MCP, API ou BI direto. A Precisian não pontua lead, não opera campanha e não entrega painel.
 
 ## O que este artigo não cobre?
 
@@ -123,4 +123,4 @@ E não trata de modelo de propensão construído do zero. As métricas de reten�
 
 No Pipedrive, o negócio ganho e o funil saem da API v2, explicada em [API do Pipedrive](https://precisian.io/blog/pt-BR/posts/api-do-pipedrive/).
 
-Se a faixa A do seu score converte mais em SQL e não retém mais que a C, o primeiro passo é cruzar a nota do momento da passagem com o contrato ativo um ano depois. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=lead-scoring-com-dado-de-receita&utm_content=texto), sem compromisso de contrato.
+Se a faixa A do seu score converte mais em SQL e não retém mais que a C, o primeiro passo é cruzar a nota do momento da passagem com o contrato ativo um ano depois. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.lead-scoring-com-dado-de-receita.texto#diagnostico), sem compromisso de contrato.

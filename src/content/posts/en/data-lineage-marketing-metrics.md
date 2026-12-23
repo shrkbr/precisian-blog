@@ -105,4 +105,4 @@ It doesn't compare lineage tools or catalogs. It doesn't walk through implementi
 
 And the ROAS example here is synthetic. The four values show the mechanism; they don't estimate the gap at any real business.
 
-If the ROAS in your report doesn't match what finance sees and nobody can say at which stage the two split, the first step is to trace one number back to its source orders, filter by filter. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=data-lineage-marketing-metrics&utm_content=texto).
+If the ROAS in your report doesn't match what finance sees and nobody can say at which stage the two split, the first step is to trace one number back to its source orders, filter by filter. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.data-lineage-marketing-metrics.texto).

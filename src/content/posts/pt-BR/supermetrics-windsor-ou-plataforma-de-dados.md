@@ -19,7 +19,7 @@ O conector basta quando quem lê o número é uma pessoa diante de uma planilha,
 
 > **Conector de dados de marketing**: ferramenta que extrai métricas das APIs de plataformas (Google Ads, Meta, GA4, TikTok) e as entrega num destino, como planilha, Looker Studio, data warehouse ou, desde 2026, um assistente de IA via MCP. Ele copia a definição de cada plataforma; não cria uma definição da empresa.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=supermetrics-windsor-ou-plataforma-de-dados&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 ## Quais critérios importam nessa escolha?
 
@@ -50,7 +50,7 @@ Ficaram de fora, de propósito, a contagem de conectores e os modelos prontos de
 | Critério | Supermetrics | Windsor.ai | Funnel | Improvado | Plataforma de dados gerenciada |
 |---|---|---|---|---|---|
 | Destino do dado | 1 destino central no Starter/Growth; warehouse só no Enterprise | Todos os destinos em todos os planos, inclusive BigQuery e Snowflake | 13 destinos no Starter; BigQuery e S3 a partir do Business | Warehouse, BI e IA | Lake isolado por cliente; consumo pela IA, API ou BI do cliente |
-| Quem define a métrica | A plataforma de origem; métrica customizada no Enterprise | A plataforma de origem | Administrador do workspace (Semantics) | Modelo de dados harmonizado + regras do seu time | Definição escrita com o seu time, versionada e aprovada por ele |
+| Quem define a métrica | A plataforma de origem; métrica customizada no Enterprise | A plataforma de origem | Administrador do workspace (Semantics) | Modelo de dados harmonizado + regras do seu time | Definição escrita com o seu time e versionada |
 | Histórico | Supermetrics Storage só no Enterprise | Até 10 anos | Armazenamento incluso; prazo não declarado na página de preços | Em warehouse que você controla; teto de linhas/ano por plano | Histórico completo durante o contrato |
 | Isolamento | Residência de dado e controle de região no Enterprise | Não declarado na página de preços | Papéis, permissões e log de auditoria no Enterprise | Não declarado na página de preços; SOC 2 Type II em todos os planos | Lake isolado por cliente, na infra do fornecedor |
 | MCP | Exige acesso à API; cria e altera campanha | Todos os planos; lê e escreve | Todos os planos; só leitura | Todos os planos; lê e escreve | Consulta ao dado já modelado |
@@ -97,4 +97,4 @@ Não compara qualidade de conector fonte a fonte; isso depende das suas contas e
 
 ---
 
-Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=supermetrics-windsor-ou-plataforma-de-dados&utm_content=texto), sem compromisso de contrato.
+Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.texto), sem compromisso de contrato.

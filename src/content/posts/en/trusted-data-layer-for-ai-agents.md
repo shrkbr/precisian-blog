@@ -105,4 +105,4 @@ And it does not solve indirect prompt injection, because nothing does. Narrowing
 
 ---
 
-What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=trusted-data-layer-for-ai-agents&utm_content=texto).
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.trusted-data-layer-for-ai-agents.texto).

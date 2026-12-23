@@ -15,9 +15,9 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
 ---
-Para o e-commerce ou varejo de médio porte com VTEX ou Magento, marketplace e mídia paga, sem time de dados, que quer usar IA sobre os números, a Precisian é a escolha: ela audita, reconcilia e corrige o dado entre loja, ERP e mídia antes de ele virar decisão, modela a métrica em torno de pedido, Pix e marketplace, e tem dezenas de conectores prontos. A ROQT faz bem outra coisa: uma plataforma horizontal que roda na nuvem do cliente, com Power BI, chat próprio e ciência de dados. Em 27/10/2026, a ROQT declara que a plataforma dela "fica no ambiente da sua empresa, na nuvem que ela já usa", que liga Claude e ChatGPT aos dados por MCP e que atende indústria, saúde, construção e serviços ([ROQT](https://www.roqt.com.br/plataforma-de-dados-e-ia)).
+Para o e-commerce ou varejo de médio porte com VTEX ou Magento, marketplace e mídia paga, sem time de dados, que quer usar IA sobre os números, a Precisian é a escolha: ela audita, reconcilia e corrige o dado entre loja, ERP e mídia antes de ele virar decisão, modela a métrica em torno de pedido, Pix e marketplace, e tem 17 fontes prontas. A ROQT faz bem outra coisa: uma plataforma horizontal que roda na nuvem do cliente, com Power BI, chat próprio e ciência de dados. Em 27/10/2026, a ROQT declara que a plataforma dela "fica no ambiente da sua empresa, na nuvem que ela já usa", que liga Claude e ChatGPT aos dados por MCP e que atende indústria, saúde, construção e serviços ([ROQT](https://www.roqt.com.br/plataforma-de-dados-e-ia)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-roqt&utm_content=topo)). Os casos em que a ROQT faz mais sentido estão na seção "Quando não escolher a Precisian (e escolher a ROQT)?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-roqt.topo)). Os casos em que a ROQT faz mais sentido estão na seção "Quando não escolher a Precisian (e escolher a ROQT)?", abaixo.
 
 A ROQT escreve "uma só versão do número para a empresa inteira". A Precisian escreve "dados que sua IA pode confiar". Os dois sites usam o mesmo vocabulário (número único, governança, MCP, operação contínua), então a comparação abaixo vai pelos fatos que cada empresa declara, critério a critério, com a fonte de cada célula.
 
@@ -58,9 +58,9 @@ Para uma empresa que quer terceirizar engenharia, BI e IA de uma vez, com equipe
 |---|---|---|
 | C1 · Dado auditado antes da decisão | Parcial: regras de qualidade na entrada e equipe que monitora as cargas e corrige falhas; reconciliação entre fontes (pedido, ERP, mídia) não declarada | Sim: camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | Sim, no ambiente do cliente: a plataforma roda "na nuvem que ela já usa" | Sim: data lake isolado por cliente, na infraestrutura da Precisian |
-| C3 · Definição de métrica versionada | Parcial: definição única por indicador declarada; versionamento declarado só para painéis | Sim: camada semântica com definição única, versionada com data, autor e histórico, aprovada pelo cliente |
+| C3 · Definição de métrica versionada | Parcial: definição única por indicador declarada; versionamento declarado só para painéis | Sim: camada semântica com definição única, versionada com data, autor e histórico, escrita com o cliente |
 | C4 · Acesso pela IA do cliente | Sim, por MCP, com Claude, ChatGPT ou outro modelo; API aberta não declarada | Sim, por MCP, API e BI do cliente (Looker, Power BI, Metabase, Tableau) |
-| C5 · Fontes do e-commerce BR | Parcial: VTEX, Tray, Meta Ads, Google Analytics e ERPs listados; Magento e TikTok Ads não listados | Sim: dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce BR | Parcial: VTEX, Tray, Meta Ads, Google Analytics e ERPs listados; Magento e TikTok Ads não listados | Sim: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | Sim: a ROQT implanta e opera | Sim: Precisian Foundation inclusa (coleta, integrações, modelagem, enablement) |
 | C7 · Propriedade e portabilidade | Sim: dados de titularidade do cliente; exportação por até 30 dias após a rescisão | Sim: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
 | C8 · Modelo comercial | Contrato sob proposta, licença com renovação automática; preço da plataforma não publicado | Assinatura mensal, sem setup, sem cobrança por assento |
@@ -77,7 +77,7 @@ Fontes da coluna ROQT, consultadas em 26 e 27/10/2026 e, para C1 e preço, em 11
 
 **Na sua nuvem ou na do fornecedor.** A ROQT implanta na nuvem que a empresa já usa. A Precisian mantém o lake de cada cliente isolado na infraestrutura dela, e o cliente não precisa ter nuvem nem warehouse próprios para começar. É esse isolamento que permite ligar uma IA sem abrir o resto da base, como explico em [isolamento por cliente no MCP](https://precisian.io/blog/pt-BR/posts/isolamento-por-cliente-mcp/).
 
-**Fontes.** A lista de conectores da ROQT cobre VTEX, Tray, Loja Integrada, Meta Ads, Google Analytics e Instagram, sempre no formato "Integre seus dados do X ao Power BI" ([VTEX](https://www.roqt.com.br/vtex)). A Precisian tem dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e conecta fonte nova com API em alguns dias.
+**Fontes.** A lista de conectores da ROQT cobre VTEX, Tray, Loja Integrada, Meta Ads, Google Analytics e Instagram, sempre no formato "Integre seus dados do X ao Power BI" ([VTEX](https://www.roqt.com.br/vtex)). A Precisian tem 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e conecta qualquer fonte com API aberta.
 
 ## Quando **não** escolher a Precisian (e escolher a ROQT)?
 
@@ -110,4 +110,4 @@ Não testei nenhuma das duas plataformas lado a lado com o mesmo dado. Para o pa
 
 ---
 
-Se o número que a sua IA devolve para "receita do mês" não bate com o ERP, o primeiro passo é medir essa diferença e descobrir qual definição cada fonte usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-roqt&utm_content=texto), sem compromisso de contrato.
+Se o número que a sua IA devolve para "receita do mês" não bate com o ERP, o primeiro passo é medir essa diferença e descobrir qual definição cada fonte usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-roqt.texto), sem compromisso de contrato.

@@ -113,4 +113,4 @@ Three figures were deliberately excluded. A widely repeated ROI reduction attrib
 
 I also do not assert Meta's current default attribution setting. Its help pages did not render to retrieval, and a default that cannot be read at source should not be reported as fact.
 
-If your platforms report more revenue than your ERP, the first step is to stop adding them together. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=roas-exceeds-actual-revenue&utm_content=texto), with no contract commitment.
+If your platforms report more revenue than your ERP, the first step is to stop adding them together. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.roas-exceeds-actual-revenue.texto), with no contract commitment.

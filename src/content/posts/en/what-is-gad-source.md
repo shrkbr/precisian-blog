@@ -114,4 +114,4 @@ It doesn't cover other `gad_*` parameters beyond `gad_source` and `gad_campaigni
 
 For Microsoft Advertising traffic the equivalent is a separate ID, explained in [What is msclkid?](https://precisian.io/blog/en/posts/what-is-msclkid/).
 
-If you buy Google Ads and close sales by phone, quote or invoice, the first step is to check whether `gad_campaignid` reaches the order record or gets left behind in the landing URL. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-gad-source&utm_content=texto).
+If you buy Google Ads and close sales by phone, quote or invoice, the first step is to check whether `gad_campaignid` reaches the order record or gets left behind in the landing URL. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-is-gad-source.texto).

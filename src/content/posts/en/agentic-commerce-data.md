@@ -112,4 +112,4 @@ It does not explain how to implement ACP or UCP checkout; the specs linked above
 
 It makes no market-size forecast. Almost every agentic commerce number in circulation comes from consultancies or from vendors selling the integration, and none I found publishes its method.
 
-If you want your store ready before agent orders show up in volume, the first check is whether feed price, checkout price and invoiced price are the same number across a hundred SKUs. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=agentic-commerce-data&utm_content=texto) over an isolated lake, with no contract commitment.
+If you want your store ready before agent orders show up in volume, the first check is whether feed price, checkout price and invoiced price are the same number across a hundred SKUs. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.agentic-commerce-data.texto) over a model retail operation with simulated data, with no contract commitment.

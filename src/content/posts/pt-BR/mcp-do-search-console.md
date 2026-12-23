@@ -12,7 +12,7 @@ citations: ["https://github.com/google/mcp", "https://docs.cloud.google.com/mcp/
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Google_Search_Console", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Não existe MCP oficial do Google para o Search Console. A [lista de servidores MCP oficiais do Google](https://github.com/google/mcp) e a [página de produtos com MCP remoto do Google Cloud](https://docs.cloud.google.com/mcp/supported-products), lidas em 29/11/2026, trazem Google Analytics, BigQuery e Google Sheets, mas não o Search Console. Os servidores que existem são da comunidade e chamam a Search Console API, cujo método `searchAnalytics.query` devolve no máximo 50 mil linhas por dia, por site e por tipo de busca ([Google](https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data)), e só os últimos 16 meses ([Search Central](https://developers.google.com/search/blog/2018/06/new-url-inspection-tool-more-in-search)). É esse recorte que a IA lê.
 
@@ -109,7 +109,7 @@ Fontes: [referência do `searchAnalytics.query`](https://developers.google.com/w
 
 **5. Clique não é sessão, nem venda.** "Clique orgânico" (Search Console), "sessão orgânica" (GA4) e "receita orgânica" (pedido faturado) são três métricas, e um agente sem definição escrita pode tratá-las como uma só. Escreva cada uma com nome, fonte e regra numa [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/). Quando a definição é inventada a cada conversa, o resultado é [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
 
-O lugar da Precisian é a parte de baixo dessa pilha: Google Analytics, Google Ads, VTEX, Shopify e SAP chegam a um data lake isolado por cliente, na infraestrutura da Precisian, com a camada semântica por cima. Quem consulta é a IA do próprio cliente, pelo MCP, pela API ou pelo BI dele. O agente que pergunta "quanto o orgânico vendeu" lê uma métrica definida, e o MCP da comunidade continua respondendo "qual página caiu de posição".
+O lugar da Precisian é a parte de baixo dessa pilha: Google Analytics, Search Console, Google Ads, VTEX e Magento chegam a um data lake isolado por cliente, na infraestrutura da Precisian, com a camada semântica por cima. Quem consulta é a IA do próprio cliente, pelo MCP, pela API ou pelo BI dele. O agente que pergunta "quanto o orgânico vendeu" lê uma métrica definida, e o MCP da comunidade continua respondendo "qual página caiu de posição".
 
 ## Quando isso não tem conserto?
 
@@ -129,4 +129,4 @@ Não é tutorial de instalação nem avaliação de segurança ou manutenção d
 
 ---
 
-Se o seu agente já responde perguntas de SEO, o primeiro passo é pedir a ele a mesma conta duas vezes, com e sem a dimensão de consulta, e anotar a diferença. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-search-console&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu agente já responde perguntas de SEO, o primeiro passo é pedir a ele a mesma conta duas vezes, com e sem a dimensão de consulta, e anotar a diferença. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-search-console.texto).

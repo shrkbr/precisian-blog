@@ -108,4 +108,4 @@ And it does not describe the current state of individual Privacy Sandbox APIs in
 
 ---
 
-What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=third-party-cookie-state&utm_content=texto).
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.third-party-cookie-state.texto).

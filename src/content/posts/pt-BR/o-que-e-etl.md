@@ -94,7 +94,7 @@ Quando três coisas acontecem ao mesmo tempo:
 2. **Alguém precisa de comparação ano contra ano.** Se a fonte guarda 12 meses, como o Mercado Livre declara ([Mercado Livre Developers](https://developers.mercadolivre.com.br/pt_br/gerenciamento-de-vendas)), o histórico de dois anos atrás só existe se alguém guardou o cru.
 3. **A regra vai mudar.** Ela sempre muda: frete que sai da receita, status de pedido que passa a contar como cancelado, janela de atribuição que a plataforma aposenta.
 
-Nesse cenário, a combinação que se sustenta é guardar o cru e escrever a regra uma vez, num lugar versionado. A comparação entre [data lake, data warehouse e lakehouse](https://precisian.io/blog/pt-BR/posts/data-lake-ou-data-warehouse/) ajuda a escolher onde guardar. Na Precisian, a entrega vai do dado bruto até a camada semântica: o lake fica isolado por cliente, na nossa infraestrutura, guarda o histórico inteiro do contrato, e cada métrica tem definição única e versionada, aprovada pelo cliente. O cliente consome pela IA dele, pelo BI dele ou por API.
+Nesse cenário, a combinação que se sustenta é guardar o cru e escrever a regra uma vez, num lugar versionado. A comparação entre [data lake, data warehouse e lakehouse](https://precisian.io/blog/pt-BR/posts/data-lake-ou-data-warehouse/) ajuda a escolher onde guardar. Na Precisian, a entrega vai do dado bruto até a camada semântica: o lake fica isolado por cliente, na nossa infraestrutura, guarda o histórico inteiro do contrato, e cada métrica tem definição única e versionada, escrita com o cliente. O cliente consome pela IA dele, pelo BI dele ou por API.
 
 ## O que este artigo não cobre?
 
@@ -104,4 +104,4 @@ Não explica a organização do cru em camadas bronze, prata e ouro. Esse é o a
 
 Não trata de processamento em tempo real nem de ETL reverso além da definição.
 
-Se cada área da sua operação abre o mesmo pedido e chega num faturamento diferente, a pergunta que resolve é onde está escrita a regra que cada transformação aplica. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-etl&utm_content=texto).
+Se cada área da sua operação abre o mesmo pedido e chega num faturamento diferente, a pergunta que resolve é onde está escrita a regra que cada transformação aplica. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.o-que-e-etl.texto).

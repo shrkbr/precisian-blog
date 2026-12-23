@@ -15,11 +15,11 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
 ---
-Para um e-commerce brasileiro de médio porte, em VTEX ou Magento, com marketplace e ERP no meio e sem time de dados, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, conecta as fontes brasileiras com dezenas de conectores prontos e opera a linha inteira até a camada semântica. A Triple Whale faz bem outra coisa: painel pronto e atribuição por pixel para marca que vende em Shopify, opera em inglês e paga em dólar. Em 27/10/2026, a Shopify App Store listava o plano Foundation dela a US$ 219 por mês, cobrado em dólar ([Shopify App Store](https://apps.shopify.com/triplewhale-1)), e a VTEX não aparece entre as integrações nativas ([Triple Whale](https://www.triplewhale.com/our-integrations)).
+Para um e-commerce brasileiro de médio porte, em VTEX ou Magento, com marketplace e ERP no meio e sem time de dados, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, conecta as fontes brasileiras com 17 fontes prontas e opera a linha inteira até a camada semântica. A Triple Whale faz bem outra coisa: painel pronto e atribuição por pixel para marca que vende em Shopify, opera em inglês e paga em dólar. Em 27/10/2026, a Shopify App Store listava o plano Foundation dela a US$ 219 por mês, cobrado em dólar ([Shopify App Store](https://apps.shopify.com/triplewhale-1)), e a VTEX não aparece entre as integrações nativas ([Triple Whale](https://www.triplewhale.com/our-integrations)).
 
 > **Triple Whale**: plataforma americana de analytics e atribuição para e-commerce, fundada em 2021, que se descreve como "the AI operating system for ecommerce" ([pricing](https://www.triplewhale.com/pricing); [about](https://www.triplewhale.com/about)). Junta pixel próprio, atribuição multi-touch, warehouse gerenciado, painéis, um agente de IA que age nas contas de anúncio (Moby) e um servidor MCP.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-triple-whale&utm_content=topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
 
 ## Quais critérios usei para comparar?
 
@@ -27,7 +27,7 @@ Declaro os critérios antes da tabela para que você possa discordar deles. Eles
 
 1. **Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **Dado isolado por cliente.** Ambiente separado ou banco compartilhado?
-3. **Definição de métrica versionada.** Existe um lugar onde "receita" e "ROAS" estão escritos, versionados e aprovados por você?
+3. **Definição de métrica versionada.** Existe um lugar onde "receita" e "ROAS" estão escritos com o cliente e versionados?
 4. **Acesso pela IA do próprio cliente.** Dá para ligar o seu Claude ou o seu agente ao dado, por MCP ou API, sem passar pelo painel do fornecedor?
 5. **Fontes do e-commerce brasileiro.** VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok).
 6. **Quem opera o dado.** Gente do fornecedor cuida da coleta e da modelagem, ou você opera sozinho?
@@ -50,9 +50,9 @@ O agente Moby ajusta orçamento, pausa anúncio e lança campanha "within your a
 |---|---|---|
 | C1 · Dado auditado antes da decisão | **Não declarado.** As páginas públicas consultadas não descrevem auditoria nem correção do dado de pedido antes do uso; em loja custom, o envio dos pedidos fica com o cliente | **Sim.** Camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | **Não declarado.** O warehouse é descrito com "universal schema"; o Trust Center lista "Environment Segregation" sem texto público | **Sim.** Data lake isolado por cliente, na infraestrutura da Precisian |
-| C3 · Métrica versionada | **Parcial.** Metric Builder e biblioteca de métricas; troca de definição de sessão em 06/07/2026 com a versão "Legacy" mantida. Aprovação e histórico por métrica: não declarados | **Sim.** Camada semântica com definição única, versionada (data, autor, histórico) e aprovada pelo cliente |
+| C3 · Métrica versionada | **Parcial.** Metric Builder e biblioteca de métricas; troca de definição de sessão em 06/07/2026 com a versão "Legacy" mantida. Aprovação e histórico por métrica: não declarados | **Sim.** Camada semântica com definição única, versionada (data, autor, histórico) e escrita com o cliente |
 | C4 · IA do próprio cliente | **Sim.** MCP só leitura nos planos Foundation, Automate e Enterprise; API Data-Out com SQL | **Sim.** MCP, API e conexão direta ao BI do cliente, inclusos; sem painel próprio |
-| C5 · Fontes do e-commerce BR | **Parcial.** Shopify, WooCommerce e BigCommerce nativos; Magento como "custom"; VTEX não listada; mídia ampla (Meta, Google Ads, TikTok, Amazon Ads) | **Sim.** Dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce BR | **Parcial.** Shopify, WooCommerce e BigCommerce nativos; Magento como "custom"; VTEX não listada; mídia ampla (Meta, Google Ads, TikTok, Amazon Ads) | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço, com especialistas de implantação, sucesso dedicado no Enterprise e serviço no add-on Moby Concierge; em loja custom, envio de pedidos e pixel ficam com o cliente | **Sim.** Precisian Foundation inclusa: coleta, server-side, sustentação, modelagem com o cliente, conexão da IA e treinamento |
 | C7 · Propriedade e portabilidade | **Parcial.** Export por Data-Out API e Data Warehouse Sync (add-on); termos dão à empresa licença "perpetual, irrevocable" sobre o User Content | **Sim.** "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
 | C8 · Modelo comercial | Assinatura de 12 meses por GMV anual e pacote, em dólar; usuários ilimitados; entrada a US$ 219/mês (Foundation) e US$ 749/mês (Automate) na leitura de 27/10/2026 | Assinatura mensal, sem setup e sem cobrança por assento |
@@ -75,9 +75,9 @@ Primeiro no C1. Na Triple Whale, uma plataforma que não está na lista nativa e
 
 Depois vem a definição (C3). Outro exemplo com números redondos, sintético: a loja na VTEX faturou R$ 1 milhão em setembro pelo ERP, o GA4 registrou R$ 1,1 milhão porque contou [Pix que nunca foi pago](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/), e o Mercado Livre vendeu R$ 200 mil que nenhuma plataforma de mídia enxerga. Qual desses é "a receita"? Pergunte ao seu Claude pelo MCP, sem essa definição escrita, e ele responde com a fonte mais à mão. Isso tem nome, [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/), e o que vai numa definição que resolve está em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
 
-A Triple Whale também tem definição: o MCP dela usa "TW's real metric definitions and attribution logic" ([help center, MCP](https://kb.triplewhale.com/en/articles/15656798-triple-whale-mcp)). A diferença está em quem é o dono dela. Lá, a régua é da plataforma, igual para todas as marcas, o que permite benchmark entre lojas. Na Precisian, a definição é escrita com o seu time, versionada e aprovada por você, e sai com você no fim do contrato.
+A Triple Whale também tem definição: o MCP dela usa "TW's real metric definitions and attribution logic" ([help center, MCP](https://kb.triplewhale.com/en/articles/15656798-triple-whale-mcp)). A diferença está em quem é o dono dela. Lá, a régua é da plataforma, igual para todas as marcas, o que permite benchmark entre lojas. Na Precisian, a definição é escrita com o seu time e versionada, e sai com você no fim do contrato.
 
-Por fim, quem opera (C6). A Precisian Foundation cuida da coleta, das integrações e da modelagem, e uma fonte com API que ainda não está na lista é conectada em alguns dias. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
+Por fim, quem opera (C6). A Precisian Foundation cuida da coleta, das integrações e da modelagem, e uma fonte com API que ainda não está na lista pode ser conectada se tiver API aberta. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
 
 ## O que os termos de uso dizem sobre o seu dado?
 
@@ -111,4 +111,4 @@ Não testei a Triple Whale numa conta real nem medi a precisão do pixel dela. N
 
 ---
 
-Se o número que a sua IA devolve sobre receita não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada fonte usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-triple-whale&utm_content=texto), sem compromisso de contrato.
+Se o número que a sua IA devolve sobre receita não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada fonte usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.texto), sem compromisso de contrato.

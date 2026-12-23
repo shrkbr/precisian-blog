@@ -109,4 +109,4 @@ It gives no benchmark values for any KPI, because a benchmark without a stated d
 
 ---
 
-If your teams bring different revenue, AOV or ROAS numbers to the same meeting, the first step is to list every definition in circulation and find the one choice that separates them. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=ecommerce-kpis-definitions&utm_content=texto).
+If your teams bring different revenue, AOV or ROAS numbers to the same meeting, the first step is to list every definition in circulation and find the one choice that separates them. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.ecommerce-kpis-definitions.texto).

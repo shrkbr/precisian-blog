@@ -9,7 +9,7 @@ publishedAt: 2026-04-15T21:15:56.579Z
 tags: ["MMM", "model-validation", "holdout-test", "incrementality", "marketing-analytics", "geo-experiment", "media-mix-modeling", "testing"]
 readingTimeMinutes: 8
 llmSummary: "Regional holdout testing is the only validation method that proves whether a Media Mix Model found causal signal or just memorized noise. Most commercial MMM reports skip this critical step because exposing model weakness doesn't close deals."
-draft: false
+draft: true
 cta: regua
 ---
 # Regional Holdout: The Only Real MMM Validation Test
@@ -209,4 +209,4 @@ And whoever outsources validation to the vendor who sold the model becomes a but
 
 ---
 
-If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=regional-holdout-mmm-validation-test&utm_content=texto), with no contract commitment.
+If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.regional-holdout-mmm-validation-test.texto), with no contract commitment.

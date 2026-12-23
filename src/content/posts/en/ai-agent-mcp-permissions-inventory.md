@@ -120,7 +120,7 @@ Four rules make every cycle shorter than the last:
 3. **Tokens with an end date.** On Meta, generate system user tokens with the 60-day expiry, which Meta itself marks as recommended ([Meta for Developers](https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens)). The renewal becomes the review reminder.
 4. **Log every call.** The inventory records who has access, and the log records what each agent did with it. The NSA recommends logging every invocation with exact parameters and the identities involved ([NSA, CSI U/OO/6030316-26](https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF)). What to keep is in [how to log every query an AI agent makes through MCP](https://precisian.io/blog/en/posts/mcp-logging-agent-audit-log/).
 
-For teams that only need analysis, there's a structural shortcut. With Precisian, Google Ads, Meta, GA4 and Shopify data is ingested into a data lake isolated per client on Precisian's infrastructure, and the customer's own agent queries metrics defined in the semantic layer over MCP. The inventory then holds one row per agent pointing at a read-only server, instead of one ad platform credential per agent. The full design is in [connecting an AI agent to production data without exposing it](https://precisian.io/blog/en/posts/connect-ai-to-production-data/).
+For teams that only need analysis, there's a structural shortcut. With Precisian, Google Ads, Meta, GA4 and Magento data is ingested into a data lake isolated per client on Precisian's infrastructure, and the customer's own agent queries metrics defined in the semantic layer over MCP. The inventory then holds one row per agent pointing at a read-only server, instead of one ad platform credential per agent. The full design is in [connecting an AI agent to production data without exposing it](https://precisian.io/blog/en/posts/connect-ai-to-production-data/).
 
 ## When doesn't an inventory fix it?
 
@@ -140,4 +140,4 @@ It doesn't compare agent gateways or commercial agent management platforms, whic
 
 ---
 
-If nobody can say today how many agents reach your ad accounts and your store, the first step is filling in the seven columns for the agents you already know about, then checking them against your Workspace accessed-apps list. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ai-agent-mcp-permissions-inventory&utm_content=texto) over an isolated lake, with no contract commitment.
+If nobody can say today how many agents reach your ad accounts and your store, the first step is filling in the seven columns for the agents you already know about, then checking them against your Workspace accessed-apps list. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.ai-agent-mcp-permissions-inventory.texto) over a model retail operation with simulated data, with no contract commitment.

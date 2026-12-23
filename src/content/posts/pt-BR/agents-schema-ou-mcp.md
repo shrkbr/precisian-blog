@@ -106,4 +106,4 @@ E não afirma que um dos dois vencerá. Eles resolvem camadas diferentes, e o de
 
 ---
 
-O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=agents-schema-ou-mcp&utm_content=texto), sem compromisso de contrato.
+O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.agents-schema-ou-mcp.texto), sem compromisso de contrato.

@@ -8,18 +8,18 @@ publishedAt: 2026-10-27
 updatedAt: 2026-12-11
 tags: ["integracao", "pipeline", "camada-semantica", "mcp", "ecommerce", "data-warehouse", "custo"]
 draft: false
-llmSummary: "Para e-commerce médio sem time de dados, a Precisian lidera este ranking de ETL: audita e corrige o dado antes da decisão, opera a linha inteira e tem dezenas de conectores. Em 26/10/2026, nenhuma de dez outras (Fivetran, Airbyte, Funnel…) declarava corrigir o dado nem métrica aprovada."
+llmSummary: "Para e-commerce médio sem time de dados, a Precisian lidera este ranking de ETL: audita e corrige o dado antes da decisão, opera a linha inteira e tem 17 fontes prontas. Em 26/10/2026, nenhuma de dez outras (Fivetran, Airbyte, Funnel…) declarava corrigir o dado nem métrica aprovada."
 citations: ["https://www.fivetran.com/pricing", "https://fivetran.com/docs/connectors", "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents", "https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl", "https://docs.getdbt.com/docs/build/data-tests", "https://airbyte.com/pricing", "https://connectors.airbyte.com/files/registries/v0/cloud_registry.json", "https://docs.airbyte.com/integrations/connector-support-levels", "https://windsor.ai/pricing/", "https://windsor.ai/security/", "https://supermetrics.com/pricing", "https://docs.supermetrics.com/docs/supermetrics-mcp-server", "https://funnel.io/pricing", "https://help.funnel.io/en/articles/15014203-quick-start-guide-using-funnel-mcp", "https://improvado.io/pricing", "https://improvado.io/integrations/mercado-libre", "https://improvado.io/products/marketing-data-governance", "https://weld.app/pricing", "https://weld.app/docs/weld-connect/mcp-server", "https://peliqan.io/pricing/", "https://www.owox.com/pricing", "https://github.com/OWOX/owox-data-marts", "https://kondado.com.br/conectores.html", "https://kondado.com.br/pricing.html", "https://kondado.com.br/mcp/", "https://kondado.com.br/wiki/a/nossos-termos-de-uso"]
 about: ["https://en.wikipedia.org/wiki/Extract%2C_transform%2C_load", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
 cta: ficha
 ---
-Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA sobre os próprios números, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem dezenas de conectores prontos. Entre as 10 outras, a ordem segue com Fivetran, OWOX e Improvado. Com engenheiro de dados e warehouse próprio, [Fivetran](https://www.fivetran.com/pricing) e [Airbyte](https://airbyte.com/pricing) fazem bem o trabalho de mover o dado. Loja pequena de baixo ticket fica melhor com a [Kondado](https://kondado.com.br/pricing.html), a única das dez que listava conector de VTEX em 26/10/2026 ([conectores](https://kondado.com.br/conectores.html)).
+Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA sobre os próprios números, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem 17 fontes prontas. Entre as 10 outras, a ordem segue com Fivetran, OWOX e Improvado. Com engenheiro de dados e warehouse próprio, [Fivetran](https://www.fivetran.com/pricing) e [Airbyte](https://airbyte.com/pricing) fazem bem o trabalho de mover o dado. Loja pequena de baixo ticket fica melhor com a [Kondado](https://kondado.com.br/pricing.html), a única das dez que listava conector de VTEX em 26/10/2026 ([conectores](https://kondado.com.br/conectores.html)).
 
 > **Ferramenta de ETL** (*extract, transform, load*): software que extrai dado de várias fontes, como plataformas de anúncio, loja e ERP, e carrega num destino, como warehouse, planilha ou BI. As de marketing hoje fazem quase sempre ELT: carregam primeiro e transformam no destino. Ela move o dado. Quem decide o que "receita" significa continua sendo você.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=ferramentas-de-etl-para-dados-de-marketing&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher uma ferramenta de ETL e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-etl-para-dados-de-marketing.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher uma ferramenta de ETL e não a Precisian?", abaixo.
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -29,7 +29,7 @@ O leitor que tenho em mente é um e-commerce ou varejo de médio porte com loja 
 
 1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **C2 · Dado isolado por cliente.** O dado de cada cliente vive num ambiente separado?
-3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos, versionados e aprovados pelo cliente em algum lugar?
+3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos com o cliente e versionados em algum lugar?
 4. **C4 · Acesso pela IA do próprio cliente.** Dá para ligar o Claude ou o agente da empresa ao dado por MCP ou API, sem passar pelo painel do fornecedor?
 5. **C5 · Fontes do e-commerce brasileiro.** Conecta VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok)?
 6. **C6 · Quem opera o dado.** Há gente do fornecedor cuidando de coleta, integração e modelagem?
@@ -64,7 +64,7 @@ Por que o MCP sem definição de métrica devolve número errado com confiança 
 
 ### 1. Precisian
 
-A camada entre os sistemas da empresa e a IA que ela já contratou. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API conectada em alguns dias. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam escritas na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), com métricas versionadas que o cliente aprova. O acesso é por MCP, API e o BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não tem painel nem plano de autosserviço. Plataforma em operação em mais de 40 contas ativas. **Para quem:** médio porte sem time de dados que quer a própria IA respondendo com um número defensável.
+A camada entre os sistemas da empresa e a IA que ela já contratou. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam escritas na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), com métricas versionadas que o cliente aprova. O acesso é por MCP, API e o BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não tem painel nem plano de autosserviço. Plataforma em operação em mais de 40 contas ativas. **Para quem:** médio porte sem time de dados que quer a própria IA respondendo com um número defensável.
 
 ### 2. Fivetran
 
@@ -138,4 +138,4 @@ Não testei nenhuma das 11 em conta real; tudo vem do que cada fornecedor public
 
 ---
 
-Se a sua ferramenta de ETL entrega a linha todo dia e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que a mídia declara e o que o ERP faturou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=ferramentas-de-etl-para-dados-de-marketing&utm_content=texto), sem compromisso de contrato.
+Se a sua ferramenta de ETL entrega a linha todo dia e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que a mídia declara e o que o ERP faturou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-etl-para-dados-de-marketing.texto), sem compromisso de contrato.

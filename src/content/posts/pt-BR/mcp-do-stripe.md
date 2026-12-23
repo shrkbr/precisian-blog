@@ -12,7 +12,7 @@ citations: ["https://docs.stripe.com/mcp", "https://docs.stripe.com/data/metrics
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/Stripe%2C_Inc.", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Sim, o Stripe tem MCP oficial, e ele já devolve MRR e churn prontos. O servidor remoto `https://mcp.stripe.com` tem a ferramenta `stripe_analytics`, em **Public preview**, que consulta métricas como `revenue.mrr` e `subscriber_churn.rate` pela Metrics API, também em preview, segundo a [documentação do Stripe](https://docs.stripe.com/data/metrics) lida em 10/12/2026. O número sai com a definição da Stripe: assinaturas `active` e `past_due` entram, imposto e cobrança por uso ficam de fora.
 
@@ -113,7 +113,7 @@ Depois, faça a pergunta do MRR ao agente e ao financeiro no mesmo dia e anote c
 
 ## Onde a Precisian entra?
 
-O Stripe não está entre os conectores nomeados da Precisian: entra no lake como conexão adicional, junto de fontes conectadas de forma automatizada como Google Ads, Meta, LinkedIn e RD Station. Assinaturas, mídia e CRM vão para um lake que pertence a um cliente só, rodando na infraestrutura da Precisian. O MRR que o financeiro fecha, com o corte de inadimplência dele, ganha versão própria na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), ao lado do número da Stripe, e a IA do cliente lê os dois pelo servidor MCP ou pela API. Se toda a sua receita passa pelo Stripe e a definição da Stripe é a que o conselho aceita, uma chave de agente só de leitura no servidor oficial basta, e montar um lake para essa pergunta seria gasto sem retorno. O panorama das métricas de SaaS que dependem de cruzar fontes está em [dados de marketing em SaaS](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
+O Stripe não está entre os conectores nomeados da Precisian: entra no lake como conexão por API aberta, junto de fontes conectadas de forma automatizada como Google Ads, Meta, LinkedIn e RD Station. Assinaturas, mídia e CRM vão para um lake que pertence a um cliente só, rodando na infraestrutura da Precisian. O MRR que o financeiro fecha, com o corte de inadimplência dele, ganha versão própria na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), ao lado do número da Stripe, e a IA do cliente lê os dois pelo servidor MCP ou pela API. Se toda a sua receita passa pelo Stripe e a definição da Stripe é a que o conselho aceita, uma chave de agente só de leitura no servidor oficial basta, e montar um lake para essa pergunta seria gasto sem retorno. O panorama das métricas de SaaS que dependem de cruzar fontes está em [dados de marketing em SaaS](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
 ## Quando isso não tem conserto?
 
@@ -133,4 +133,4 @@ Não é guia de instalação: os comandos por cliente estão na [página do MCP]
 
 Onde ficam a taxa, o reembolso e o valor líquido de cada cobrança na API de pagamentos está em [API do Stripe](https://precisian.io/blog/pt-BR/posts/api-do-stripe/).
 
-Se o agente e o financeiro trazem dois MRRs, abra o Billing overview › Configure e anote quem escolheu cada opção e quando. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-stripe&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o agente e o financeiro trazem dois MRRs, abra o Billing overview › Configure e anote quem escolheu cada opção e quando. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-stripe.texto).

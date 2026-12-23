@@ -32,7 +32,7 @@ I'm stating the criteria before the table so you can disagree with them. There a
 7. **Who operates it.** Who fixes things when a connector breaks or an API changes.
 8. **Pricing model.** Published price, quote, or metered usage.
 
-I left out report templates on purpose. All five options cover the mainstream ad platforms. Precisian runs dozens of ready connectors, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and connects a new source with an open API in a few days. The question this article cares about is whether the answer your agent gives matches the one your finance team would give.
+I left out report templates on purpose. All five options cover the mainstream ad platforms. Precisian runs 17 ready sources, VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them, and connects any source with an open API. The question this article cares about is whether the answer your agent gives matches the one your finance team would give.
 
 ## What does each alternative do well?
 
@@ -99,4 +99,4 @@ It doesn't compare connector quality source by source; that depends on your acco
 
 ---
 
-If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap between the two and finding out which definition each one used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=supermetrics-alternatives-ai-data&utm_content=texto), with no contract commitment.
+If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap between the two and finding out which definition each one used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.supermetrics-alternatives-ai-data.texto), with no contract commitment.

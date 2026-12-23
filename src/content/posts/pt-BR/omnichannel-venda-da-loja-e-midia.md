@@ -98,7 +98,7 @@ Nenhuma integração liga pedido a pedido uma parcela da venda da loja maior do 
 
 **Quando a conversa acontece no WhatsApp e a compra no balcão.** O identificador da conversa não conversa com o do caixa, pelo mesmo motivo descrito em [atribuição no WhatsApp](https://precisian.io/blog/pt-BR/posts/atribuicao-whatsapp-dark-funnel/).
 
-A Precisian fica do lado da definição, não do caixa: ela não identifica cliente no PDV nem envia evento a plataforma. Pedido online (VTEX, Shopify ou Magento), venda do ERP (SAP, ou outro ERP como conexão adicional), mídia e GA4 ficam num lake próprio de cada cliente, mantido pela Precisian, e canal de origem, canal de atendimento e cliente ganham definição escrita e versionada na camada semântica, modelada junto com o time do cliente. A pergunta "quanto da venda das lojas teve cliente identificado no mês da campanha?" chega por MCP, API ou BI direto e recebe sempre a mesma conta.
+A Precisian fica do lado da definição, não do caixa: ela não identifica cliente no PDV nem envia evento a plataforma. Pedido online (VTEX ou Magento), venda do ERP (com API aberta, depois de validação técnica), mídia e GA4 ficam num lake próprio de cada cliente, mantido pela Precisian, e canal de origem, canal de atendimento e cliente ganham definição escrita e versionada na camada semântica, modelada junto com o time do cliente. A pergunta "quanto da venda das lojas teve cliente identificado no mês da campanha?" chega por MCP, API ou BI direto e recebe sempre a mesma conta.
 
 ## O que este artigo não cobre?
 
@@ -106,4 +106,4 @@ Não traz percentual de ship from store, de retirada em loja nem de venda influe
 
 A loja física aparece também no post sobre [ruptura de estoque e mídia](https://precisian.io/blog/pt-BR/posts/ruptura-de-estoque-e-midia/), quando o mesmo saldo atende site e loja, e o panorama do segmento está em [dados de marketing no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
 
-Se a campanha online é cortada por ROAS baixo enquanto as lojas vendem, a primeira medida é quantas vendas do caixa têm cliente identificado. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=omnichannel-venda-da-loja-e-midia&utm_content=texto), sem compromisso de contrato.
+Se a campanha online é cortada por ROAS baixo enquanto as lojas vendem, a primeira medida é quantas vendas do caixa têm cliente identificado. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.omnichannel-venda-da-loja-e-midia.texto#diagnostico), sem compromisso de contrato.

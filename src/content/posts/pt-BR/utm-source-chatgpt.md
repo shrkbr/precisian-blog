@@ -88,4 +88,4 @@ Não afirma se o ChatGPT envia referenciador. A OpenAI não documenta, e o compo
 
 Não garante em que canal a sessão cai no seu GA4. A dedução da seção sobre o GA4 vem da documentação do Google; o relatório de aquisição da sua propriedade é a prova.
 
-Se o seu GA4 mostra `chatgpt.com / (not set)` e ninguém sabe em que canal essas sessões estão somando, o primeiro passo é abrir a origem/meio da sessão e conferir o grupo de canais antes de tirar qualquer conclusão sobre IA. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=utm-source-chatgpt&utm_content=texto).
+Se o seu GA4 mostra `chatgpt.com / (not set)` e ninguém sabe em que canal essas sessões estão somando, o primeiro passo é abrir a origem/meio da sessão e conferir o grupo de canais antes de tirar qualquer conclusão sobre IA. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.utm-source-chatgpt.texto).

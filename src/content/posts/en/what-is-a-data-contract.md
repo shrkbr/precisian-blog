@@ -136,4 +136,4 @@ And it recommends no tool. The matrix above will change as platforms evolve, and
 
 ---
 
-What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-a-data-contract&utm_content=texto).
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-is-a-data-contract.texto).

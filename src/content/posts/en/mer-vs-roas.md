@@ -119,4 +119,4 @@ What a good MER is for your category. No primary source publishes a benchmark, t
 
 ---
 
-If your platform ROAS looks healthy and your MER is falling, the first step is to write down which revenue and which spend go into each ratio and measure the gap between them. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=mer-vs-roas&utm_content=texto), with no contract commitment.
+If your platform ROAS looks healthy and your MER is falling, the first step is to write down which revenue and which spend go into each ratio and measure the gap between them. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.mer-vs-roas.texto), with no contract commitment.

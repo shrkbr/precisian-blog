@@ -107,4 +107,4 @@ It doesn't confirm whether Safari strips `fbclid` specifically. Testing takes mi
 
 It doesn't cover attribution window settings in Ads Manager or app events.
 
-If you buy Meta ads and a share of your sales closes by phone, invoice or hosted checkout, the first step is to check whether `fbc` reaches the order record or dies in the browser cookie. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-fbclid&utm_content=texto).
+If you buy Meta ads and a share of your sales closes by phone, invoice or hosted checkout, the first step is to check whether `fbc` reaches the order record or dies in the browser cookie. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-is-fbclid.texto).

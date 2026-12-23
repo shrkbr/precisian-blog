@@ -129,4 +129,4 @@ A note on method: the [Meta for Developers](https://developers.facebook.com/docu
 
 ---
 
-If your team wants to ask AI what is happening in your WhatsApp inbox, decide which metric answers the question before you decide which server reads the chat. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=whatsapp-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If your team wants to ask AI what is happening in your WhatsApp inbox, decide which metric answers the question before you decide which server reads the chat. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.whatsapp-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

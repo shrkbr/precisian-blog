@@ -12,7 +12,7 @@ citations: ["https://www.rdstation.com/inteligencia-artificial/mcp/", "https://m
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 O MCP do RD Station é um conjunto de três servidores: a RD Station oferece um conector MCP para cada produto (RD Marketing, RD Vendas, que é o CRM, e RD Atendimento, que é o Conversas), gerado no [Catálogo MCP da RD Station](https://mcp.rdstationmentor.com/) e autenticado por OAuth com o login do usuário. O catálogo, conferido em 16/11/2026, diz que "cada produto do RD Station tem um servidor MCP próprio". No CRM, a receita que o agente lê é o valor das negociações marcadas como ganhas, que não é a venda faturada no ERP.
 
@@ -123,4 +123,4 @@ Quem usa outro CRM encontra o mesmo problema com outro servidor: o que o MCP ofi
 
 Por baixo do servidor estão duas APIs com credenciais separadas, explicadas em [API do RD Station](https://precisian.io/blog/pt-BR/posts/api-do-rd-station/).
 
-Se o agente do seu time já responde "quanto vendemos" lendo o CRM, o primeiro passo é medir, mês a mês, a distância entre as negociações ganhas e o que o ERP faturou. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-rd-station&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o agente do seu time já responde "quanto vendemos" lendo o CRM, o primeiro passo é medir, mês a mês, a distância entre as negociações ganhas e o que o ERP faturou. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-rd-station.texto).

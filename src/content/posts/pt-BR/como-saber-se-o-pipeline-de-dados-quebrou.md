@@ -106,4 +106,4 @@ Não afirma que a coluna de última alteração do Snowflake mente por causa de 
 
 E um registro de método, porque é o segundo desta série: ao levantar o artigo do CHI, um extrator automático devolveu uma **lista de autores inteiramente errada**, de outro trabalho da mesma pesquisadora. A lista acima veio das páginas de anais. Número com citação colada não é número conferido, e nome com citação colada também não.
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=como-saber-se-o-pipeline-de-dados-quebrou&utm_content=texto), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.como-saber-se-o-pipeline-de-dados-quebrou.texto#diagnostico), sem compromisso de contrato.

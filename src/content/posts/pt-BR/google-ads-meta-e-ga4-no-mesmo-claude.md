@@ -12,7 +12,7 @@ citations: ["https://support.google.com/google-ads/answer/3123169", "https://sup
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://pt.wikipedia.org/wiki/Retorno_sobre_investimento", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 Ligar os MCPs de Google Ads, Meta e GA4 no mesmo Claude dá ao agente três réguas que se sobrepõem. A janela padrão do Google Ads conta uma compra até 30 dias depois do clique ([Google Ads](https://support.google.com/google-ads/answer/3123169)); a da Meta, até 7 dias depois do clique ou 1 dia depois da visualização ([Meta](https://developers.facebook.com/docs/marketing-api/reference/ad-account/insights)). O mesmo pedido cabe nas duas, e o agente soma.
 
@@ -129,4 +129,4 @@ E não diz quanto é a sobreposição na sua operação. Os números da tabela d
 
 ---
 
-Se o agente com Google Ads, Meta e GA4 conectados diz que a mídia vendeu quase tudo que a loja faturou, o primeiro passo é rodar a semana contra o ERP e medir a sobreposição. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=google-ads-meta-e-ga4-no-mesmo-claude&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o agente com Google Ads, Meta e GA4 conectados diz que a mídia vendeu quase tudo que a loja faturou, o primeiro passo é rodar a semana contra o ERP e medir a sobreposição. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.google-ads-meta-e-ga4-no-mesmo-claude.texto).

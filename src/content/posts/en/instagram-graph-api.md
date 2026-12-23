@@ -142,4 +142,4 @@ When Precisian is the wrong answer: if Instagram is your only channel and the qu
 
 **Business Discovery and hashtag search**, which follow a different rate limit.
 
-If your spreadsheet sums daily reach, the first step is to pull the same month with `total_value` and measure the gap between the two numbers. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=instagram-graph-api&utm_content=texto), with no contract commitment.
+If your spreadsheet sums daily reach, the first step is to pull the same month with `total_value` and measure the gap between the two numbers. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.instagram-graph-api.texto), with no contract commitment.

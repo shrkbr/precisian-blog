@@ -118,4 +118,4 @@ It isn't a setup guide; HubSpot's [integration guide](https://developers.hubspot
 
 The API underneath, with date-based versions and the close date that resets on won, is in [HubSpot API](https://precisian.io/blog/en/posts/hubspot-api/).
 
-If your agent answers "revenue" from HubSpot and the number doesn't tie to the invoices, the first step is listing which property it summed and which system finance closes from. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=hubspot-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent answers "revenue" from HubSpot and the number doesn't tie to the invoices, the first step is listing which property it summed and which system finance closes from. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.hubspot-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

@@ -102,4 +102,4 @@ And it does not replace your customer agreements. What your contracts and DPAs s
 
 ---
 
-If your agent runs on one platform-wide token and you cannot say which tenant it queried yesterday, the first step is counting how many credentials and scopes it actually uses. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=one-ai-agent-many-client-accounts&utm_content=texto) over an isolated lake, with no contract commitment.
+If your agent runs on one platform-wide token and you cannot say which tenant it queried yesterday, the first step is counting how many credentials and scopes it actually uses. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.one-ai-agent-many-client-accounts.texto) over a model retail operation with simulated data, with no contract commitment.

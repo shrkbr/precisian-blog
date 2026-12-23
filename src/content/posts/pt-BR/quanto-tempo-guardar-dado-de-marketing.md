@@ -126,4 +126,4 @@ Não dá prazo legal. A LGPD fixa princípio, não número de meses, e quem tran
 
 E não cita o texto de outros artigos da lei além dos citados. Só entra aqui o que li na fonte, aberta na frente.
 
-O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=quanto-tempo-guardar-dado-de-marketing&utm_content=texto).
+O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.quanto-tempo-guardar-dado-de-marketing.texto).

@@ -143,7 +143,7 @@ Na extração, quatro regras:
 3. **Guarde o histórico.** No v3, Sponsored Brands só volta 60 dias; a v1 alcança 24 meses por dia e 6 anos por mês. O que passou desse prazo e não foi salvo não volta.
 4. **Nunca some venda atribuída com pedido.** Para o canal de marketplace, deduplicar venda entre site e Amazon é outro problema, discutido em [como deduplicar venda entre site e marketplace](https://precisian.io/blog/pt-BR/posts/deduplicar-venda-site-marketplace/).
 
-Na Precisian, a Amazon Ads é fonte que entra no lake como conexão adicional, ao lado das fontes nativas (Google Ads, Meta e as plataformas de loja), num lake isolado por cliente na infraestrutura da Precisian. A definição de qual janela e qual venda vale para cada pergunta fica na camada semântica, versionada, e a IA, o BI ou a automação do cliente consulta por MCP, API ou BI direto. A mesma disciplina vale para o Google, como descrevemos em [a API do Google Ads](https://precisian.io/blog/pt-BR/posts/api-do-google-ads/).
+Na Precisian, a Amazon Ads é fonte que entra no lake como conexão por API aberta, ao lado das fontes nativas (Google Ads, Meta e as plataformas de loja), num lake isolado por cliente na infraestrutura da Precisian. A definição de qual janela e qual venda vale para cada pergunta fica na camada semântica, versionada, e a IA, o BI ou a automação do cliente consulta por MCP, API ou BI direto. A mesma disciplina vale para o Google, como descrevemos em [a API do Google Ads](https://precisian.io/blog/pt-BR/posts/api-do-google-ads/).
 
 ## Quando isso não tem conserto?
 
@@ -161,4 +161,4 @@ Quando a Precisian não é a resposta: se você vende só na Amazon, lê o conso
 
 **Não cobre DSP e Amazon Marketing Cloud.** Os dois têm janelas e relatórios próprios.
 
-Se o ROAS da Amazon Ads não bate com o que a loja recebeu, o primeiro passo é separar no mesmo mês a venda atribuída, por janela e por data do clique, do pedido da SP-API. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-amazon-ads&utm_content=texto), sem compromisso de contrato.
+Se o ROAS da Amazon Ads não bate com o que a loja recebeu, o primeiro passo é separar no mesmo mês a venda atribuída, por janela e por data do clique, do pedido da SP-API. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-amazon-ads.texto#diagnostico), sem compromisso de contrato.

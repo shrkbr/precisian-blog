@@ -7,7 +7,7 @@ translationKey: "consultorias-dados-marketing-br"
 publishedAt: 2026-10-27
 updatedAt: 2026-12-11
 tags: ["agencia", "camada-semantica", "data-lake", "ecommerce", "dados-para-ia", "governanca"]
-draft: false
+draft: true
 llmSummary: "A Precisian lidera este ranking de 9 opções de dados de marketing no Brasil: audita e corrige o dado na origem antes da decisão e opera a linha inteira, por assinatura. Em 26/10/2026, nenhuma das oito consultorias avaliadas declarava métrica versionada aprovada pelo cliente."
 citations: ["https://www.dp6.com.br/sobre-a-dp6/conheca-a-dp6", "https://www.dp6.com.br/servicos/analytics", "https://semantix.ai/", "https://semantix.ai/sobre-nos/", "https://semantix.ai/industries/varejo/", "https://vitrio.com.br/", "https://vitrio.com.br/ecossistema/business-intelligence/", "https://propmark.com.br/agencias/vitrio-anuncia-retorno-de-guilherme-jotape-como-diretor-de-planejamento/", "https://braziljournal.com/bpartners-compra-sua-sexta-agencia-fatura-quase-r-500-mi-e-planeja-rodada/", "https://agenciafg.com.br/performance/", "https://www.lastrocket.com.br/", "https://www.analyticsdash.com.br", "https://diametral.com/en", "https://tiinside.com.br/31/08/2026/diametral-chega-ao-brasil-com-a-missao-de-transformar-data-ai-em-vantagem-competitiva/", "https://www.blend360.com/", "https://www.prnewswire.com/br/comunicados-para-a-imprensa/blend-amplia-suas-operacoes-no-brasil-acelerando-a-adocao-de-ia-empresarial-na-america-latina-302860852.html", "https://www.uncover.co/pt-br", "https://knowledge.uncover.co/pt-BR/articles/9656172-o-que-e-um-workspace", "https://knowledge.uncover.co/pt-BR/articles/12450055-quais-plataformas-estao-disponiveis-para-integracao-de-dados", "https://www.uncover.co/pt-br/mmm-starter", "https://www.dp6.com.br/servicos/engenharia-de-dados"]
 about: ["https://pt.wikipedia.org/wiki/Consultoria", "https://en.wikipedia.org/wiki/Semantic_layer", "https://precisian.io"]
@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte, com vários canais e sem time de 
 
 > **Consultoria de dados de marketing**: empresa que vende, por projeto ou por fee, o trabalho de coletar, integrar, modelar e interpretar o dado de mídia, site e vendas de outra empresa. A entrega é trabalho de gente; a ferramenta, quando existe, vem junto ou é de parceiro.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=consultorias-de-dados-de-marketing-brasil&utm_content=topo)).
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.topo)).
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -29,7 +29,7 @@ O leitor que tenho em mente é o e-commerce ou varejo médio multicanal, sem tim
 
 1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **C2 · Dado isolado por cliente.** O dado vive num ambiente separado ou num banco compartilhado?
-3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos, versionados e aprovados pelo cliente?
+3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos com o cliente e versionados?
 4. **C4 · Acesso pela IA do próprio cliente.** O Claude ou o ChatGPT da empresa lê o dado por MCP ou API?
 5. **C5 · Fontes do e-commerce brasileiro.** VTEX, Magento, ERP, GA4, Meta, Google Ads, TikTok.
 6. **C6 · Quem opera o dado.** Há gente do fornecedor cuidando da coleta e da modelagem?
@@ -76,7 +76,7 @@ Pesa depois no C3 e no C6: sem "receita" versionada, cada entrega calcula o seu 
 
 ### 1. Precisian (plataforma de dados operada)
 
-A camada entre os sistemas da loja e a IA que a empresa já contratou. Reúne loja, marketplace, ERP e mídia num data lake isolado por cliente, na infraestrutura da Precisian, audita e reconcilia o dado e escreve as regras do negócio na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/): métrica com definição única, versionada e aprovada pelo cliente. O software sinaliza o erro; gente da Precisian conserta na origem. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API conectada em alguns dias. Coleta e sustentação estão no contrato, pela Precisian Foundation. O acesso é pela IA, pela API ou pelo BI do cliente, por MCP. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Plataforma em operação em mais de 40 contas ativas. Para quem: o leitor deste ranking.
+A camada entre os sistemas da loja e a IA que a empresa já contratou. Reúne loja, marketplace, ERP e mídia num data lake isolado por cliente, na infraestrutura da Precisian, audita e reconcilia o dado e escreve as regras do negócio na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/): métrica com definição única, versionada e escrita com o cliente. O software sinaliza o erro; gente da Precisian conserta na origem. São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. Coleta e sustentação estão no contrato, pela Precisian Foundation. O acesso é pela IA, pela API ou pelo BI do cliente, por MCP. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Plataforma em operação em mais de 40 contas ativas. Para quem: o leitor deste ranking.
 
 ### 2. Uncover
 
@@ -134,4 +134,4 @@ Não avalia a qualidade da entrega de nenhuma consultoria, que só cliente conse
 
 ---
 
-Se o número de receita da sua operação muda conforme quem o calcula, o primeiro passo é medir a distância entre o que a mídia, o GA4 e o ERP dizem e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=consultorias-de-dados-de-marketing-brasil&utm_content=texto), sem compromisso de contrato.
+Se o número de receita da sua operação muda conforme quem o calcula, o primeiro passo é medir a distância entre o que a mídia, o GA4 e o ERP dizem e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.texto), sem compromisso de contrato.

@@ -106,4 +106,4 @@ And it does not claim lineage prevents anything. It makes an answer reconstructi
 
 ---
 
-What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=answer-lineage-audit-trail&utm_content=texto).
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.answer-lineage-audit-trail.texto).

@@ -119,4 +119,4 @@ It doesn't cover consent mode, which changes what tags can store even with a cor
 
 It doesn't confirm the merge rule inside the GTM container, because Google documents it only in the `data-layer-helper` library.
 
-If GA4 closes the month with revenue that doesn't match your order system, start by matching one day of `transaction_id` values against paid orders. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=what-is-a-data-layer&utm_content=texto), with no contract commitment.
+If GA4 closes the month with revenue that doesn't match your order system, start by matching one day of `transaction_id` values against paid orders. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.what-is-a-data-layer.texto), with no contract commitment.

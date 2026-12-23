@@ -107,7 +107,7 @@ Essas regras são um [contrato de dados](https://precisian.io/blog/pt-BR/posts/c
 
 ## Onde a Precisian entra?
 
-O sell-out de distribuidor e de varejo entra no lake como conexão adicional, ao lado do faturamento do SAP e da mídia de Google, Meta e LinkedIn, num data lake isolado por cliente na infra da Precisian. O de-para de loja e produto, o critério do grupo de comparação, as janelas e a margem ficam escritos e versionados na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e a IA, o BI ou a automação do próprio cliente consulta essas definições por MCP, API ou BI direto. A conta e a leitura da ação ficam com o trade; o que a Precisian entrega é o dado de loja com a regra de comparação já decidida, sem relatório pronto.
+O sell-out de distribuidor e de varejo e o faturamento do ERP podem entrar no lake quando a origem tem API aberta, depois de validação técnica, ao lado da mídia de Google, Meta e LinkedIn, num data lake isolado por cliente na infra da Precisian. O de-para de loja e produto, o critério do grupo de comparação, as janelas e a margem ficam escritos e versionados na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e a IA, o BI ou a automação do próprio cliente consulta essas definições por MCP, API ou BI direto. A conta e a leitura da ação ficam com o trade; o que a Precisian entrega é o dado de loja com a regra de comparação já decidida, sem relatório pronto.
 
 ## O que este artigo não cobre?
 
@@ -117,4 +117,4 @@ O sell-out de distribuidor e de varejo entra no lake como conexão adicional, ao
 
 **O sell-out como sinal de demanda para a mídia.** A relação entre sell-out, sell-in e o investimento em mídia está no [pilar de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
 
-Se a sua verba de trade é aprovada com base em relatório de execução, o primeiro passo é conferir se a lista de lojas da última ação casa, código por código, com o sell-out que o varejista mandou. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=trade-marketing-dados&utm_content=texto), sem compromisso de contrato.
+Se a sua verba de trade é aprovada com base em relatório de execução, o primeiro passo é conferir se a lista de lojas da última ação casa, código por código, com o sell-out que o varejista mandou. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.trade-marketing-dados.texto#diagnostico), sem compromisso de contrato.

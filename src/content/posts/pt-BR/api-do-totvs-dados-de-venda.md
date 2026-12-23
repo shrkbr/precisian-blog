@@ -1,5 +1,5 @@
 ---
-title: "API do TOTVS: o que dá para tirar de venda e nota fiscal (Protheus)"
+title: "TOTVS Protheus: onde ficam venda e nota e o que a API entrega"
 description: "Na API do TOTVS (Protheus), o pedido mora nas tabelas SC5 e SC6 e a nota na SF2. A API de Faturamento da TDN não traz endpoint de pedido de venda."
 slug: "api-do-totvs-dados-de-venda"
 lang: "pt-BR"
@@ -141,4 +141,4 @@ Para a indústria que vende por distribuidor, o pedido do ERP é sell-in, e a di
 
 No SAP, pedido e faturamento saem por APIs e cenários de comunicação diferentes, como mostra [API do SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
 
-Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-do-totvs-dados-de-venda&utm_content=texto), sem compromisso de contrato.
+Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-totvs-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

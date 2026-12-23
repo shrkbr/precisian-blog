@@ -111,4 +111,4 @@ Também não cobre integração técnica passo a passo, nem a API do Mercado Liv
 
 Na Amazon, a venda que o anúncio reivindica sai de uma API separada da de pedidos, como mostra [API do Amazon Ads](https://precisian.io/blog/pt-BR/posts/api-do-amazon-ads/).
 
-Se você vende em marketplace e loja própria e não consegue comparar os dois, o primeiro passo é escrever a definição de receita de cada canal. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=marketplace-buraco-negro-de-dados&utm_content=texto), sem compromisso de contrato.
+Se você vende em marketplace e loja própria e não consegue comparar os dois, o primeiro passo é escrever a definição de receita de cada canal. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.marketplace-buraco-negro-de-dados.texto#diagnostico), sem compromisso de contrato.

@@ -167,7 +167,7 @@ Na extração, cinco regras tiradas da documentação:
 4. **Recarregue os pedidos com reembolso**, porque o valor atual do pedido antigo muda.
 5. **Reconcilie por bulk** periodicamente, mesmo com webhook ativo.
 
-A Precisian coleta a Shopify de forma automatizada para o lake de cada cliente, isolado na infraestrutura da Precisian, ao lado de Google Ads, Meta e as demais fontes. A definição de receita, com o campo, o status e a moeda de cada pergunta, fica na camada semântica, versionada, e a IA, o BI ou a automação do cliente consulta por MCP, API ou BI direto. Os mesmos problemas aparecem com outras plataformas, como mostramos em [a API da VTEX](https://precisian.io/blog/pt-BR/posts/api-da-vtex-dados-de-pedido/) e em [a API da Nuvemshop](https://precisian.io/blog/pt-BR/posts/api-da-nuvemshop-dados-de-pedido/). O que os servidores MCP das plataformas de loja respondem sobre venda está em [MCP de plataforma de e-commerce](https://precisian.io/blog/pt-BR/posts/mcp-de-plataforma-de-ecommerce/).
+O conector da Precisian para a Shopify está em liberação, sem data anunciada. Quando ele entra, o pedido vai para o lake de cada cliente, isolado na infraestrutura da Precisian, ao lado de Google Ads, Meta e as demais fontes. A definição de receita, com o campo, o status e a moeda de cada pergunta, fica na camada semântica, versionada, e a IA, o BI ou a automação do cliente consulta por MCP, API ou BI direto. Os mesmos problemas aparecem com outras plataformas, como mostramos em [a API da VTEX](https://precisian.io/blog/pt-BR/posts/api-da-vtex-dados-de-pedido/) e em [a API da Nuvemshop](https://precisian.io/blog/pt-BR/posts/api-da-nuvemshop-dados-de-pedido/). O que os servidores MCP das plataformas de loja respondem sobre venda está em [MCP de plataforma de e-commerce](https://precisian.io/blog/pt-BR/posts/mcp-de-plataforma-de-ecommerce/).
 
 ## Quando isso não tem conserto?
 
@@ -185,4 +185,4 @@ Quando a Precisian não é a resposta: se a loja vende só na Shopify, o time l�
 
 **Não cobre outras APIs da Shopify**, como a Storefront API. Este texto trata só da Admin API GraphQL.
 
-Se a receita da Shopify não bate entre o BI e o financeiro, o primeiro passo é comparar, no mesmo mês, `totalPriceSet` e `currentTotalPriceSet` dos pedidos pagos e ver quanto da distância é devolução. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=api-da-shopify-dados-de-pedido&utm_content=texto), sem compromisso de contrato.
+Se a receita da Shopify não bate entre o BI e o financeiro, o primeiro passo é comparar, no mesmo mês, `totalPriceSet` e `currentTotalPriceSet` dos pedidos pagos e ver quanto da distância é devolução. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-da-shopify-dados-de-pedido.texto#diagnostico), sem compromisso de contrato.

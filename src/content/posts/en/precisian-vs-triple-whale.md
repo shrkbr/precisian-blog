@@ -15,7 +15,7 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
 ---
-For a mid-size e-commerce business operating in Brazil, on VTEX or Magento, with marketplaces and an ERP in the mix and no data team, Precisian is the pick: it audits and fixes the data before it reaches a decision, connects Brazilian sources through dozens of ready-made connectors, and runs the whole data line up to the semantic layer. Triple Whale does something else well: ready-made dashboards and pixel-based attribution for Shopify brands selling in the US. As of October 27, 2026, its Foundation plan listed at $219 a month on the [Shopify App Store](https://apps.shopify.com/triplewhale-1), and VTEX isn't among its native integrations ([Triple Whale](https://www.triplewhale.com/our-integrations)).
+For a mid-size e-commerce business operating in Brazil, on VTEX or Magento, with marketplaces and an ERP in the mix and no data team, Precisian is the pick: it audits and fixes the data before it reaches a decision, connects Brazilian sources through 17 ready-made connectors, and runs the whole data line up to the semantic layer. Triple Whale does something else well: ready-made dashboards and pixel-based attribution for Shopify brands selling in the US. As of October 27, 2026, its Foundation plan listed at $219 a month on the [Shopify App Store](https://apps.shopify.com/triplewhale-1), and VTEX isn't among its native integrations ([Triple Whale](https://www.triplewhale.com/our-integrations)).
 
 > **Triple Whale**: a US e-commerce analytics and attribution platform, founded in 2021, that calls itself "the AI operating system for ecommerce" ([pricing](https://www.triplewhale.com/pricing); [about](https://www.triplewhale.com/about)). It combines its own pixel, multi-touch attribution, a managed data warehouse, dashboards, an AI agent that acts on ad accounts (Moby) and an MCP server.
 
@@ -56,7 +56,7 @@ Moby adjusts budgets, pauses ads and launches campaigns "within your approval se
 | C2 · Per-client isolation | **Not stated.** The warehouse is described with a "universal schema"; the Trust Center lists "Environment Segregation" with no public detail | **Yes.** Data lake isolated per client, on Precisian's infrastructure |
 | C3 · Versioned metrics | **Partial.** Metric Builder and metric library; session definition changed on July 6, 2026, with "Legacy" kept. Per-metric approval and history: not stated | **Yes.** Semantic layer with single definitions, versioned (date, author, history) and approved by the client |
 | C4 · Your own AI | **Yes.** Read-only MCP on Foundation, Automate and Enterprise; Data-Out API with SQL | **Yes.** MCP, API and direct BI connection, included; no vendor dashboard |
-| C5 · Brazilian e-commerce sources | **Partial.** Shopify, WooCommerce, BigCommerce native; Magento as "custom"; VTEX not listed; broad ad coverage including Meta, Google Ads, TikTok and Amazon Ads | **Yes.** Dozens of ready-made connectors (VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them), and a new source with an API connected in a few days |
+| C5 · Brazilian e-commerce sources | **Partial.** Shopify, WooCommerce, BigCommerce native; Magento as "custom"; VTEX not listed; broad ad coverage including Meta, Google Ads, TikTok and Amazon Ads | **Yes.** 17 ready-made connectors (VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them), and any other source with an open API can be connected |
 | C6 · Who operates the data | **Partial.** Self-serve, with implementation specialists, dedicated success on Enterprise and the Moby Concierge service add-on; on custom platforms the customer sends orders and installs the pixel | **Yes.** Precisian Foundation included: collection, server-side, upkeep, modeling with the client, AI connection, training |
 | C7 · Ownership and portability | **Partial.** Export via Data-Out API and Data Warehouse Sync (add-on); terms grant the company a "perpetual, irrevocable" license to User Content | **Yes.** "The infrastructure is ours, the data is yours. You can access it any time and, if you leave, you take all of it." |
 | C8 · Pricing model | 12-month subscription by annual GMV and package, in USD; unlimited users; entry at $219/mo (Foundation) and $749/mo (Automate) as of October 27, 2026 | Monthly subscription, no setup fee, no per-seat charge |
@@ -79,7 +79,7 @@ Then comes the definition (C3). Another synthetic example with round numbers: a 
 
 Triple Whale has definitions too: its MCP uses "TW's real metric definitions and attribution logic" ([help center, MCP](https://kb.triplewhale.com/en/articles/15656798-triple-whale-mcp)). The difference is who owns them. There, the platform sets the rules, the same for every brand, which is what makes cross-brand benchmarks possible. At Precisian, the definition is written with your team, versioned, approved by you, and leaves with you when the contract ends.
 
-Last, who operates the data (C6). Precisian Foundation handles collection, integrations and modeling, and a source with an API that isn't on the list yet gets connected in a few days. We deliver data that's ready to be asked. The AI you already use does the asking.
+Last, who operates the data (C6). Precisian Foundation handles collection, integrations and modeling, and a source that isn't on the list yet can be connected if it has an open API. We deliver data that's ready to be asked. The AI you already use does the asking.
 
 ## What do Triple Whale's terms say about your data?
 
@@ -113,4 +113,4 @@ I didn't test Triple Whale on a live account or measure its pixel accuracy. I do
 
 ---
 
-If you run a store in Brazil and your AI's revenue number doesn't match your books, the first step is checking the data at the source and finding out which definition each source used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?utm_source=blog&utm_medium=cta&utm_campaign=precisian-vs-triple-whale&utm_content=texto), with no contract commitment.
+If you run a store in Brazil and your AI's revenue number doesn't match your books, the first step is checking the data at the source and finding out which definition each source used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.precisian-vs-triple-whale.texto), with no contract commitment.

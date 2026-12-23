@@ -44,7 +44,7 @@ Um estudo da Backbone Media analisou campanhas de branded search e descobriu que
 
 ### O caso real do ROAS 4x que virou ROI 0.8x
 
-Exemplo concreto que vejo toda semana:
+Exemplo com números redondos:
 
 **Campanha no Meta Ads:**
 - Ad spend direto: $50.000
@@ -308,7 +308,7 @@ A cada trimestre, refaça a calculadora. Compare com trimestre anterior.
 Se gap está aumentando, você tem problema crescente de atribuição ou de custos.  
 Se gap está diminuindo, parabéns — você está cortando gordura e ficando mais eficiente.
 
-Empresas que implementam esse ritual trimestral costumam **cortar 20-30% de budget ineficiente no primeiro ano** mantendo 90-95% da receita real. [Fonte: pesquisa interna com clientes que auditaram custos ocultos]
+O ritual trimestral serve para cortar gasto que não aparece no faturamento. Quanto dá para cortar depende da sua operação: compare o antes e o depois com a sua própria receita.
 
 ## Conclusão: clareza não vem do volume, vem do corte
 
@@ -324,8 +324,8 @@ E o que separa um gestor médio de um excepcional não é quantos canais ele ati
 
 **Baixe a calculadora e descubra: seu ROI é 5x ou 0.5x?**
 
-Quer validar seu ROI com holdout regional e parar de confiar em atribuição inflada? [Fale com a gente.](#)
+[Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.calculadora-custos-ocultos-roi-real.texto#diagnostico), sem compromisso de contrato.
 
 ---
 
-O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=calculadora-custos-ocultos-roi-real&utm_content=texto), sem compromisso de contrato.
+O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.calculadora-custos-ocultos-roi-real.texto), sem compromisso de contrato.

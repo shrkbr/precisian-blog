@@ -15,11 +15,11 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 9
 cta: ficha
 ---
-Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA sobre os próprios números, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem dezenas de conectores prontos. Seguem RudderStack, Hightouch e Dito. Em 26/10/2026, nenhum dos 13 CDPs declarava correção do dado pelo fornecedor nem métrica de negócio versionada e aprovada pelo cliente. A Precisian não é CDP de ativação e não dispara e-mail, WhatsApp nem audiência; para isso, a [Dito](https://dito.com.br/) e a [Insider One](https://insiderone.com/) fazem bem o trabalho.
+Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA sobre os próprios números, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem 17 fontes prontas. Seguem RudderStack, Hightouch e Dito. Em 26/10/2026, nenhum dos 13 CDPs declarava correção do dado pelo fornecedor nem métrica de negócio versionada e aprovada pelo cliente. A Precisian não é CDP de ativação e não dispara e-mail, WhatsApp nem audiência; para isso, a [Dito](https://dito.com.br/) e a [Insider One](https://insiderone.com/) fazem bem o trabalho.
 
 > **CDP (customer data platform)**: software que junta os dados de um mesmo cliente vindos de várias fontes num perfil único e persistente e entrega esse perfil a outros sistemas. A diferença entre CDP e data lake, e qual vem primeiro, está em [CDP ou data lake](https://precisian.io/blog/pt-BR/posts/cdp-ou-data-lake/).
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=cdp-para-ecommerce&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher um CDP e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.cdp-para-ecommerce.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher um CDP e não a Precisian?", abaixo.
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -29,7 +29,7 @@ O leitor que tenho em mente é um e-commerce ou varejo de médio porte com loja 
 
 1. **C1 · Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **C2 · Dado isolado por cliente.** O dado de cada cliente vive num ambiente separado?
-3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos, versionados e aprovados pelo cliente em algum lugar?
+3. **C3 · Definição de métrica versionada.** "Receita", "pedido" e "ROAS" estão escritos com o cliente e versionados em algum lugar?
 4. **C4 · Acesso pela IA do próprio cliente.** Dá para ligar o Claude ou o agente da empresa ao dado por MCP ou API, sem passar pelo painel do fornecedor?
 5. **C5 · Fontes do e-commerce brasileiro.** Conecta VTEX, Magento, ERP e mídia (GA4, Meta, Google Ads, TikTok)?
 6. **C6 · Quem opera o dado.** Há gente do fornecedor cuidando de coleta, integração e modelagem?
@@ -67,7 +67,7 @@ Depois vem C3. Nenhum dos 13 declarava definição de métrica de negócio versi
 
 ### 1. Precisian
 
-A camada entre os sistemas da empresa e a IA que ela já contratou; não é CDP de ativação. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API conectada em alguns dias. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), com métrica versionada aprovada pelo cliente, e o acesso é por MCP, API e o BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não ativa campanha nem tem painel. Plataforma em operação em mais de 40 contas ativas. **Para quem:** operação com várias fontes, sem time de dados, que quer IA sobre um número defensável.
+A camada entre os sistemas da empresa e a IA que ela já contratou; não é CDP de ativação. A Precisian opera a linha inteira: conecta, audita e corrige, define, governa e serve. São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O dado fica num lake isolado por cliente, na infraestrutura da Precisian, e passa por uma camada de serviço que audita, reconcilia e corrige na origem antes de virar decisão. As regras de negócio ficam na [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), com métrica versionada escrita com o cliente, e o acesso é por MCP, API e o BI do cliente. *"A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."* Não ativa campanha nem tem painel. Plataforma em operação em mais de 40 contas ativas. **Para quem:** operação com várias fontes, sem time de dados, que quer IA sobre um número defensável.
 
 ### 2. RudderStack
 
@@ -153,4 +153,4 @@ Não testei nenhuma das 14 plataformas em conta real; tudo vem do que cada forne
 
 ---
 
-Se o seu CDP dispara bem e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=cdp-para-ecommerce&utm_content=texto), sem compromisso de contrato.
+Se o seu CDP dispara bem e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.cdp-para-ecommerce.texto), sem compromisso de contrato.

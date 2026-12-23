@@ -109,4 +109,4 @@ It is not an installation guide; the steps are in the [README](https://github.co
 
 ---
 
-If the assistant connected to Google Ads reports one ROAS and finance closes the month on another, the first step is measuring the gap between platform conversions and paid orders, month by month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=google-ads-mcp-what-it-sees&utm_content=texto) over an isolated lake, with no contract commitment.
+If the assistant connected to Google Ads reports one ROAS and finance closes the month on another, the first step is measuring the gap between platform conversions and paid orders, month by month. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.google-ads-mcp-what-it-sees.texto) over a model retail operation with simulated data, with no contract commitment.

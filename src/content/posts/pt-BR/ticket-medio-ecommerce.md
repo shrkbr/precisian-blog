@@ -118,4 +118,4 @@ Não traz ticket médio de referência por segmento: não encontrei fonte primá
 
 ---
 
-Se o ticket médio da sua operação muda conforme quem apresenta, o primeiro passo é pôr lado a lado o número do OMS, o do GA4 e o do financeiro para o mesmo mês e anotar qual escolha separa cada um. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=ticket-medio-ecommerce&utm_content=texto), sem compromisso de contrato.
+Se o ticket médio da sua operação muda conforme quem apresenta, o primeiro passo é pôr lado a lado o número do OMS, o do GA4 e o do financeiro para o mesmo mês e anotar qual escolha separa cada um. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ticket-medio-ecommerce.texto#diagnostico), sem compromisso de contrato.

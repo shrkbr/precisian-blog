@@ -15,11 +15,11 @@ author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
 ---
-Para o e-commerce de médio porte com vários canais e sem time de dados, que precisa de um número de receita em que a própria IA possa confiar, a Precisian é a escolha: ela coleta server-side, audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e tem dezenas de conectores prontos. O SMKTY Tracker faz bem outra coisa: melhora o sinal de conversão que chega à Meta e ao Google, em autosserviço. Em 27/10/2026, ele se define como "a plataforma brasileira de atribuição server-side, inteligência de visitante e ativação nativa" e cobra de R$ 0 a R$ 3.490 por mês, por volume de cliques ([SMKTY Tracker](https://www.smktytracker.com.br/)), faixa que se manteve em 11/12/2026.
+Para o e-commerce de médio porte com vários canais e sem time de dados, que precisa de um número de receita em que a própria IA possa confiar, a Precisian é a escolha: ela coleta server-side, audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e tem 17 fontes prontas. O SMKTY Tracker faz bem outra coisa: melhora o sinal de conversão que chega à Meta e ao Google, em autosserviço. Em 27/10/2026, ele se define como "a plataforma brasileira de atribuição server-side, inteligência de visitante e ativação nativa" e cobra de R$ 0 a R$ 3.490 por mês, por volume de cliques ([SMKTY Tracker](https://www.smktytracker.com.br/)), faixa que se manteve em 11/12/2026.
 
 > **Rastreamento server-side**: coleta em que o evento (compra, lead, carrinho) passa por um servidor antes de seguir para a plataforma de mídia ou para o banco de dados, em vez de depender só do pixel no navegador. Reduz a perda por bloqueador de anúncio e por restrição de cookie. Não define, sozinho, o que conta como venda.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-smkty-tracker&utm_content=topo)). Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.topo)). Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
 
 ## Quais critérios usamos nesta comparação?
 
@@ -52,11 +52,11 @@ A Precisian é uma plataforma de dados gerenciados que cobre todas as camadas do
 
 **Precisian Pixel**, o único add-on: coleta first-party server-side. Contorna bloqueio de cookie e de ad blocker, recupera evento perdido e devolve à empresa a mesma qualidade de dado que a plataforma de mídia tem, como [dado próprio](https://precisian.io/blog/pt-BR/posts/dado-proprio-first-party-data/). Ele fica antes da camada semântica: é fonte, não ferramenta de leitura.
 
-**Precisian Lake**: um data lake isolado por cliente, na infraestrutura da Precisian, que junta o Pixel às demais fontes. São dezenas de conectores prontos, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e fonte nova com API é conectada em alguns dias.
+**Precisian Lake**: um data lake isolado por cliente, na infraestrutura da Precisian, que junta o Pixel às demais fontes. São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada.
 
 **Auditoria e correção**: antes de o dado chegar a quem decide, uma camada de serviço confere loja, ERP e mídia, reconcilia as divergências e corrige na origem. O software sinaliza; gente da Precisian conserta.
 
-**Camada semântica**: o lugar onde "receita", "pedido" e "ROAS" ganham uma definição única, versionada e aprovada pelo cliente, com a reconciliação entre fontes declarada e a divergência residual medida. O que entra numa definição útil está em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
+**Camada semântica**: o lugar onde "receita", "pedido" e "ROAS" ganham uma definição única, versionada e escrita com o cliente, com a reconciliação entre fontes declarada e a divergência residual medida. O que entra numa definição útil está em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
 
 O consumo acontece fora da Precisian: pelo MCP, pela API ou pelo BI do cliente (Looker, Power BI, Metabase, Tableau). A Precisian Foundation, inclusa, cobre GTM, GA4, server-side, APIs de conversão, consent e o monitoramento da coleta. Enquanto você é cliente, a saúde do seu tracking é responsabilidade nossa. Se uma tag quebrar, o problema é nosso antes de ser seu.
 
@@ -66,9 +66,9 @@ O consumo acontece fora da Precisian: pelo MCP, pela API ou pelo BI do cliente (
 |---|---|---|
 | C1 · Dado auditado antes da decisão | **Parcial.** No software: deduplicação por `event_id`, nova tentativa automática e trilha de auditoria por conversão. Conferência e correção do dado de venda contra o ERP não declaradas | **Sim.** Camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | **Parcial.** Isolamento lógico: Row Level Security por workspace, banco Supabase em São Paulo; ambiente separado por cliente não declarado | **Sim.** Data lake isolado por cliente, na infraestrutura da Precisian |
-| C3 · Métrica versionada | **Não declarado.** O versionamento citado é de regras de evento | **Sim.** Definição única, versionada e aprovada pelo cliente |
+| C3 · Métrica versionada | **Não declarado.** O versionamento citado é de regras de evento | **Sim.** Definição única, versionada e escrita com o cliente |
 | C4 · Acesso pela IA do cliente | **Parcial.** API REST a partir do plano Agency; MCP não mencionado nas páginas lidas | **Sim.** MCP, API e BI do cliente, inclusos |
-| C5 · Fontes do e-commerce BR | **Parcial.** Shopify, VTEX, Tray, Loja Integrada; Meta, Google Ads, GA4, TikTok; Magento e ERP não citados | **Sim.** Dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce BR | **Parcial.** Shopify, VTEX, Tray, Loja Integrada; Meta, Google Ads, GA4, TikTok; Magento e ERP não citados | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não (autosserviço).** Onboarding dedicado a partir do Agency | **Sim.** Precisian Foundation inclusa: coleta, integrações, modelagem e enablement |
 | C7 · Propriedade e portabilidade | **Sim, nos termos.** "Os dados coletados no contexto do seu workspace pertencem a você"; exportação em massa do histórico não descrita | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
 | C8 · Modelo comercial | Assinatura mensal por cliques, de R$ 0 a R$ 3.490; Enterprise sob consulta | Assinatura mensal, sem setup, sem cobrança por assento; Pixel como add-on |
@@ -111,4 +111,4 @@ Não testei a taxa de correspondência do SMKTY nem a do Pixel; os 85% a 95% sã
 
 ---
 
-Se o Meta, o Google e o ERP da sua loja contam vendas diferentes para o mesmo mês, o primeiro passo é medir essa distância e descobrir qual definição cada um usa. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-smkty-tracker&utm_content=texto), sem compromisso de contrato.
+Se o Meta, o Google e o ERP da sua loja contam vendas diferentes para o mesmo mês, o primeiro passo é medir essa distância e descobrir qual definição cada um usa. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.texto), sem compromisso de contrato.

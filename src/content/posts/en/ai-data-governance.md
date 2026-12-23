@@ -128,4 +128,4 @@ The AI RMF is under revision, so subcategory numbers quoted here may move in the
 
 And it leaves model training and cross-border transfers aside. For the Brazilian side of that question, see the post on [LGPD and AI with customer data](https://precisian.io/blog/pt-BR/posts/lgpd-ia-dados-de-cliente/) (in Portuguese).
 
-If your AI policy says who may use the agent but not what it may read, the first step is to list what it reaches today, table by table, and compare that with what it should reach. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ai-data-governance&utm_content=texto) over an isolated lake, with no contract commitment.
+If your AI policy says who may use the agent but not what it may read, the first step is to list what it reaches today, table by table, and compare that with what it should reach. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.ai-data-governance.texto) over a model retail operation with simulated data, with no contract commitment.

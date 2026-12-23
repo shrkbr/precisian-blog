@@ -115,4 +115,4 @@ Organic Instagram data sits outside that MCP; what the [Instagram Graph API](htt
 
 LinkedIn's side of the same permission question is in [LinkedIn MCP server](https://precisian.io/blog/en/posts/linkedin-mcp-server/).
 
-If your team's agent already adds Meta conversions to Google's and calls the result revenue, the first step is measuring the gap between that sum and what your store booked in the same month. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=meta-ads-mcp-permissions&utm_content=texto) over an isolated lake, with no contract commitment.
+If your team's agent already adds Meta conversions to Google's and calls the result revenue, the first step is measuring the gap between that sum and what your store booked in the same month. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.meta-ads-mcp-permissions.texto) over a model retail operation with simulated data, with no contract commitment.

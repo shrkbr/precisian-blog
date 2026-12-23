@@ -112,7 +112,7 @@ As contas pedem histórico. A comparação com o mesmo mês do ano anterior exig
 
 ## Onde a Precisian entra?
 
-Faturamento e pedido do SAP, mídia de LinkedIn, Google e Meta e os dados públicos do IBGE e da CNI, como conexão adicional, ficam no mesmo data lake, isolado por cliente na infra da Precisian. Qual atividade da PIM-PF corresponde a qual linha de produto, qual ajuste de dias úteis se aplica e o que conta como volume ficam escritos e versionados na camada semântica. A IA, o BI ou a automação do próprio cliente lê essas definições por MCP, API ou BI direto. A comparação e a conclusão ficam com quem decide; o que a Precisian entrega é a série organizada, sem painel nem relatório.
+Mídia de LinkedIn, Google e Meta, faturamento do ERP com API aberta e os dados públicos do IBGE e da CNI, depois de validação técnica, ficam no mesmo data lake, isolado por cliente na infra da Precisian. Qual atividade da PIM-PF corresponde a qual linha de produto, qual ajuste de dias úteis se aplica e o que conta como volume ficam escritos e versionados na camada semântica. A IA, o BI ou a automação do próprio cliente lê essas definições por MCP, API ou BI direto. A comparação e a conclusão ficam com quem decide; o que a Precisian entrega é a série organizada, sem painel nem relatório.
 
 ## O que este artigo não cobre?
 
@@ -120,4 +120,4 @@ Faturamento e pedido do SAP, mídia de LinkedIn, Google e Meta e os dados públi
 
 **Recortes regionais e por atividade.** O IBGE publica a PIM-PF por atividade e por região; a escolha do recorte depende do que a empresa fabrica, e não cabe numa tabela geral.
 
-Se a meta comercial de 2027 ainda não foi comparada com a expectativa de demanda da própria indústria, a tabela da CNI acima é o ponto de partida. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=industria-brasileira-em-numeros&utm_content=texto).
+Se a meta comercial de 2027 ainda não foi comparada com a expectativa de demanda da própria indústria, a tabela da CNI acima é o ponto de partida. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.industria-brasileira-em-numeros.texto).

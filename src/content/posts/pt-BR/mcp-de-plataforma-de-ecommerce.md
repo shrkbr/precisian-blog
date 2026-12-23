@@ -12,7 +12,7 @@ citations: ["https://developers.vtex.com/docs/guides/vtex-developer-mcp", "https
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://pt.wikipedia.org/wiki/Com%C3%A9rcio_eletr%C3%B4nico", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
-cta: demo
+cta: newsletter
 ---
 Existe, mas quase nenhum responde a pergunta que o lojista faz. Na documentação oficial consultada em 14/10/2026, a VTEX publica dois servidores MCP, um de documentação ([VTEX Developer MCP](https://developers.vtex.com/docs/guides/vtex-developer-mcp)) e um de atendimento ([CX Platform MCP](https://developers.vtex.com/docs/guides/connect-the-vtex-cx-platform-mcp)), e nenhum dos dois lê pedido. A Nuvemshop tem um que lê venda. Os da Shopify trabalham para quem compra. Nenhum dos três cruza venda com custo de mídia por canal.
 
@@ -112,4 +112,4 @@ Não avalia servidores MCP de comunidade um a um, porque eles mudam toda semana 
 
 ---
 
-Se o seu assistente responde faturamento e você não sabe dizer qual status, qual data e se tem frete, o primeiro passo é medir a diferença entre esse número e o do ERP num mês fechado. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-de-plataforma-de-ecommerce&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu assistente responde faturamento e você não sabe dizer qual status, qual data e se tem frete, o primeiro passo é medir a diferença entre esse número e o do ERP num mês fechado. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-de-plataforma-de-ecommerce.texto).

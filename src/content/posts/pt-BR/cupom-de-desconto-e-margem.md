@@ -93,7 +93,7 @@ A Black Friday concentra todos esses problemas na mesma semana, com o dado sob a
 
 **Quando não há histórico de preço.** Elasticidade se mede comparando períodos com preços diferentes. Se o preço praticado não foi guardado com data, a pergunta "quanto o desconto moveu a venda" fica sem base, e nenhum modelo recupera o que não foi registrado.
 
-Política de desconto e comissão continuam com a loja; a Precisian cuida do dado que a conta exige. Pedido (VTEX, Shopify ou Magento), custo do ERP, mídia e GA4 vão para um data lake isolado por cliente, na infraestrutura dela, e "venda com cupom", "cliente novo" e "margem depois do desconto" ficam escritos e versionados na camada semântica. Quem paga a comissão pode perguntar, pelo assistente de IA ligado por MCP ou pelo BI, "quantos pedidos com o código do influenciador chegaram por busca paga?", e as duas respostas saem da mesma definição.
+Política de desconto e comissão continuam com a loja; a Precisian cuida do dado que a conta exige. Pedido (VTEX ou Magento), custo do ERP, mídia e GA4 vão para um data lake isolado por cliente, na infraestrutura dela, e "venda com cupom", "cliente novo" e "margem depois do desconto" ficam escritos e versionados na camada semântica. Quem paga a comissão pode perguntar, pelo assistente de IA ligado por MCP ou pelo BI, "quantos pedidos com o código do influenciador chegaram por busca paga?", e as duas respostas saem da mesma definição.
 
 ## O que este artigo não cobre?
 
@@ -101,4 +101,4 @@ Não traz o percentual de pedidos com cupom no e-commerce brasileiro, que não l
 
 Este post faz parte da série sobre [dados de marketing no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/); a venda que volta depois do checkout está em [devolução no e-commerce](https://precisian.io/blog/pt-BR/posts/devolucao-no-ecommerce-e-roas/).
 
-Se o cupom do influenciador bate meta todo mês e a margem não acompanha, cruze o código com a origem de cada pedido antes de renovar o acordo. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=cupom-de-desconto-e-margem&utm_content=texto), sem compromisso de contrato.
+Se o cupom do influenciador bate meta todo mês e a margem não acompanha, cruze o código com a origem de cada pedido antes de renovar o acordo. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.cupom-de-desconto-e-margem.texto#diagnostico), sem compromisso de contrato.

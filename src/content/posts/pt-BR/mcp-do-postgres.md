@@ -12,7 +12,7 @@ citations: ["https://github.com/modelcontextprotocol/servers", "https://github.c
 about: ["https://en.wikipedia.org/wiki/Model_Context_Protocol", "https://en.wikipedia.org/wiki/PostgreSQL", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Para dar acesso ao Postgres para a IA sem abrir escrita, a trava tem que estar no banco, não no servidor MCP. O servidor de referência do repositório oficial do MCP, `@modelcontextprotocol/server-postgres`, se apresentava como "read-only access to PostgreSQL databases", foi arquivado em 29/05/2025 e a versão 0.6.2 do npm segue sem a correção de uma injeção que saía da transação só-leitura ([Datadog Security Labs](https://securitylabs.datadoghq.com/articles/mcp-vulnerability-case-study-SQL-injection-in-the-postgresql-mcp-server/), 21/08/2025). Mesmo assim, o pacote teve 140.645 downloads entre 04 e 10/11/2026 ([npm](https://api.npmjs.org/downloads/point/last-week/@modelcontextprotocol/server-postgres)).
 
@@ -125,4 +125,4 @@ Não é tutorial de instalação de nenhum servidor; o passo a passo muda a cada
 
 ---
 
-Se o assistente da sua operação já consulta o Postgres, o primeiro passo é rodar `SELECT current_user;` pela conexão dele e ver se a resposta é o usuário da aplicação. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=mcp-do-postgres&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o assistente da sua operação já consulta o Postgres, o primeiro passo é rodar `SELECT current_user;` pela conexão dele e ver se a resposta é o usuário da aplicação. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.mcp-do-postgres.texto).

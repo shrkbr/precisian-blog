@@ -129,4 +129,4 @@ And it does not treat attribution modelling as retention, though the two interac
 
 ---
 
-What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=marketing-data-retention-how-long&utm_content=texto).
+What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.marketing-data-retention-how-long.texto).

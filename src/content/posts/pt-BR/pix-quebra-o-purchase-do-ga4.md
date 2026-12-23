@@ -1,5 +1,5 @@
 ---
-title: "O Pix quebra o evento de compra do GA4, e o problema não é lentidão"
+title: "Venda no Pix não aparece no GA4: causa e correção"
 description: "O Pix liquida em até 40 segundos, mas a cobrança pode viver 30 dias. O GA4 só aceita retroagir evento em 72 horas."
 slug: "pix-quebra-o-purchase-do-ga4"
 lang: "pt-BR"
@@ -125,4 +125,4 @@ O canal que leva a confirmação do servidor até o GA4, com os prazos de 48 e 7
 
 O que o Mercado Pago devolve de um Pix pendente, aprovado ou estornado está em [API do Mercado Pago](https://precisian.io/blog/pt-BR/posts/api-do-mercado-pago/).
 
-Se o seu GA4 fecha o mês acima da plataforma, separe por meio de pagamento antes de investigar qualquer outra coisa. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=pix-quebra-o-purchase-do-ga4&utm_content=texto), sem compromisso de contrato.
+Se o seu GA4 fecha o mês acima da plataforma, separe por meio de pagamento antes de investigar qualquer outra coisa. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.pix-quebra-o-purchase-do-ga4.texto#diagnostico), sem compromisso de contrato.

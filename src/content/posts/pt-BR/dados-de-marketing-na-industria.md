@@ -104,7 +104,7 @@ Quatro passos, nesta ordem. Os três primeiros são de dado; só o quarto envolv
 
 **4. Deixar a pergunta para quem decide.** A IA, o BI ou a automação da própria indústria lê as definições e faz a conta. Quem pergunta é o comercial, o trade ou o financeiro, cada um com o mesmo número.
 
-Na Precisian, faturamento e pedido do SAP, leads do RD Station, mídia de Google Ads, Meta e LinkedIn e pedidos de VTEX ou Shopify entram num data lake isolado por cliente, na infra da Precisian; o sell-out de distribuidor e varejo e os dados de outros ERPs entram como conexão adicional. As definições ficam na camada semântica, versionadas, e a IA, o BI ou a automação do cliente consulta por MCP, API ou BI direto. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo. Painel, relatório e leitura ficam fora do escopo: a Precisian entrega o dado com significado para quem vai perguntar.
+Na Precisian, leads do RD Station, mídia de Google Ads, Meta e LinkedIn e pedidos de VTEX ou Magento entram num data lake isolado por cliente, na infra da Precisian. ERP e sell-out de distribuidor e varejo podem entrar quando a origem tem API aberta, depois de uma validação técnica. As definições ficam na camada semântica, versionadas, e a IA, o BI ou a automação do cliente consulta por MCP, API ou BI direto. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo. Painel, relatório e leitura ficam fora do escopo: a Precisian entrega o dado com significado para quem vai perguntar.
 
 ## O que dados de marketing na indústria não são?
 
@@ -134,4 +134,4 @@ Na Precisian, faturamento e pedido do SAP, leads do RD Station, mídia de Google
 
 **Tamanho do e-commerce B2B no Brasil.** Não há número primário com metodologia declarada; o que existe é o dado de canal da Cetic.br.
 
-Se a sua indústria avalia a mídia pelo faturamento ao distribuidor, o primeiro passo é pôr o sell-in e o sell-out da mesma região e do mesmo trimestre lado a lado e ver quanto da diferença é estoque. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=dados-de-marketing-na-industria&utm_content=texto), sem compromisso de contrato.
+Se a sua indústria avalia a mídia pelo faturamento ao distribuidor, o primeiro passo é pôr o sell-in e o sell-out da mesma região e do mesmo trimestre lado a lado e ver quanto da diferença é estoque. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-na-industria.texto#diagnostico), sem compromisso de contrato.

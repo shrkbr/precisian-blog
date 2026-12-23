@@ -141,4 +141,4 @@ That last case is where Precisian sits. We run the ingestion, keep each client's
 
 It doesn't cover saved queries, exports, caching configuration or conversion and cumulative metric types. It doesn't quote dbt plan prices, which the pages read here don't list. It describes dbt v1.12 syntax; older projects using `measures` look different. And the illustrative YAML and the $100,000 month are synthetic, not from any client.
 
-If your dbt project lists more than one metric called revenue, compile them side by side and look at the `WHERE` clause and the date column before anyone connects an agent. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=dbt-semantic-layer&utm_content=texto) over an isolated lake, with no contract commitment.
+If your dbt project lists more than one metric called revenue, compile them side by side and look at the `WHERE` clause and the date column before anyone connects an agent. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.dbt-semantic-layer.texto) over a model retail operation with simulated data, with no contract commitment.

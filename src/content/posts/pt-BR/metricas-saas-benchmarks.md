@@ -98,10 +98,10 @@ O benchmark que serve como régua é a série da sua própria empresa, com a fó
 
 ## Onde a Precisian entra?
 
-A Precisian monta, por cliente, um data lake isolado na infraestrutura dela, com mídia (Google Ads, Meta, LinkedIn), GA4 e RD Station; o billing entra como conexão adicional. A fórmula de NRR, GRR e CAC payback que a empresa escolheu fica escrita e versionada na camada semântica, e a série histórica é lida pela IA, pelo BI ou pela automação do próprio cliente, por MCP, API ou BI direto. A Precisian não entrega painel.
+A Precisian monta, por cliente, um data lake isolado na infraestrutura dela, com mídia (Google Ads, Meta, LinkedIn), GA4 e RD Station; o billing entra como conexão por API aberta. A fórmula de NRR, GRR e CAC payback que a empresa escolheu fica escrita e versionada na camada semântica, e a série histórica é lida pela IA, pelo BI ou pela automação do próprio cliente, por MCP, API ou BI direto. A Precisian não entrega painel.
 
 ## O que este artigo não cobre?
 
 Não traz as medianas gerais de NRR e CAC payback do High Alpha: elas estão só em gráfico, no PDF, e não conseguimos lê-las como texto. Não traz a NRR mediana geral da Benchmarkit de 2026, que não aparece na página aberta. E não usa o relatório da Paddle nem o "State of the Cloud" da Bessemer: o primeiro não publica medianas de retenção nos trechos abertos, e não encontramos edição de 2025 ou 2026 do segundo.
 
-Quando sair um benchmark brasileiro de retenção com amostra e metodologia, ele entra aqui. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=metricas-saas-benchmarks&utm_content=texto).
+Quando sair um benchmark brasileiro de retenção com amostra e metodologia, ele entra aqui. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.metricas-saas-benchmarks.texto).

@@ -105,4 +105,4 @@ Não confirma se o Safari remove o `gclid` especificamente. O WebKit descreve a 
 
 Não trata de campanhas de app, que, segundo o Google, "não respeitam" o auto-tagging, nem do `dclid` do Campaign Manager.
 
-Se a sua operação compra Google Ads e vende por Pix, boleto ou WhatsApp, o primeiro passo é verificar se o `gclid` chega até o registro do pedido ou morre no cookie do navegador. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=gclid&utm_content=texto).
+Se a sua operação compra Google Ads e vende por Pix, boleto ou WhatsApp, o primeiro passo é verificar se o `gclid` chega até o registro do pedido ou morre no cookie do navegador. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.gclid.texto).

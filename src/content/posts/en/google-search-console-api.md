@@ -132,10 +132,10 @@ The GA4 comparison has its own list of causes (privacy, processing, the 2-to-3-d
 
 ## Where does Precisian fit?
 
-Search Console isn't on Precisian's list of native connectors; it comes into the lake as an additional connection, next to native sources such as Google Analytics and Google Ads. The data lands in a lake isolated per client on Precisian's infrastructure, and the Lake keeps the history of the whole contract, beyond what the source platforms offer. Which clicks count as organic, how the control total relates to the query rows, and how Search Console reconciles with GA4 sessions are written and versioned in the semantic layer, and the client's AI, BI or automation reads them through MCP, API or a direct BI connection.
+Search Console is one of Precisian's native connectors, next to Google Analytics and Google Ads. The data lands in a lake isolated per client on Precisian's infrastructure, and the Lake keeps the history of the whole contract, beyond what the source platforms offer. Which clicks count as organic, how the control total relates to the query rows, and how Search Console reconciles with GA4 sessions are written and versioned in the semantic layer, and the client's AI, BI or automation reads them through MCP, API or a direct BI connection.
 
 ## What does this article not cover?
 
 MCP servers for Search Console, and which ones exist, are covered in [Google Search Console MCP](https://precisian.io/blog/en/posts/google-search-console-mcp/). Paid search queries come from a different API: see [Google Ads API](https://precisian.io/blog/en/posts/google-ads-api/). We also don't cover the Testing Tools API or the write operations on sites and sitemaps.
 
-Add one call with no dimensions for the same day to your next load and record how much of it your query rows account for. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=google-search-console-api&utm_content=texto).
+Add one call with no dimensions for the same day to your next load and record how much of it your query rows account for. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.google-search-console-api.texto).

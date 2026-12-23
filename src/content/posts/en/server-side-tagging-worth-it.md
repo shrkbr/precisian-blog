@@ -129,4 +129,4 @@ And it does not claim Google's endpoint trips WebKit's cloaking detector. It cla
 
 ---
 
-If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=server-side-tagging-worth-it&utm_content=texto), with no contract commitment.
+If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.server-side-tagging-worth-it.texto), with no contract commitment.

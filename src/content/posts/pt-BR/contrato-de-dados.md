@@ -113,4 +113,4 @@ Também não afirma que um padrão concorrente foi descontinuado em favor do ODC
 
 E não recomenda ferramenta. A matriz acima muda conforme as plataformas evoluem, e a própria documentação do dbt avisa que ela vai mudar. A pergunta que não muda é outra: o que no seu contrato trava o build hoje, e o que só está escrito?
 
-O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=contrato-de-dados&utm_content=texto).
+O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.contrato-de-dados.texto).

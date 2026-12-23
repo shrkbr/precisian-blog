@@ -124,4 +124,4 @@ Não compara ferramentas de catálogo nem de documentação. Não mostra a imple
 
 ---
 
-Se a IA da sua empresa responde "receita" e ninguém sabe dizer qual das receitas ela usou, o primeiro passo é medir quantas definições do mesmo número circulam hoje. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=dicionario-de-dados-de-marketing&utm_content=texto).
+Se a IA da sua empresa responde "receita" e ninguém sabe dizer qual das receitas ela usou, o primeiro passo é medir quantas definições do mesmo número circulam hoje. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.dicionario-de-dados-de-marketing.texto).

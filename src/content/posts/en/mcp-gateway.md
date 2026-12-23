@@ -97,7 +97,7 @@ Four cases where it doesn't apply, or isn't enough.
 
 **Metrics nobody owns.** If the business hasn't decided what revenue means, no access layer will decide it for them. The gateway just documents the disagreement better.
 
-Precisian doesn't sell a gateway. What it delivers sits upstream: a data lake isolated per client on Precisian's infrastructure, plus a semantic layer with client-approved definitions, reachable through the client's own MCP client, API or BI tool. If your only problem is governing access to MCP servers for generic tools like Slack, Jira or GitHub, a gateway solves it and Precisian isn't the answer.
+Precisian doesn't sell a gateway. What it delivers sits upstream: a data lake isolated per client on Precisian's infrastructure, plus a semantic layer with definitions written with the client, reachable through the client's own MCP client, API or BI tool. If your only problem is governing access to MCP servers for generic tools like Slack, Jira or GitHub, a gateway solves it and Precisian isn't the answer.
 
 ## What doesn't this article cover?
 
@@ -105,4 +105,4 @@ It doesn't rank gateways or compare pricing. The market moves too fast for a dur
 
 ---
 
-If your agent answers "revenue" with a different number than finance, the first step is to count how many revenue definitions its tools expose today. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=mcp-gateway&utm_content=texto).
+If your agent answers "revenue" with a different number than finance, the first step is to count how many revenue definitions its tools expose today. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.mcp-gateway.texto).

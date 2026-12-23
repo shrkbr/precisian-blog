@@ -115,4 +115,4 @@ Não diz qual é o ROAS certo para o seu segmento, porque a resposta depende da 
 
 ---
 
-Se o ROAS que o time comemora não fecha com a margem que o financeiro enxerga, o primeiro passo é escrever qual receita e qual gasto entram em cada conta e medir a distância entre os dois números. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=o-que-e-roas&utm_content=texto).
+Se o ROAS que o time comemora não fecha com a margem que o financeiro enxerga, o primeiro passo é escrever qual receita e qual gasto entram em cada conta e medir a distância entre os dois números. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.o-que-e-roas.texto).

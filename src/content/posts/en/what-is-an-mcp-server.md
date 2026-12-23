@@ -98,4 +98,4 @@ It doesn't cover client-side features such as sampling, elicitation and roots, w
 
 Where Gemini accepts MCP servers, and how each surface confirms tool calls, is in [Gemini MCP](https://precisian.io/blog/en/posts/gemini-mcp/).
 
-If you're about to connect an assistant to sales or ad data, start by running `tools/list` against the server and asking which of those tools could write, and which metric definition each one applies. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=what-is-an-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If you're about to connect an assistant to sales or ad data, start by running `tools/list` against the server and asking which of those tools could write, and which metric definition each one applies. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.what-is-an-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

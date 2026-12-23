@@ -109,7 +109,7 @@ Em cinco situações, nenhuma configuração resolve.
 
 ## Onde a Precisian entra?
 
-Mídia (Google Ads, Meta, LinkedIn), analytics e CRM entram no lake isolado por cliente, na infraestrutura da Precisian; billing e outros CRMs entram como conexões adicionais. A camada semântica registra a unidade da atribuição (conta, não contato), a regra de cada etapa e a janela própria da empresa, com versão. A IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel, modelo de atribuição pronto nem a leitura; entrega o dado que permite fazer a conta acima sem depender da janela de ninguém. O mapa das fontes de um SaaS B2B está em [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
+Mídia (Google Ads, Meta, LinkedIn), analytics e CRM entram no lake isolado por cliente, na infraestrutura da Precisian; billing e outros CRMs entram como conexões por API aberta. A camada semântica registra a unidade da atribuição (conta, não contato), a regra de cada etapa e a janela própria da empresa, com versão. A IA, o BI ou a automação do próprio cliente consulta por MCP, API ou BI direto. A Precisian não entrega painel, modelo de atribuição pronto nem a leitura; entrega o dado que permite fazer a conta acima sem depender da janela de ninguém. O mapa das fontes de um SaaS B2B está em [dados de marketing em SaaS B2B](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-em-saas/).
 
 ## O que este artigo não cobre?
 
@@ -121,4 +121,4 @@ O que um agente consegue ler das campanhas do LinkedIn, e com qual permissão, e
 
 Como tirar oportunidade e valor do CRM pela API está em [API do Salesforce](https://precisian.io/blog/pt-BR/posts/api-do-salesforce/).
 
-Se os contratos da sua empresa fecham meses depois do primeiro clique, o primeiro passo é rodar a consulta acima e saber que fração deles cabe em alguma janela. [Veja a pergunta deste post respondida sobre um lake de verdade](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=atribuicao-b2b-ciclo-longo&utm_content=texto), sem compromisso de contrato.
+Se os contratos da sua empresa fecham meses depois do primeiro clique, o primeiro passo é rodar a consulta acima e saber que fração deles cabe em alguma janela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.atribuicao-b2b-ciclo-longo.texto#diagnostico), sem compromisso de contrato.

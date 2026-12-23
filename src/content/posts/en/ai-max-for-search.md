@@ -121,4 +121,4 @@ It doesn't cover AI Max for Shopping campaigns or Search campaigns for travel, a
 
 It doesn't say whether you can decline the February 2027 auto-upgrade, because Google's announcement doesn't describe that option.
 
-If your campaign gained conversions after AI Max, the first step is counting how many your store booked, across the whole account rather than one campaign. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=ai-max-for-search&utm_content=texto), with no contract commitment.
+If your campaign gained conversions after AI Max, the first step is counting how many your store booked, across the whole account rather than one campaign. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.ai-max-for-search.texto), with no contract commitment.

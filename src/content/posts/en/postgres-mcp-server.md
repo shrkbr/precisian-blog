@@ -127,4 +127,4 @@ It isn't an install guide for any server; those steps change every release and l
 
 When the database sits behind Metabase, its official MCP server is covered in [Metabase MCP server](https://precisian.io/blog/en/posts/metabase-mcp-server/).
 
-If an assistant already queries your Postgres, the first step is to run `SELECT current_user;` over its connection and see whether the answer is your app user. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=postgres-mcp-server&utm_content=texto) over an isolated lake, with no contract commitment.
+If an assistant already queries your Postgres, the first step is to run `SELECT current_user;` over its connection and see whether the answer is your app user. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.postgres-mcp-server.texto) over a model retail operation with simulated data, with no contract commitment.

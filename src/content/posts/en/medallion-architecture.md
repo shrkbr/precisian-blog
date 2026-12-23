@@ -99,4 +99,4 @@ It doesn't compare table formats (Delta, Iceberg, Parquet), ingestion frequency 
 
 ---
 
-If your team already has a gold layer and marketing and finance still land on different revenue, start by listing how many gold tables compute revenue and which status filter each one applies. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=medallion-architecture&utm_content=texto).
+If your team already has a gold layer and marketing and finance still land on different revenue, start by listing how many gold tables compute revenue and which status filter each one applies. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.medallion-architecture.texto).

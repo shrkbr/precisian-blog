@@ -94,4 +94,4 @@ Não confirma a observação da ferramenta de SEO [Oncrawl](https://www.oncrawl.
 
 Não trata de anúncios do Shopping pagos, que seguem o `gclid`.
 
-Se o GA4 da sua loja mostra a mesma página de produto repetida com `srsltid`, o primeiro passo é trocar a dimensão do relatório e conferir para onde aponta o canonical. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=srsltid&utm_content=texto).
+Se o GA4 da sua loja mostra a mesma página de produto repetida com `srsltid`, o primeiro passo é trocar a dimensão do relatório e conferir para onde aponta o canonical. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.srsltid.texto).

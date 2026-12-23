@@ -102,4 +102,4 @@ It doesn't explain how to organize raw data into bronze, silver and gold layers.
 
 It doesn't cover real-time pipelines, or reverse ETL beyond the definition.
 
-If your marketing, ops and finance teams open the same order and come back with three revenue figures, the question to settle is where the rule each transformation applies is written down. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=etl-vs-elt&utm_content=texto).
+If your marketing, ops and finance teams open the same order and come back with three revenue figures, the question to settle is where the rule each transformation applies is written down. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.etl-vs-elt.texto).

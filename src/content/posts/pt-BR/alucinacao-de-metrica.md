@@ -88,4 +88,4 @@ Não cobre implementação em ferramenta específica, nem comparação entre for
 
 E há um limite honesto no dado citado: o teste de abril mede acurácia com e sem contexto semântico. Ele não publica uma taxa isolada de alucinação por modelo, então este artigo não afirma nenhuma. Quem precisar desse recorte vai ter que medir na própria operação.
 
-Se dois relatórios da sua empresa divergem e ninguém sabe qual está certo, o primeiro passo é inventariar quais definições estão implícitas, antes de escolher qualquer agente. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=alucinacao-de-metrica&utm_content=texto).
+Se dois relatórios da sua empresa divergem e ninguém sabe qual está certo, o primeiro passo é inventariar quais definições estão implícitas, antes de escolher qualquer agente. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.alucinacao-de-metrica.texto).

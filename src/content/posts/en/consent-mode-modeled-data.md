@@ -128,4 +128,4 @@ And it does not assert Google's modelling methodology beyond what the documentat
 
 ---
 
-If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=consent-mode-modeled-data&utm_content=texto), with no contract commitment.
+If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.consent-mode-modeled-data.texto), with no contract commitment.

@@ -133,7 +133,7 @@ On extraction:
 4. **Use the async report for history** and download the file within the five minutes.
 5. **Match browser and server events.** The Conversions API (`POST /ad_accounts/{ad_account_id}/events`, up to *"5,000 calls per minute per ad account"*) deduplicates when *"the `eventID` from a browser or app event"* matches *"the `event_id` in the corresponding server event"* ([Track conversions in the API](https://developers.pinterest.com/docs/track-conversions/track-conversions-in-the-api/), read December 8, 2026). It is the same logic behind [what Meta's Conversions API recovers and what it doesn't](https://precisian.io/blog/en/posts/meta-conversions-api-limits/). The analytics columns we read are aggregates and carry no `event_id`, so matching Pinterest to store orders still happens by day, campaign and value.
 
-Pinterest is one of Precisian's native connectors. Its spend and checkouts sit in a lake isolated per client, on Precisian's infrastructure, beside Shopify, Magento or VTEX orders and the Meta, TikTok and Google Ads pulls. Currency, window, time zone and the checkout that answers each question are versioned definitions in the semantic layer, and the client's own AI, BI or automation queries them over MCP, API or direct BI.
+Pinterest is one of Precisian's native connectors. Its spend and checkouts sit in a lake isolated per client, on Precisian's infrastructure, beside Magento or VTEX orders and the Meta, TikTok and Google Ads pulls. Currency, window, time zone and the checkout that answers each question are versioned definitions in the semantic layer, and the client's own AI, BI or automation queries them over MCP, API or direct BI.
 
 ## When can't it be fixed?
 
@@ -155,4 +155,4 @@ Pinterest is one of Precisian's native connectors. Its spend and checkouts sit i
 
 The same question for Reddit is in [Reddit Ads API](https://precisian.io/blog/en/posts/reddit-ads-api/).
 
-If your Pinterest checkouts don't line up with Shopify, rerun one closed month with explicit windows, `conversion_report_time=TIME_OF_CONVERSION` and `reporting_timezone=AD_ACCOUNT_TIME_ZONE`, and measure how much of the gap closes. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=pinterest-ads-api&utm_content=texto), with no contract commitment.
+If your Pinterest checkouts don't line up with Shopify, rerun one closed month with explicit windows, `conversion_report_time=TIME_OF_CONVERSION` and `reporting_timezone=AD_ACCOUNT_TIME_ZONE`, and measure how much of the gap closes. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.pinterest-ads-api.texto), with no contract commitment.

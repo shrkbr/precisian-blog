@@ -96,4 +96,4 @@ It doesn't cover paid Shopping ads, which run on `gclid`.
 
 ChatGPT appends its own parameter to outbound links, covered in [What is utm_source=chatgpt.com?](https://precisian.io/blog/en/posts/utm-source-chatgpt-com/).
 
-If your GA4 page report shows the same product page repeated with `srsltid`, the first step is to switch the report dimension and check where your canonical tag points. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-srsltid&utm_content=texto).
+If your GA4 page report shows the same product page repeated with `srsltid`, the first step is to switch the report dimension and check where your canonical tag points. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-is-srsltid.texto).

@@ -113,4 +113,4 @@ It doesn't say whether `wbraid` is unique per click. I found no statement from G
 
 It doesn't confirm whether the list of campaign types that support `gbraid` still holds: the page dates from March 2023.
 
-If you buy Google Ads and a large share of your traffic comes from iPhones, the first step is to open a recent order and check whether the `gbraid` or `wbraid` from the landing URL was saved with it. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?utm_source=blog&utm_medium=cta&utm_campaign=what-is-gbraid&utm_content=texto).
+If you buy Google Ads and a large share of your traffic comes from iPhones, the first step is to open a recent order and check whether the `gbraid` or `wbraid` from the landing URL was saved with it. What changed, what broke and what Precisian's research measured lands every two weeks, on Thursdays, in [Precisian's newsletter](https://precisian.io/en/newsletter?origem=blog.what-is-gbraid.texto).

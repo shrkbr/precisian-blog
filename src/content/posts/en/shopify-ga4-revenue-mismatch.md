@@ -121,4 +121,4 @@ If your GA4 numbers come from the API, the response warnings that move them are 
 
 Which Order fields carry the refunded total, and why only 60 days come back by default, is in [Shopify API](https://precisian.io/blog/en/posts/shopify-api/).
 
-If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a real lake](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=shopify-ga4-revenue-mismatch&utm_content=texto), with no contract commitment.
+If the platform's number and finance's number don't match in your operation, the first step is measuring the gap between them, month by month. [See this article's question answered on a model retail operation with simulated data](https://precisian.io/en/demo?origem=blog.shopify-ga4-revenue-mismatch.texto), with no contract commitment.

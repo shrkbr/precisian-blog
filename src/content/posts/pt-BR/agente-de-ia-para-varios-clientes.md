@@ -12,7 +12,7 @@ citations: ["https://openai.com/index/march-20-chatgpt-outage/", "https://develo
 about: ["https://pt.wikipedia.org/wiki/Multilocat%C3%A1rio", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
-cta: demo
+cta: newsletter
 ---
 Uma agência que usa o mesmo agente de IA para vários clientes mistura dados por três caminhos operacionais, e nenhum deles exige atacante: o contexto de um cliente que sobra na conversa do outro, um cache que guarda resposta sem o cliente na chave, e uma credencial única que alcança todas as contas. Em março de 2023, um cache compartilhado expôs dados de pagamento de 1,2% dos assinantes do ChatGPT Plus a outros usuários ([OpenAI](https://openai.com/index/march-20-chatgpt-outage/)).
 
@@ -106,4 +106,4 @@ E não substitui o contrato. O que o acordo com cada cliente deve dizer sobre us
 
 ---
 
-Se o seu agente roda com o token da MCC e você não sabe qual cliente ele consultou ontem, o primeiro passo é medir quantas credenciais e quantos projetos ele realmente usa. [Veja um MCP governado respondendo](https://precisian.io/demonstracao?utm_source=blog&utm_medium=cta&utm_campaign=agente-de-ia-para-varios-clientes&utm_content=texto) sobre um lake isolado, sem compromisso de contrato.
+Se o seu agente roda com o token da MCC e você não sabe qual cliente ele consultou ontem, o primeiro passo é medir quantas credenciais e quantos projetos ele realmente usa. O que mudou, o que quebrou e o que a pesquisa da Precisian mediu chega a cada quinze dias, às quintas, na [newsletter da Precisian](https://precisian.io/newsletter?origem=blog.agente-de-ia-para-varios-clientes.texto).

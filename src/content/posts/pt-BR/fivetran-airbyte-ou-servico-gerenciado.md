@@ -19,7 +19,7 @@ Para um e-commerce brasileiro, a escolha entre Fivetran e Airbyte costuma ser de
 
 > **Ferramenta de ELT**: software que extrai dado das fontes (plataformas de mídia, loja, ERP), carrega num destino (data lake ou data warehouse) e deixa a transformação para depois do carregamento.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=fivetran-airbyte-ou-servico-gerenciado&utm_content=topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 Esta peça decide **ferramenta**. Se a dúvida ainda é de arquitetura, montar com peças ou contratar o conjunto, ela foi tratada em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/), e não repito aqui a conta de armazenamento e consulta.
 
@@ -124,4 +124,4 @@ Não compara Stitch, Hevo, Matillion nem a biblioteca dlt. Não traz a tarifa po
 
 ---
 
-Se a sua dúvida é quanto custa ter VTEX, Mercado Livre e mídia modelados sem montar um time para isso, o primeiro passo é listar quais conectores você precisaria manter. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=fivetran-airbyte-ou-servico-gerenciado&utm_content=texto), sem compromisso de contrato.
+Se a sua dúvida é quanto custa ter VTEX, Mercado Livre e mídia modelados sem montar um time para isso, o primeiro passo é listar quais conectores você precisaria manter. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.texto), sem compromisso de contrato.

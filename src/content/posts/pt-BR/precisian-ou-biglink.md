@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o e-commerce médio que já usa IA, a Precisian é a escolha certa entre as duas: ela audita e corrige o dado antes de ele virar decisão e entrega o número pronto para o Claude, o ChatGPT ou o BI que a empresa já tem. A Biglink faz bem outra coisa: uma tela pronta com agente de IA dentro, para quem ainda não tem IA nem BI. Em 27/10/2026, a [página de preços da Biglink](https://biglink.io/pricing) mostrava planos de R$ 399,99 a R$ 2.375,99 por mês no compromisso anual, com painel e o Agente Biglink IA incluídos.
 
-> **Resumo para quem decide.** A Precisian publica o preço: plano único a partir de R$ 3.000/mês, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-biglink&utm_content=topo)). Os poucos casos em que a Biglink é a escolha certa estão na seção "Quando escolher a Biglink e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-biglink.topo)). Os poucos casos em que a Biglink é a escolha certa estão na seção "Quando escolher a Biglink e não a Precisian?", abaixo.
 
 ## Quem é a Biglink e o que ela entrega?
 
@@ -33,7 +33,7 @@ O plano mais alto inclui ainda modelagem de mix de marketing e plano de mídia, 
 
 ## Quem é a Precisian e onde a entrega dela termina?
 
-A Precisian é a camada entre os sistemas do cliente e a IA que ele já contratou. Ela cobre todas as camadas do dado: coleta, integração, lake isolado por cliente, auditoria e correção, [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) e acesso por MCP, API e BI. Antes de o dado chegar a quem decide, uma camada de serviço audita, reconcilia e corrige na origem: o software sinaliza, gente da Precisian conserta. Depois, receita, pedido e ROAS ficam definidos uma vez, versionados e aprovados pelo cliente. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
+A Precisian é a camada entre os sistemas do cliente e a IA que ele já contratou. Ela cobre todas as camadas do dado: coleta, integração, lake isolado por cliente, auditoria e correção, [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) e acesso por MCP, API e BI. Antes de o dado chegar a quem decide, uma camada de serviço audita, reconcilia e corrige na origem: o software sinaliza, gente da Precisian conserta. Depois, receita, pedido e ROAS ficam definidos uma vez, com o seu time, e versionados. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
 
 A Precisian não tem painel nem chat próprio e não opera mídia, por escolha de produto: a tela fica com o cliente ou com um parceiro dele.
 
@@ -43,7 +43,7 @@ Declaro os critérios antes da tabela para que você possa discordar deles. São
 
 1. **Dado auditado antes da decisão.** Alguém confere e corrige o dado (divergência entre fontes, tag quebrada, venda duplicada) antes de ele chegar a quem decide?
 2. **Dado isolado por cliente.** Ambiente separado ou banco compartilhado entre clientes?
-3. **Definição de métrica versionada.** Existe um lugar onde "receita" está escrita, versionada e aprovada pelo cliente?
+3. **Definição de métrica versionada.** Existe um lugar onde "receita" está escrita com o cliente e versionada?
 4. **Acesso pela IA do próprio cliente.** O Claude ou o ChatGPT da empresa chega ao dado (MCP, API) sem passar pelo painel do fornecedor?
 5. **Fontes do e-commerce brasileiro.** VTEX, Magento, ERP e mídia.
 6. **Quem opera o dado.** Gente do fornecedor cuida de coleta, integração e modelagem, ou o cliente opera sozinho?
@@ -58,9 +58,9 @@ A qualidade do painel e a do agente ficaram de fora: a Precisian não oferece ne
 |---|---|---|
 | C1 · Dado auditado antes da decisão | **Parcial.** O agente tem detector de anomalias, que alerta; a correção da coleta (GTM, Conversions API) está no AdOps do ProServices, vendido à parte | **Sim.** Camada de serviço que audita, reconcilia e corrige o dado na origem antes de ele virar decisão. O software sinaliza; gente da Precisian conserta |
 | C2 · Dado isolado por cliente | **Parcial.** "Isolamento de dados por organização via Row-Level Security" (FAQ da home). Sub-workspaces de parceiro com "dados, integrações e usuários completamente separados" | **Sim.** Data lake isolado por cliente, não multi-tenant, na infraestrutura da Precisian |
-| C3 · Definição de métrica versionada | **Não declarado.** Nenhuma página nem os termos falam de camada semântica ou de definição versionada | **Sim.** Camada semântica com definição única, versionada, com autor e data, aprovada pelo cliente |
+| C3 · Definição de métrica versionada | **Não declarado.** Nenhuma página nem os termos falam de camada semântica ou de definição versionada | **Sim.** Camada semântica com definição única, versionada, com autor e data, escrita com o cliente |
 | C4 · Acesso pela IA do próprio cliente | **Não declarado** para MCP. **Parcial** para API: "API de integração" aparece no plano Studio de parceiros. Exportação em PDF (Starter) e CSV (Pro em diante) | **Sim.** MCP, API e BI do cliente, inclusos. Sem front próprio |
-| C5 · Fontes do e-commerce brasileiro | **Parcial.** Google Ads, Meta, TikTok, GA4, Shopify, Nuvemshop, Mercado Livre (beta), Omie, Conta Azul; VTEX a partir do Pro. Magento não encontrado | **Sim.** Dezenas de conectores prontos (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e fonte nova com API conectada em alguns dias |
+| C5 · Fontes do e-commerce brasileiro | **Parcial.** Google Ads, Meta, TikTok, GA4, Shopify, Nuvemshop, Mercado Livre (beta), Omie, Conta Azul; VTEX a partir do Pro. Magento não encontrado | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Plataforma em autosserviço; operação humana no ProServices, vendido à parte | **Sim.** Precisian Foundation inclusa: coleta, server-side, sustentação, modelagem com o cliente e conexão da IA dele |
 | C7 · Propriedade e portabilidade | **Parcial.** Exportação "mediante solicitação" até o cancelamento (termos 8.5); sem obrigação de manter dados depois (14.7) | **Sim.** "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
 | C8 · Modelo comercial | Assinatura com preço público e créditos de IA: Starter R$ 399,99, Pro R$ 1.399,99, Pro Max R$ 2.375,99 por mês no anual; Custom sob consulta | Assinatura mensal, sem setup e sem cobrança por assento. Preço em [precisian.io/precos](https://precisian.io/precos) |
@@ -117,4 +117,4 @@ Não testei o Agente Biglink IA nem a qualidade das respostas dele, nem o detect
 
 ---
 
-Se a IA que a sua empresa já usa devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?utm_source=blog&utm_medium=cta&utm_campaign=precisian-ou-biglink&utm_content=texto), sem compromisso de contrato.
+Se a IA que a sua empresa já usa devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biglink.texto), sem compromisso de contrato.

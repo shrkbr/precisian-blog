@@ -118,4 +118,4 @@ It does not compare MCP server implementations, and it does not cover the networ
 
 It also does not quantify how many production deployments get this wrong. The two measurements cited here are preprints with published samples, and I label them as such; the percentages that circulate from security vendors without a sample size or method are not included, because a round number without a denominator is not evidence.
 
-If you are about to give an agency access to your data through an agent, the first question is not which server to run. It is which role the connection uses. [Watch a governed MCP answer](https://precisian.io/en/demo?utm_source=blog&utm_medium=cta&utm_campaign=per-tenant-isolation-mcp&utm_content=texto) over an isolated lake, with no contract commitment.
+If you are about to give an agency access to your data through an agent, the first question is not which server to run. It is which role the connection uses. [Watch a governed MCP answer](https://precisian.io/en/demo?origem=blog.per-tenant-isolation-mcp.texto) over a model retail operation with simulated data, with no contract commitment.
