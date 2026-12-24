@@ -1,128 +1,135 @@
 ---
-title: "Venda no Pix não aparece no GA4: causa e correção"
-description: "O Pix liquida em até 40 segundos, mas a cobrança pode viver 30 dias. O GA4 só aceita retroagir evento em 72 horas."
+title: "Pix não aparece no GA4: por que a venda some e como corrigir"
+description: "O cliente paga no app do banco e não volta à página que dispara a compra. Veja como medir a perda no Pix e enviar a venda pelo servidor no prazo."
 slug: "pix-quebra-o-purchase-do-ga4"
 lang: "pt-BR"
 translationKey: "pix-breaks-ga4-purchase"
 publishedAt: 2026-10-08
+updatedAt: 2026-12-24
 tags: ["pix", "ga4", "divergencia-de-dados"]
 draft: false
-llmSummary: "O GA4 dispara o evento de compra no carregamento da página de confirmação, não na confirmação do pagamento. Uma cobrança Pix pode ser configurada para até 30 dias, enquanto o Measurement Protocol do GA4 só aceita retroagir evento em 72 horas. Dois limites documentados que não conversam."
-citations: ["https://bacen.github.io/pix-api/", "https://developers.google.com/analytics/devguides/collection/ga4/set-up-ecommerce", "https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events", "https://www.mercadopago.com.br/developers/pt/docs/checkout-api-orders/payment-integration/pix", "https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada", "https://docs.stripe.com/payments/pix/accept-a-payment.md"]
+llmSummary: "A venda no Pix some do GA4 quando o cliente paga no app do banco e não abre a página de confirmação, onde a tag de compra dispara. A correção é enviar o purchase pelo servidor na confirmação do pagamento, em até 24 horas do início da sessão para manter a origem."
+citations: ["https://bacen.github.io/pix-api/", "https://developers.google.com/analytics/devguides/collection/ga4/set-up-ecommerce", "https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events", "https://developers.google.com/analytics/devguides/collection/protocol/ga4/use-cases", "https://support.google.com/analytics/answer/12313109", "https://developers.vtex.com/docs/guides/payments-integration-payment-app", "https://developers.vtex.com/docs/guides/payments-integration-pix-instant-payments-in-brazil", "https://www.mercadopago.com.br/developers/pt/docs/checkout-api-orders/payment-integration/pix", "https://docs.stripe.com/payments/pix/accept-a-payment.md?payment-ui=checkout"]
 about: ["https://pt.wikipedia.org/wiki/Pix", "https://precisian.io"]
 author: "Gabriel Sorato"
-readingTimeMinutes: 8
+readingTimeMinutes: 9
 cta: regua
 ---
-O Pix liquida em no máximo 40 segundos, limite que o Banco Central impõe no [Manual de Tempos do Pix](https://www.bcb.gov.br/estabilidadefinanceira/pix), e transações que passam dele são rejeitadas. O que quebra a receita do GA4 não é a liquidação: é a **cobrança**, que nasce ativa e pode ficar assim por horas ou dias antes de alguém pagar. O GA4 dispara o evento de compra no carregamento da página de confirmação, não na chegada do dinheiro.
+A venda no Pix não aparece no GA4 quando o cliente paga no aplicativo do banco e não volta para a loja. A tag de compra costuma disparar quando a página de confirmação abre, e essa página nunca abriu. O dinheiro entrou, o pedido existe e o GA4 não soube. A correção é enviar a compra pelo servidor, a partir da confirmação do pagamento.
 
-> **Cobrança Pix (`cob`)**: objeto criado antes do pagamento, que nasce com status `ATIVA` e só vira `CONCLUIDA` quando a liquidação acontece. A notificação ao lojista é assíncrona, por webhook.
+Existe também o erro contrário, em que o GA4 conta um Pix que ninguém pagou. Os dois podem acontecer na mesma loja e se esconder um atrás do outro.
 
-## O Pix é rápido. Então por que o número fica errado?
+## Por que a venda no Pix some do GA4?
 
-Porque velocidade de liquidação e momento de pagamento são coisas diferentes, e só a primeira é rápida.
+Porque o pagamento acontece fora do navegador. No cartão, o cliente digita, a compra é autorizada e a página de confirmação abre na sequência. No Pix, ele copia o código, troca de aplicativo, paga e muitas vezes fecha tudo ali.
 
-O [Manual de Tempos do Pix](https://www.bcb.gov.br/estabilidadefinanceira/pix), versão 7.0, estabelece que o limite máximo para uma ordem enviada ao canal primário do SPI é de **40 segundos**, e que "transações que não forem liquidadas dentro desse limite de tempo serão rejeitadas". Os acordos de nível de serviço são ainda mais apertados em etapas específicas: a autorização pelo PSP do recebedor tem alvo de 1,4 segundo na mediana e 2,3 segundos no percentil 95.
+O tutorial do Google para o evento `purchase`, lido em 24 de dezembro de 2026, sugere colocá-lo na [página de confirmação ou no clique do botão de compra](https://developers.google.com/analytics/devguides/collection/ga4/set-up-ecommerce). Nos dois casos quem dispara é o navegador do cliente. O tutorial não trata de pagamento que se confirma depois.
 
-Nada disso ajuda, porque o relógio que importa começa antes. A especificação oficial da API Pix define o campo `calendario.expiracao` como "tempo de expiração da cobrança, representado em segundos a partir da data de criação", com **valor padrão de 3600**, uma hora ([Banco Central](https://bacen.github.io/pix-api/)). Durante essa hora, o QR Code existe, o pedido existe, e o dinheiro não.
+O que decide se a sua venda some ou sobra é o momento em que a página de confirmação abre no Pix:
 
-E a confirmação chega por webhook, sobre o qual a mesma especificação diz: "cada PSP estabelece seu próprio SLA para execução do callback". Não há garantia de latência definida pelo Banco Central nessa etapa.
-
-## Quanto tempo a receita fica indefinida?
-
-Depende de quem processa o seu pagamento, e a variação é enorme.
-
-| Origem | Expiração da cobrança |
+| Quando a página de confirmação abre | O que acontece com o GA4 |
 |---|---|
-| Especificação do Banco Central | **3.600 s** (1 hora), padrão |
-| Stripe | padrão **4 horas**; configurável de 10 s a **3 dias** |
-| Mercado Pago | padrão **24 horas**; configurável de 30 minutos a **30 dias** |
-| Nuvem Pago | de 15 minutos a **48 horas** |
+| Só depois do pagamento, com o QR Code na tela anterior | Quem paga e não volta **some** |
+| Assim que o QR Code é gerado | Quem gera e não paga **sobra** |
 
-Fontes: [Banco Central](https://bacen.github.io/pix-api/), [Stripe](https://docs.stripe.com/payments/pix/accept-a-payment.md), [Mercado Pago](https://www.mercadopago.com.br/developers/pt/docs/checkout-api-orders/payment-integration/pix) e [Nuvemshop](https://atendimento.nuvemshop.com.br/pt_BR/formas-de-pagamento-e-parcelamento/qual-o-prazo-de-vencimento-do-boleto-e-pix-no-nuvem-pago).
+Na VTEX, o QR Code pode aparecer dentro do checkout, em um aplicativo de pagamento. Quando ele fecha, a página de pedido concluído abre se o status for ["approved" ou "undefined"](https://developers.vtex.com/docs/guides/payments-integration-payment-app), e "undefined" quer dizer que o pagamento ainda não foi autorizado nem negado. A mesma loja pode, então, cair nos dois casos, conforme o conector de pagamento.
 
-Não existe "o padrão do Pix". Existe o padrão do seu provedor, e quase ninguém sabe qual é o dele. Essa janela é a largura da sua incerteza de receita, e ela foi configurada uma vez, provavelmente por outra pessoa.
+## Como descobrir qual é o seu caso em 15 minutos?
 
-## O que o GA4 documenta sobre pedido não pago?
+Faça três compras de teste com Pix, todas de valor baixo, com o modo de depuração da tag ativo e o DebugView do GA4 aberto.
 
-Nada. E verifiquei isso em três páginas oficiais antes de afirmar.
+1. **Pague e volte.** Gere o Pix no computador, pague pelo celular e espere a página mudar. Veja se o `purchase` chega uma vez, com o valor certo.
+2. **Pague e não volte.** Gere o Pix, feche a aba e só então pague. Se a venda aparecer na plataforma e não no GA4, você achou a perda.
+3. **Gere e não pague.** Se o `purchase` chegar mesmo assim, o GA4 está contando Pix não pago.
 
-A orientação do Google é colocar o evento de compra "na página do seu site onde alguém faz uma compra. Por exemplo, você poderia adicionar o evento na página de confirmação que aparece quando alguém faz uma compra", disparando "quando a página carrega" ([Google](https://developers.google.com/analytics/devguides/collection/ga4/set-up-ecommerce)).
+Depois meça o tamanho com os pedidos reais. Exporte da plataforma os pedidos no Pix de uma semana fechada, com ID e status, e procure cada ID no [relatório de transações do GA4](https://support.google.com/analytics/answer/15227167).
 
-O modelo documentado é: **página de confirmação igual a compra**. O gatilho é o carregamento da página, não o dinheiro.
+| Situação do pedido | Está no GA4 | Leitura |
+|---|---|---|
+| Pago | Sim | Certo |
+| Pago | Não | Venda que sumiu |
+| Expirado sem pagamento | Sim | Venda que nunca existiu |
+| Expirado sem pagamento | Não | Certo |
 
-Em nenhuma das páginas oficiais de e-commerce do GA4 há orientação sobre pedido pendente, pagamento não confirmado, confirmação assíncrona ou pedido cancelado antes do pagamento. Não é que a recomendação seja ruim, é que a situação não está prevista. O modelo foi desenhado para cartão, onde autorização e confirmação praticamente coincidem.
+Some também o valor de cada linha, e não só a quantidade. Poucos pedidos perdidos podem esconder muita receita, se forem os maiores. Guarde a tabela com a data: ela é a medida de antes, para provar depois que a correção funcionou.
 
-## Por que 72 horas é um teto absoluto?
+Faça a mesma tabela para o cartão. Se a taxa de pedidos pagos que faltam for parecida nos dois, o problema é da tag inteira, e a conferência está em [VTEX e GA4 não batem](https://precisian.io/blog/pt-BR/posts/vtex-ga4-nao-batem/). Se faltar muito mais no Pix, a causa mais provável é o retorno à loja, e os testes 1 e 2 confirmam.
 
-Porque é o limite documentado para registrar um evento com data retroativa, e ele fecha o argumento.
+## Por que olhar só o total esconde o problema?
 
-A documentação do Measurement Protocol é explícita: "events and user properties can be backdated up to 72 hours". Com a validação padrão, o protocolo aceita o evento mas **sobrescreve o timestamp para 72 horas atrás**; com validação estrita, rejeita ([Google](https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events)).
+Porque a venda que some e a que sobra se compensam.
 
-Agora junte com a tabela acima. O Mercado Pago permite configurar uma cobrança Pix válida por até **30 dias**. O GA4 aceita retroagir **72 horas**.
+> Exemplo sintético, com números redondos: a loja recebeu 1.000 pedidos no Pix, 800 foram pagos e 200 expiraram. O GA4 mostra 790 compras no Pix. Parece uma diferença de 10 pedidos, pouco mais de 1%.
 
-Qualquer Pix pago depois de três dias é, por construção da ferramenta, impossível de registrar no GA4 no momento correto. Não é falha de implementação nem de fornecedor: são dois limites documentados que não conversam. E quem envia o evento assim mesmo não recebe erro, recebe o evento carimbado com a data errada.
+> No cruzamento por ID, 640 das 790 compras são pedidos pagos e 150 são Pix expirado. Faltam 160 vendas reais, 20% do que foi pago, e sobram 150 vendas que nunca aconteceram. O total quase certo escondia 310 pedidos errados.
 
-## Como a plataforma resolve, e o analytics não?
+O estrago vai além do relatório. Se o Google Ads importa a compra do GA4, o lance automático pode aprender com quem não pagou e ignorar quem pagou. A campanha que traz gente que gera Pix e desiste parece melhor do que é.
 
-Rodando dois relógios em vez de um.
+## Quanto tempo um Pix pode ficar sem pagamento?
 
-A VTEX documenta a diferença de forma direta: para cartão, o pedido é aprovado "quando a adquirente valida o saldo e os dados do cartão"; para Pix e boleto, "a marcação ocorre somente após a confirmação de pagamento" ([VTEX](https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada)).
+Depende do provedor. O Pix em si é rápido: o Banco Central fixa [40 segundos como tempo máximo](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IX_ManualdeTemposdoPix.pdf) para a transação no canal primário. O que demora é o cliente. A cobrança fica aberta até vencer, e o prazo é uma configuração.
 
-A plataforma sabe que existem dois regimes e trata cada um no seu tempo. O GA4 tem um gatilho só, e ele é o carregamento de uma página.
+| Onde | Prazo da cobrança Pix |
+|---|---|
+| [Banco Central](https://bacen.github.io/pix-api/), especificação da API Pix 2.11.0 | padrão de 86.400 segundos, ou 24 horas |
+| [VTEX](https://developers.vtex.com/docs/guides/payments-integration-pix-instant-payments-in-brazil), orientação ao provedor | de 15 a 60 minutos |
+| [Stripe](https://docs.stripe.com/payments/pix/accept-a-payment.md?payment-ui=checkout) | padrão de 4 horas, até 14 dias |
+| [Mercado Pago](https://www.mercadopago.com.br/developers/pt/docs/checkout-api-orders/payment-integration/pix) | padrão de 24 horas, de 30 minutos a 30 dias |
+| [Nuvem Pago](https://atendimento.nuvemshop.com.br/pt_BR/formas-de-pagamento-e-parcelamento/qual-o-prazo-de-vencimento-do-boleto-e-pix-no-nuvem-pago) | de 15 minutos a 48 horas |
 
-A Nuvemshop registra o outro lado do mesmo problema, no atendimento: quando o status não muda, "quer dizer que o pagamento ainda não foi confirmado", e sobre a notificação do intermediário, "isso nem sempre acontece em tempo real" ([Nuvemshop](https://atendimento.nuvemshop.com.br/pt_BR/status-dos-pedidos/o-status-da-minha-venda-nao-mudou-por-que)).
+Prazo curto e prazo longo pedem decisões diferentes. Descubra o seu no painel do provedor. Esse prazo define se a correção da próxima seção alcança todos os pedidos ou só uma parte.
 
-O resultado prático é o que todo diretor de e-commerce brasileiro já viu: o GA4 fecha o mês mais alto que a plataforma, e a diferença some quando alguém separa por meio de pagamento.
+## Como corrigir o purchase do Pix?
 
-## Como saber se isso está acontecendo com você?
+Envie a compra pelo servidor quando o pagamento for confirmado, usando o [Measurement Protocol](https://precisian.io/blog/pt-BR/posts/measurement-protocol-ga4/), a porta do GA4 para eventos que não vêm do navegador. Um aviso antes de começar: a [página do Google](https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events) mantém o protocolo no ar, sem plano de desligar, mas recomenda a Data Manager API para integração nova entre servidores. Peça ao desenvolvedor para avaliar as duas. A sequência para passar ao desenvolvedor:
 
-Três verificações, e a primeira responde quase tudo.
+1. **No checkout, guarde a identidade da visita junto do pedido.** São dois valores do GA4: `client_id` e `session_id`. Eles precisam vir da tag. O Google avisa para [não inventar um `session_id` no servidor](https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events), porque isso abre uma sessão sem origem. Guarde também a escolha de consentimento do cliente e respeite-a no envio.
+2. **Escute a confirmação do provedor.** O aviso chega por webhook. No [Mercado Pago](https://www.mercadopago.com.br/developers/pt/docs/checkout-api-orders/payment-integration/pix), por exemplo, o pedido fica em `action_required` até o cliente pagar. Envie a compra só quando o status final for de pago.
+3. **Mande o `purchase` com o mesmo ID do pedido.** Se a tag também disparar, o GA4 [descarta a compra repetida](https://support.google.com/analytics/answer/12313109) do mesmo usuário com o mesmo `transaction_id`.
+4. **Valide no relatório com um pedido pago.** O Google responde com sucesso mesmo quando o conteúdo do evento está errado, então a resposta do servidor não prova que a venda entrou.
+5. **Só então desligue a tag de compra do navegador para o Pix.** Mantenha para o cartão. Se desligar antes, você fica sem nenhuma venda de Pix no GA4 no intervalo.
+6. **Repita as três compras de teste.** A segunda tem de aparecer e a terceira não.
 
-**Separe a receita por meio de pagamento, nos dois sistemas.** Compare cartão contra cartão e Pix contra Pix, na mesma janela. Se o cartão bate razoavelmente e o Pix diverge muito, você achou a causa sem precisar investigar mais nada. É o teste de maior retorno e leva o tempo de montar dois relatórios.
+Se a plataforma ou o provedor já oferece envio pelo servidor, pergunte em que momento ele dispara. "Pedido criado" e "pagamento aprovado" dão resultados opostos no Pix.
 
-**Olhe o fechamento de mês por dia.** O descasamento se concentra na virada: pedidos gerados nos últimos dias do mês e pagos no mês seguinte aparecem em meses diferentes em cada sistema. Se a divergência é maior nos últimos dias do mês do que no meio, é temporal, não de coleta.
+## Qual é o prazo para o GA4 aceitar a venda atrasada?
 
-**Conte pedidos, não só valor.** Valor divergente pode ser definição de receita, frete, imposto, desconto. Contagem de pedidos divergente é mais específica: significa que os dois sistemas discordam sobre quais vendas existem, que é exatamente o sintoma de cobrança contada antes do pagamento.
+São três prazos independentes, descritos na [página de envio do Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events). O primeiro é o que mais pesa para quem compra mídia.
 
-Se as três apontarem para o Pix, a correção é de gatilho e não de tag: o evento precisa sair do navegador e passar a sair da confirmação.
+| Prazo | O que você perde depois dele |
+|---|---|
+| 24 horas do início da sessão | A venda deixa de herdar origem, mídia e campanha da visita |
+| 48 horas do evento original no navegador | O GA4 pode não juntar a venda à visita na atribuição de conversão |
+| 72 horas do fato | A data real se perde: se você a informar, ela é trocada por 72 horas atrás; se não informar, vale a hora do envio |
 
-## E o pedido que expira sem ser pago?
+O prazo de 24 horas exige mais uma condição: se você informar o horário do evento, ele precisa cair [entre o começo e o fim da sessão](https://developers.google.com/analytics/devguides/collection/protocol/ga4/use-cases).
 
-Esse é o lado que quase ninguém mede, e é o mais desconfortável.
+Com Pix que vence em uma hora, a correção cobre quase tudo. Com cobrança aberta por dias, uma parte vai entrar sem origem ou com data errada. Encurtar o vencimento reduz essa parte, se a operação aceitar.
 
-Quando a cobrança expira, o dinheiro nunca entrou. Mas o evento de compra já foi disparado no carregamento da página de confirmação, horas ou dias antes. Do ponto de vista do GA4, aquela venda aconteceu.
+## E o boleto, tem o mesmo problema?
 
-A plataforma sabe que não aconteceu, porque o pedido nunca chegou a aprovado. O analytics não sabe, porque ninguém o avisou, e não existe, no modelo documentado, um evento de "a compra que eu registrei não se concretizou". Há o evento de reembolso, mas reembolso é outra coisa: pressupõe que o dinheiro entrou e voltou.
+Tem, e com prazo pior. No Nuvem Pago, por exemplo, o cliente tem [até 3 dias úteis para pagar, e a compensação pode levar até 5 dias úteis](https://atendimento.nuvemshop.com.br/pt_BR/formas-de-pagamento-e-parcelamento/qual-o-prazo-de-vencimento-do-boleto-e-pix-no-nuvem-pago). Isso passa das 72 horas que o GA4 aceita para trás.
 
-O resultado é uma inflação silenciosa e estrutural, proporcional à fatia de Pix da operação e à taxa de expiração, que, como veremos, ninguém publica.
+Enviar o boleto pelo servidor na confirmação ainda registra a venda, só que com a data do envio e sem garantia de origem. Se o boleto pesa na sua loja, defina com o time uma das duas leituras e não troque no meio do ano: boleto conta quando é gerado, com o não pago descontado depois, ou conta quando a compensação é confirmada. Para o fechamento financeiro, use a plataforma.
 
-## Como corrigir na sua operação?
+## O que fazer com o Pix que já entrou como venda e expirou?
 
-Quatro movimentos, do mais barato ao mais estrutural.
+Na [referência de eventos do GA4](https://developers.google.com/analytics/devguides/collection/ga4/reference/events) não há um evento para "a compra não se concretizou". O mais próximo é o `refund`, que [reduz a receita de compra](https://support.google.com/analytics/answer/15227167) quando enviado com o ID do pedido. Ele tem um efeito colateral: a métrica Transações [conta também os reembolsos](https://support.google.com/analytics/answer/13428834). Depois de usá-lo, acompanhe Compras de e-commerce (Ecommerce purchases), que conta só o `purchase`.
 
-**Descubra a sua janela de expiração.** É um campo de configuração no seu provedor. Saber se ela é de uma hora ou de trinta dias muda completamente o tamanho do problema, e a resposta leva cinco minutos.
+Prefira não deixar entrar. Para o histórico, crie uma anotação no GA4 com a data da correção e não compare o Pix de antes com o de depois. Avise também quem cuida das campanhas: o número de conversões vai mudar naquele dia sem que a venda tenha mudado, e uma meta de ROAS calibrada no número antigo precisa ser revista.
 
-**Pare de disparar compra no carregamento da página de confirmação para Pix.** Para cartão o padrão funciona. Para Pix, a página de confirmação aparece antes do pagamento, que é exatamente o descasamento.
+## Que venda no Pix continua fora do GA4?
 
-**Dispare a partir do webhook de confirmação**, não do navegador. O evento deixa de ser client-side e passa a acompanhar o dinheiro, respeitando o teto de 72 horas, que agora você conhece.
+A do cliente que recusou o consentimento e a que nasceu fora do site, como a cobrança enviada por WhatsApp. O Pix pago depois dos prazos até entra, mas sem origem confiável. Esses pedidos existem na plataforma e no provedor de pagamento, e é de lá que o total da venda precisa sair.
 
-**Reconcilie o que passar do teto na camada de dados.** Pix pago no quinto dia não tem conserto no GA4. Ele tem conserto no lugar onde o pedido e o pagamento repousam juntos, que é o mesmo trabalho que resolve [a divergência entre GA4 e plataforma](https://precisian.io/blog/pt-BR/posts/vtex-ga4-nao-batem/), um [lake isolado](https://precisian.io/demonstracao) onde a definição de receita é escrita uma vez e lida por todos.
+O que o provedor devolve de um Pix pendente, pago ou estornado está em [API do Mercado Pago](https://precisian.io/blog/pt-BR/posts/api-do-mercado-pago/).
 
-Nada disso é exclusividade de quem vende mal. Operações grandes e bem instrumentadas convivem com o mesmo descasamento, porque ele nasce de uma decisão de desenho tomada antes do Pix existir: o evento de compra marca a chegada numa página, e por quinze anos isso foi um bom proxy do dinheiro. Deixou de ser em 2020, no Brasil, e a documentação ainda não acompanhou.
+## Quantos Pix gerados não são pagos no Brasil?
 
-## O que este artigo não cobre?
+Não temos esse número: as páginas do Banco Central e dos provedores citadas aqui não o trazem. Use o da sua loja, que sai da tabela de situação do pedido lá em cima.
 
-Não traz a taxa de Pix gerado e nunca pago, e não é por falta de procura.
+## E se cada área usar uma regra de venda?
 
-O Banco Central publica chaves, usuários, transações por município, transações por finalidade e estatísticas de fraude. **Não publica cobranças geradas contra cobranças pagas, nem taxa de expiração.** Os provedores também não publicam agregado. Toda porcentagem que circula sobre abandono de Pix vem de fornecedor com interesse na resposta.
+Aí o Pix volta a dar três totais, mesmo com a tag certa. A Precisian junta o pedido da loja e o evento do GA4 em um lake isolado por cliente e escreve com o time do cliente a regra do que conta como venda: gerado, pago ou faturado. O número sai igual por MCP, por API ou no BI da empresa. A página [GA4, loja e ERP não batem](https://precisian.io/numeros-que-batem) mostra a conta por causa.
 
-Vale registrar o que isso significa: nem o Banco Central sabe quantos Pix gerados nunca são pagos, e é exatamente esse conjunto que está dentro do seu relatório de receita do GA4, contado como venda.
-
-Também não trago o recorte de Pix por finalidade de compra. O campo existe na base aberta do Banco Central, confirmei o schema, e as consultas à entidade devolveram erro de servidor em todas as variações que tentei. O dado existe e está publicado; eu não consegui extraí-lo, e prefiro dizer isso a estimar.
-
-O canal que leva a confirmação do servidor até o GA4, com os prazos de 48 e 72 horas, está em [Measurement Protocol do GA4](https://precisian.io/blog/pt-BR/posts/measurement-protocol-ga4/).
-
-O que o Mercado Pago devolve de um Pix pendente, aprovado ou estornado está em [API do Mercado Pago](https://precisian.io/blog/pt-BR/posts/api-do-mercado-pago/).
-
-Se o seu GA4 fecha o mês acima da plataforma, separe por meio de pagamento antes de investigar qualquer outra coisa. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.pix-quebra-o-purchase-do-ga4.texto#diagnostico), sem compromisso de contrato.
+As três compras de teste dizem se o seu Pix some, sobra ou faz as duas coisas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.pix-quebra-o-purchase-do-ga4.texto#diagnostico), sem compromisso de contrato.
