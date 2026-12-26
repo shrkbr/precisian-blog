@@ -133,7 +133,7 @@ The full comparison with Airbyte and managed options is in [Fivetran alternative
 
 When the cost you cannot predict is people. Fivetran moves data into your destination; modeling net revenue, monitoring loads and maintaining the warehouse remain your team's work. If nobody on the team does that today, a per-row price is the smaller part of the cost, which is the argument in [build or buy a data lake](https://precisian.io/blog/en/posts/build-vs-buy-data-lake/).
 
-Precisian is one such platform: ingestion, a data lake isolated per client on our infrastructure, a semantic layer with versioned metric definitions, and access through MCP, API or your own BI. It bills a monthly subscription with no setup fee and no per-seat charge. The infrastructure is ours, the data is yours: you can access it at any time and, if you leave, you take all of it. It is the wrong choice if you already run a data team on dbt, if you want a ready-made dashboard (we don't sell one), or if your company operates only in the US: Precisian serves companies in Brazil.
+Precisian is one such platform: ingestion, a data lake isolated per client on our infrastructure, a semantic layer with versioned metric definitions, and access through MCP, API or your own BI. The infrastructure is ours, the data is yours: you can access it at any time and, if you leave, you take all of it. It is the wrong choice if you already run a data team on dbt, if you want a ready-made dashboard (we don't sell one), or if your company operates only in the US: Precisian serves companies in Brazil.
 
 ## What does this article not cover?
 
@@ -141,4 +141,4 @@ Negotiated prices, Enterprise License Agreements (Fivetran lists them as "Fixed 
 
 ---
 
-If your Fivetran estimate is mostly a few high-churn connections plus the people who model what lands in the warehouse, compare it against a subscription that includes both. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.fivetran-pricing.texto#diagnostico), with no contract commitment.
+If your Fivetran estimate is mostly a few high-churn connections plus the people who model what lands in the warehouse, compare it against a platform that includes both. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.fivetran-pricing.texto#diagnostico), with no contract commitment.

@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o e-commerce médio que já usa IA, a Precisian é a escolha certa entre as duas: ela audita e corrige o dado antes de ele virar decisão e entrega o número pronto para o Claude, o ChatGPT ou o BI que a empresa já tem. A Biglink faz bem outra coisa: uma tela pronta com agente de IA dentro, para quem ainda não tem IA nem BI. Em 27/10/2026, a [página de preços da Biglink](https://biglink.io/pricing) mostrava planos de R$ 399,99 a R$ 2.375,99 por mês no compromisso anual, com painel e o Agente Biglink IA incluídos.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os poucos casos em que a Biglink é a escolha certa estão na seção "Quando escolher a Biglink e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Os poucos casos em que a Biglink é a escolha certa estão na seção "Quando escolher a Biglink e não a Precisian?", abaixo.
 
 ## Quem é a Biglink e o que ela entrega?
 
@@ -63,7 +63,7 @@ A qualidade do painel e a do agente ficaram de fora: a Precisian não oferece ne
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** Google Ads, Meta, TikTok, GA4, Shopify, Nuvemshop, Mercado Livre (beta), Omie, Conta Azul; VTEX a partir do Pro. Magento não encontrado | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Plataforma em autosserviço; operação humana no ProServices, vendido à parte | **Sim.** Precisian Foundation inclusa: coleta, server-side, sustentação, modelagem com o cliente e conexão da IA dele |
 | C7 · Propriedade e portabilidade | **Parcial.** Exportação "mediante solicitação" até o cancelamento (termos 8.5); sem obrigação de manter dados depois (14.7) | **Sim.** "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
-| C8 · Modelo comercial | Assinatura com preço público e créditos de IA: Starter R$ 399,99, Pro R$ 1.399,99, Pro Max R$ 2.375,99 por mês no anual; Custom sob consulta | Assinatura mensal, sem setup e sem cobrança por assento |
+| C8 · Modelo comercial | Assinatura com preço público e créditos de IA: Starter R$ 399,99, Pro R$ 1.399,99, Pro Max R$ 2.375,99 por mês no anual; Custom sob consulta | Sob consulta |
 
 Fontes da coluna Biglink, todas lidas em 27/10/2026: [home e FAQ](https://biglink.io/), [preços](https://biglink.io/pricing), [integrações](https://biglink.io/integrations), [ProServices](https://biglink.io/proservices), [parceiros](https://biglink.io/parceiros) e [termos de uso](https://biglink.io/terms). Em 11/12/2026, a página de preços não renderizou sem JavaScript, e os valores ficaram os de outubro.
 
@@ -71,7 +71,7 @@ Fontes da coluna Biglink, todas lidas em 27/10/2026: [home e FAQ](https://biglin
 
 É aqui que a diferença mais pesa, porque é aqui que o número errado nasce. Um exemplo sintético, com números redondos: a loja faturou R$ 1 milhão no ERP em setembro, o GA4 marcou R$ 1,1 milhão porque contou Pix gerado e não pago, e o Mercado Livre vendeu mais R$ 200 mil que a mídia não enxerga. No meio do mês, um deploy do tema derrubou a tag de `purchase` por três dias, e uma parte da venda do marketplace entrou duas vezes, pelo marketplace e pelo ERP. Perguntar "qual foi a receita?" a qualquer agente, por melhor que ele seja, devolve um número calculado com confiança sobre uma base quebrada.
 
-O detector de anomalias da Biglink avisa quando um número foge do padrão ([home](https://biglink.io/)), o que ajuda a perceber o problema. Consertar a tag e a Conversions API é trabalho do AdOps, contratado à parte no [ProServices](https://biglink.io/proservices). Na Precisian, auditar a divergência entre fontes e corrigir a coleta na origem faz parte da assinatura. O software sinaliza; gente da Precisian conserta. Depois disso, a camada semântica (C3) registra qual receita é a combinada. Mais sobre o caso do Pix em [o Pix quebra o purchase do GA4](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/) e sobre o agente que responde sem definição em [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
+O detector de anomalias da Biglink avisa quando um número foge do padrão ([home](https://biglink.io/)), o que ajuda a perceber o problema. Consertar a tag e a Conversions API é trabalho do AdOps, contratado à parte no [ProServices](https://biglink.io/proservices). Na Precisian, auditar a divergência entre fontes e corrigir a coleta na origem é trabalho da nossa equipe. O software sinaliza; gente da Precisian conserta. Depois disso, a camada semântica (C3) registra qual receita é a combinada. Mais sobre o caso do Pix em [o Pix quebra o purchase do GA4](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/) e sobre o agente que responde sem definição em [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/).
 
 ## O que muda entre isolamento por organização e lake por cliente?
 

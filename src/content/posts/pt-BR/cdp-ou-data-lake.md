@@ -19,7 +19,7 @@ CDP (customer data platform) é, pela definição de 2026 do CDP Institute, "sof
 > **CDP (customer data platform)**: software que junta os dados de um mesmo cliente vindos de várias fontes num perfil único e persistente, e entrega esse perfil a outros sistemas, normalmente ferramentas de e-mail, mídia e atendimento.
 > **Data lake**: repositório que recebe o dado como a fonte entrega, de todas as fontes, sem esquema imposto na escrita, para análise posterior.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 O CDP Institute lista o que um produto precisa fazer para merecer o nome: ingerir dado de qualquer fonte, capturar o detalhe completo, construir perfis unificados e persistentes e disponibilizar esse dado a qualquer outro sistema ([CDP Institute](https://www.cdpinstitute.org/learning-center/what-is-a-cdp/)). O sujeito de tudo isso é o **cliente**. O sujeito de um data lake é a **operação**: pedido, gasto de mídia, devolução, frete, estoque. Essa diferença decide a compra.
 
@@ -72,7 +72,7 @@ Duas consequências práticas. Primeiro, o composable **pressupõe** um warehous
 <tr><td>Resolução de identidade</td><td>No fornecedor, com perfis em tempo real</td><td>No seu warehouse</td><td>Cliente como entidade de análise na camada semântica; não serve perfil para disparo</td></tr>
 <tr><td>Tempo de reação</td><td>Audiência em tempo real por padrão</td><td>Sincronização agendada (cron de até 1 minuto)</td><td>Não dispara nada</td></tr>
 <tr><td>Dado que não é cliente (mídia, frete, devolução)</td><td>Fora do desenho</td><td>Depende do que está no warehouse</td><td>É o centro do desenho</td></tr>
-<tr><td>Unidade de preço</td><td>Usuários acompanhados por mês (MTU), valor sob consulta</td><td>Por uso, sem limite de MTU; valor sob consulta</td><td>Assinatura mensal, sem setup e sem cobrança por assento</td></tr>
+<tr><td>Unidade de preço</td><td>Usuários acompanhados por mês (MTU), valor sob consulta</td><td>Por uso, sem limite de MTU; valor sob consulta</td><td>Sob consulta</td></tr>
 <tr><td>Quem opera</td><td>Time de CRM e marketing</td><td>Time de dados + marketing</td><td>Equipe da Precisian mantém; o time do cliente consulta</td></tr>
 <tr><td>Onde o dado vive</td><td>Infraestrutura do fornecedor</td><td>Seu warehouse (com cópias de resultado de sincronização no fornecedor)</td><td>Lake isolado por cliente, na infraestrutura da Precisian</td></tr>
 </tbody>

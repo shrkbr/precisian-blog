@@ -42,7 +42,7 @@ I left catalog size out on purpose. A thousand connectors don't help if yours is
 
 | # | Tool | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | monthly subscription, no setup fee | 7 |
+| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | on request | 7 |
 | 2 | Fivetran | partial | partial | partial | partial | partial | partial | yes | per active row, rates in the [consumption table](https://www.fivetran.com/legal/service-consumption-table) (V.11) | 4 |
 | 3 | OWOX | not stated | partial | partial | yes | partial | partial | yes | credits, published | 4 |
 | 4 | Improvado | partial | not stated | partial | yes | partial | partial | partial | by rows per year, published | 3.5 |

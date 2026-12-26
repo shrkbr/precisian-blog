@@ -19,7 +19,7 @@ Para o e-commerce médio com loja, marketplace e ERP, sem time de dados, que que
 
 > **Solomon**: plataforma brasileira (SOLOMON BRASIL LTDA, São José dos Campos, SP) de atribuição, analytics e IA para e-commerce, com pixel próprio, dashboards, agentes de IA e conector MCP para Claude e ChatGPT, vendida em autosserviço ([solomon.com.br](https://www.solomon.com.br/), consultado em 26/10/2026). Não confundir com a Solomono, agência web, nem com projetos de cripto de nome parecido.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher a Solomon e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando escolher a Solomon e não a Precisian?", abaixo.
 
 ## O que cada uma faz?
 
@@ -57,7 +57,7 @@ Cada célula é o que o fornecedor declara em fonte própria, lida em 26/10/2026
 | C5 · Fontes do e-commerce BR | Sim: 31 integrações, entre elas VTEX, Magento, Bling, Meta, Google Ads e TikTok Ads; GA4 não listado | Sim: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | Não declarado: autosserviço ("sem desenvolvedor") com suporte em horário comercial | Sim: coleta, integrações, server-side, sustentação e modelagem inclusas (Precisian Foundation) |
 | C7 · Propriedade e portabilidade | Parcial: cliente é controlador; exportação do histórico da loja não descrita; exclusão "normalmente, após 90 dias da rescisão" | Sim: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
-| C8 · Modelo comercial | Assinatura mensal em três planos por faixa de faturamento; preço não publicado | Assinatura mensal, sem setup, sem cobrança por assento |
+| C8 · Modelo comercial | Assinatura mensal em três planos por faixa de faturamento; preço não publicado | Sob consulta |
 
 Fontes da coluna Solomon: [Tracking](https://www.solomon.com.br/tracking) e [página inicial](https://www.solomon.com.br/) (C1), [plano de governança](https://www.solomon.com.br/plano-de-governanca-de-dados) (C2, C7), [página inicial](https://www.solomon.com.br/) e [Solomon AI](https://www.solomon.com.br/solomon-agents) (C3), [política de privacidade, §13](https://www.solomon.com.br/politica-de-privacidade) (C4), [integrações](https://www.solomon.com.br/integracoes) (C5), [/comecar](https://www.solomon.com.br/comecar) e [termos do administrador](https://www.solomon.com.br/termos-de-uso-admin) (C6), [app na loja da Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/solomon) (C8, consultado de novo em 11/12/2026, ainda sem preço). O endereço do MCP, `mcp.solomon.com.br/mcp`, respondia HTTP 401 sem login em 27/10/2026, o que confirma que ele existe e exige conta.
 

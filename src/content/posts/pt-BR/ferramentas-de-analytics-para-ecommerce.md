@@ -40,7 +40,7 @@ Ficaram de fora painel, atribuição e preço; quem quer atribuição multi-touc
 
 | # | Ferramenta | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Pontos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | assinatura mensal, sem setup, sem cobrança por assento | 7 |
+| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | sob consulta | 7 |
 | 2 | SourceMedium | parcial | parcial | parcial | sim | parcial | sim | parcial | mensal, sob consulta | 4,5 |
 | 3 | Polar Analytics | não declarado | sim | parcial | sim | parcial | parcial | sim | por faixa de GMV | 4,5 |
 | 4 | Solomon | parcial | parcial | parcial | sim | sim | não declarado | parcial | por faixa de faturamento, não publicado | 4 |
@@ -147,7 +147,7 @@ Lucro por pedido, produto e loja, de Shopify, Amazon e WooCommerce. De US$ 49 a 
 
 **Quando você quer painel pronto, atribuição ou ativação de mídia.** A Precisian não tem front, não vende atribuição e não ativa campanha. Lifetimely e Peel mostram lucro no mesmo dia; Northbeam e Triple Whale vendem atribuição; RedTrack e SMKTY Tracker devolvem conversão às plataformas (o limite disso está na [API de Conversões da Meta](https://precisian.io/blog/pt-BR/posts/api-de-conversoes-da-meta/)).
 
-**Quando você quer autosserviço com plano grátis.** A Precisian não tem plano grátis nem autosserviço. Lifetimely, RedTrack e SMKTY Tracker deixam começar sem custo.
+**Quando você quer autosserviço com plano grátis.** A Precisian não tem autosserviço. Lifetimely, RedTrack e SMKTY Tracker deixam começar sem custo.
 
 **Quando a operação é infoproduto, dropshipping, baixo ticket ou fora do Brasil.** Fora do perfil da Precisian, que atende o Brasil. TrueProfit atende a loja pequena; Polar e SourceMedium, a marca americana em Shopify.
 

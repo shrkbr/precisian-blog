@@ -42,7 +42,7 @@ Triple Whale bundles a pixel, multi-touch attribution, a managed warehouse, an A
 
 | # | Tool | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | monthly subscription, no setup fee, no per-seat charge | 7 |
+| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | on request | 7 |
 | 2 | SourceMedium | partial | partial | partial | yes | partial | yes | partial | monthly, by quote | 4.5 |
 | 3 | Polar Analytics | not stated | yes | partial | yes | partial | partial | yes | by GMV band | 4.5 |
 | 4 | Daasity | not stated | partial | partial | yes | partial | partial | yes | monthly, partly published | 4 |
@@ -129,7 +129,7 @@ A profit dashboard by order, product and store, across Shopify, Amazon and WooCo
 
 ## When should you choose another tool instead of Precisian?
 
-**You want a dashboard this week, or you're small and self-serve.** Precisian has no front end, no free plan and no self-serve signup. Lifetimely, Peel, BeProfit and TrueProfit install from the app store and show profit the same day.
+**You want a dashboard this week, or you're small and self-serve.** Precisian has no front end and no self-serve signup. Lifetimely, Peel, BeProfit and TrueProfit install from the app store and show profit the same day.
 
 **You want something Precisian doesn't do by design.** It doesn't sell attribution or media mix modeling and doesn't act on your media. Northbeam, Rockerbox and Triple Whale make attribution the product; Decile, RedTrack and Hyros push segments and server-side conversions to the platforms. For the limits of that signal, see [what the Meta Conversions API can't fix](https://precisian.io/blog/en/posts/meta-conversions-api-limits/).
 

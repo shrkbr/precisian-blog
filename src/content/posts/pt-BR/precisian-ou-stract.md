@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados que quer a IA respondendo a receita c
 
 > **Stract**: conector brasileiro de dados de marketing, com sede em Curitiba, que extrai dados de Facebook Ads, Google Ads, TikTok Ads, GA4, Hotmart, RD Station e outras fontes para Google Sheets, Looker Studio, WhatsApp, BigQuery, PostgreSQL, MySQL e ferramentas de IA via MCP. O próprio site se apresenta como "Alternativa ao Supermetrics e Adveronix" ([Stract](https://stract.to/)).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher a Stract e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando escolher a Stract e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a sua dúvida ainda é de categoria, se basta um conector ou se você precisa de uma plataforma de dados, ela está respondida em [Supermetrics, Windsor.ai ou plataforma de dados](https://precisian.io/blog/pt-BR/posts/supermetrics-windsor-ou-plataforma-de-dados/). Aqui a comparação é um a um.
 
@@ -61,7 +61,7 @@ Preço de entrada e relatório por WhatsApp não entram na régua, porque não d
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** GA4, Meta, Google Ads, TikTok Ads, LinkedIn Ads, RD Station, Hotmart; Yampi só no Sheets, por webhook. A página da VTEX existe, mas marca todos os destinos como "Indisponível". Magento e ERP não aparecem | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não.** Autosserviço, com suporte por chat, WhatsApp e e-mail | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** O dado extraído já está no destino do usuário; os termos não têm cláusula sobre o dado extraído | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em real por usuário: R$ 149/mês, todos os conectores e destinos | Assinatura mensal, sem setup e sem cobrança por assento |
+| C8 · Modelo comercial | Assinatura em real por usuário: R$ 149/mês, todos os conectores e destinos | Sob consulta |
 
 Fontes da coluna Stract, consultadas em 11/11/2026 (planos de novo em 11/12/2026): [suporte](https://stract.to/suporte/) (C1), [política de privacidade](https://stract.to/politica-de-privacidade/) (C2), [suporte sobre agregação](https://stract.to/suporte/agregacao-dos-dados-das-suas-contas-e-campanhas/) (C3), [MCP](https://stract.to/suporte/como-conectar-a-mcp-da-stract-as-suas-ferramentas-de-ia/) (C4), [conectores](https://stract.to/conectores/) e [página da VTEX](https://stract.to/conectores/vtex/) (C5), [planos](https://stract.to/plano/) (C6, C8) e [termos de uso](https://stract.to/termos-de-uso/) (C7).
 
@@ -71,7 +71,7 @@ Fontes da coluna Stract, consultadas em 11/11/2026 (planos de novo em 11/12/2026
 
 **C3: duas colunas de receita, nenhuma regra.** O Google Ads conta, por padrão, a compra feita até 30 dias depois do clique ([Google Ads](https://support.google.com/google-ads/answer/3123169)); o Meta conta até 7 dias depois do clique ou 1 dia depois da visualização ([Meta](https://developers.facebook.com/docs/marketing-api/reference/ad-account/insights)). Outro exemplo sintético: uma loja faturou R$ 1 milhão em outubro, o Meta atribui R$ 600 mil a si e o Google Ads mais R$ 550 mil. Pergunte ao Claude "quanto a mídia vendeu" sobre essas duas fontes e ele pode somar R$ 1,15 milhão para uma loja que faturou R$ 1 milhão. No blog, esse erro se chama [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/), e a conta completa está em [ROAS que soma mais que o faturamento](https://precisian.io/blog/pt-BR/posts/roas-soma-maior-que-faturamento/). A própria Stract registra que agregar contas envolve "métricas compostas como CTR, CPC" e que o recurso ainda está em avaliação ([Stract](https://stract.to/suporte/agregacao-dos-dados-das-suas-contas-e-campanhas/)). Na Precisian, a regra de qual venda conta como receita é escrita com o seu time e versionada; é o que descrevemos em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
 
-**C5 e C6: a venda da loja e quem faz o trabalho.** Para uma loja VTEX, a receita do pedido, o cancelamento e o frete não chegam pela Stract hoje: a página da VTEX existe e marca Google Sheets, Looker Studio, MCP e Claude como "Indisponível" ([Stract, VTEX](https://stract.to/conectores/vtex/)). Na Precisian, a VTEX é conector pronto, e a mídia vem no mesmo lake. A Stract é autosserviço: você escolhe os campos, agenda a extração e mantém a planilha ou o banco. Na Precisian, coleta, integração e modelagem são trabalho da Precisian Foundation, incluída na mensalidade.
+**C5 e C6: a venda da loja e quem faz o trabalho.** Para uma loja VTEX, a receita do pedido, o cancelamento e o frete não chegam pela Stract hoje: a página da VTEX existe e marca Google Sheets, Looker Studio, MCP e Claude como "Indisponível" ([Stract, VTEX](https://stract.to/conectores/vtex/)). Na Precisian, a VTEX é conector pronto, e a mídia vem no mesmo lake. A Stract é autosserviço: você escolhe os campos, agenda a extração e mantém a planilha ou o banco. Na Precisian, coleta, integração e modelagem são trabalho da Precisian Foundation.
 
 ## Quando escolher a Stract e não a Precisian?
 
@@ -79,7 +79,7 @@ Fontes da coluna Stract, consultadas em 11/11/2026 (planos de novo em 11/12/2026
 
 **Sua operação é infoproduto.** Hotmart pronto e webhooks de Monetizze e Eduzz cobrem esse público, que está fora do perfil da Precisian.
 
-**Você já tem BigQuery ou Postgres, alguém de SQL e quer começar hoje.** Teste de 14 dias sem cartão ([planos](https://stract.to/plano/)), e a Stract vira um transporte barato para dentro do que já existe, com a regra de negócio e a conferência do dado com o seu analista. A Precisian não tem autosserviço nem plano sem custo.
+**Você já tem BigQuery ou Postgres, alguém de SQL e quer começar hoje.** Teste de 14 dias sem cartão ([planos](https://stract.to/plano/)), e a Stract vira um transporte barato para dentro do que já existe, com a regra de negócio e a conferência do dado com o seu analista. A Precisian não tem autosserviço.
 
 ## O que recomendar, por perfil?
 

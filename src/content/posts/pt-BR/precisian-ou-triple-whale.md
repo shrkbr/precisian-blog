@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte, em VTEX ou Magento, com marketpla
 
 > **Triple Whale**: plataforma americana de analytics e atribuição para e-commerce, fundada em 2021, que se descreve como "the AI operating system for ecommerce" ([pricing](https://www.triplewhale.com/pricing); [about](https://www.triplewhale.com/about)). Junta pixel próprio, atribuição multi-touch, warehouse gerenciado, painéis, um agente de IA que age nas contas de anúncio (Moby) e um servidor MCP.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
 
 ## Quais critérios usei para comparar?
 
@@ -55,7 +55,7 @@ O agente Moby ajusta orçamento, pausa anúncio e lança campanha "within your a
 | C5 · Fontes do e-commerce BR | **Parcial.** Shopify, WooCommerce e BigCommerce nativos; Magento como "custom"; VTEX não listada; mídia ampla (Meta, Google Ads, TikTok, Amazon Ads) | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço, com especialistas de implantação, sucesso dedicado no Enterprise e serviço no add-on Moby Concierge; em loja custom, envio de pedidos e pixel ficam com o cliente | **Sim.** Precisian Foundation inclusa: coleta, server-side, sustentação, modelagem com o cliente, conexão da IA e treinamento |
 | C7 · Propriedade e portabilidade | **Parcial.** Export por Data-Out API e Data Warehouse Sync (add-on); termos dão à empresa licença "perpetual, irrevocable" sobre o User Content | **Sim.** "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
-| C8 · Modelo comercial | Assinatura de 12 meses por GMV anual e pacote, em dólar; usuários ilimitados; entrada a US$ 219/mês (Foundation) e US$ 749/mês (Automate) na leitura de 27/10/2026 | Assinatura mensal, sem setup e sem cobrança por assento |
+| C8 · Modelo comercial | Assinatura de 12 meses por GMV anual e pacote, em dólar; usuários ilimitados; entrada a US$ 219/mês (Foundation) e US$ 749/mês (Automate) na leitura de 27/10/2026 | Sob consulta |
 
 Fontes da coluna Triple Whale, lidas em 26 e 27/10/2026: [pricing](https://www.triplewhale.com/pricing), [integrações](https://www.triplewhale.com/our-integrations), [Custom Sales Platform](https://triplewhale.readme.io/reference/custom-sales-platform-setup-overview), [MCP](https://kb.triplewhale.com/en/articles/15656798-triple-whale-mcp), [planos](https://kb.triplewhale.com/en/articles/16046642-understanding-triple-whale-plans-foundation-automate-and-enterprise), [sessões](https://kb.triplewhale.com/en/articles/15808805-understanding-how-triple-whale-counts-sessions-across-your-web-analytics-metrics), [Data Platform](https://www.triplewhale.com/data-platform), [Trust Center](https://trust.triplewhale.com/), [termos](https://www.triplewhale.com/pages/terms-of-service) e [Shopify App Store](https://apps.shopify.com/triplewhale-1).
 
@@ -93,7 +93,7 @@ Se o tema é isolamento entre clientes num mesmo fornecedor, o que perguntar est
 
 **Quem quer atribuição, modelo de mix e incrementalidade como produto, ou um agente que mexe na conta de anúncio.** É o centro da Triple Whale. A Precisian não vende atribuição, não tem painel próprio e não ativa campanha, por desenho. No Brasil, a Nemu vende atribuição com painel e setup feito pelo time dela, e a comparação está em [Precisian ou Nemu](https://precisian.io/blog/pt-BR/posts/precisian-ou-nemu/).
 
-**Loja pequena começando, que quer autosserviço.** A Precisian não tem plano sem mensalidade nem autosserviço.
+**Loja pequena começando, que quer autosserviço.** A Precisian não tem autosserviço.
 
 ## O que recomendar, por perfil?
 

@@ -19,7 +19,7 @@ Camada semântica e data warehouse não competem: um guarda e calcula, o outro d
 
 > **Data warehouse**: onde o dado é armazenado e as consultas são executadas. **Camada semântica**: onde está escrito o que cada métrica significa, de forma que todo sistema que a reporta leia a mesma regra.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 Este post compara os dois. A definição completa, campo a campo, está em [o que é camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
 

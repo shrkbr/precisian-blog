@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Microsoft Fabric**: plataforma de analytics da Microsoft, vendida como SaaS sobre a Azure, que reúne Data Factory, Data Engineering, Data Warehouse, Data Science, Real-Time Intelligence, Fabric IQ e Power BI sobre um lake único por tenant, o OneLake ([Microsoft Learn](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os poucos casos em que o Fabric é a escolha certa estão na seção "Quando escolher o Microsoft Fabric e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Os poucos casos em que o Fabric é a escolha certa estão na seção "Quando escolher o Microsoft Fabric e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a dúvida ainda é montar ou contratar, a conta dos dois lados está em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/).
 
@@ -81,13 +81,13 @@ Nenhuma tabela da Microsoft inclui o custo de pessoa, ou seja, as horas de quem 
 <tr><td>C5. Fontes do e-commerce BR</td><td>parcial: GA4, SAP, Dynamics, Salesforce, MySQL, REST; sem Google Ads, Meta Ads, TikTok Ads, VTEX ou Magento nativos (<a href="https://learn.microsoft.com/en-us/fabric/data-factory/connector-overview">conectores</a>)</td><td>sim: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada</td></tr>
 <tr><td>C6. Quem opera o dado</td><td>não declarado: autosserviço; serviço humano incluso não consta na documentação</td><td>sim: Precisian Foundation inclusa</td></tr>
 <tr><td>C7. Propriedade e portabilidade</td><td>sim: Delta Parquet ou Iceberg, no tenant do cliente</td><td>sim: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo."</td></tr>
-<tr><td>C8. Modelo comercial</td><td>capacidade por segundo ou reserva, mais armazenamento e licenças Power BI</td><td>assinatura mensal, sem setup, sem cobrança por assento</td></tr>
+<tr><td>C8. Modelo comercial</td><td>capacidade por segundo ou reserva, mais armazenamento e licenças Power BI</td><td>sob consulta</td></tr>
 </tbody>
 </table>
 
 ## O que fica com o seu time quando você compra o Fabric?
 
-**A auditoria do dado.** É no C1 que o número errado nasce. Um exemplo sintético, com números redondos: numa sexta, um deploy do tema da loja derruba a tag de `purchase` do GA4. Na segunda, o agente responde que a receita da mídia caiu 40%, e o time corta verba de uma campanha que vendia. Na mesma semana, Pix não pago entra como receita e a venda do marketplace aparece duas vezes, pelo marketplace e pelo ERP. No Fabric, uma checagem `isUnique("order_id")` pega a duplicidade se alguém a escreveu ([qualidade de dados em MLV](https://learn.microsoft.com/en-us/fabric/data-engineering/materialized-lake-views/data-quality)). A tag que parou não falha checagem nenhuma: a carga roda e chega menor. Achar a causa e consertar a coleta fica com o seu time. Na Precisian, o software sinaliza e gente da Precisian conserta, dentro da assinatura. O caso do Pix está em [o Pix quebra o purchase do GA4](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/).
+**A auditoria do dado.** É no C1 que o número errado nasce. Um exemplo sintético, com números redondos: numa sexta, um deploy do tema da loja derruba a tag de `purchase` do GA4. Na segunda, o agente responde que a receita da mídia caiu 40%, e o time corta verba de uma campanha que vendia. Na mesma semana, Pix não pago entra como receita e a venda do marketplace aparece duas vezes, pelo marketplace e pelo ERP. No Fabric, uma checagem `isUnique("order_id")` pega a duplicidade se alguém a escreveu ([qualidade de dados em MLV](https://learn.microsoft.com/en-us/fabric/data-engineering/materialized-lake-views/data-quality)). A tag que parou não falha checagem nenhuma: a carga roda e chega menor. Achar a causa e consertar a coleta fica com o seu time. Na Precisian, o software sinaliza e gente da Precisian conserta. O caso do Pix está em [o Pix quebra o purchase do GA4](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/).
 
 **O conector da mídia e da loja.** A lista oficial de conectores do Data Factory, atualizada em 30/10/2026, tem Google Analytics, mas não tem Google Ads, Meta Ads, TikTok Ads, VTEX, Magento nem Shopify ([conectores](https://learn.microsoft.com/en-us/fabric/data-factory/connector-overview)). O caminho documentado é o conector `REST` do pipeline, escrito e mantido por alguém do seu time, ou um conector de terceiro da mesma lista, como Funnel, Supermetrics e Windsor, pago à parte. O GA4 entra pelo conector Google Analytics ([Power Query](https://learn.microsoft.com/en-us/power-query/connectors/google-analytics)). Na Precisian, são 17 fontes prontas, e qualquer outra fonte com API aberta pode ser conectada, operada por nós.
 
@@ -103,7 +103,7 @@ A Precisian cobre todas essas camadas, da coleta ao MCP. A gente entrega o dado 
 
 **Você quer o que a Precisian não faz por desenho.** Spark, streaming e ciência de dados na mesma plataforma, ou painel incluso: o Fabric traz o Power BI, e a Precisian não tem painel próprio.
 
-**Você quer testar sozinho antes de falar com vendas.** O trial do Fabric dura 60 dias ([licenças](https://learn.microsoft.com/en-us/fabric/enterprise/licenses)). A Precisian não tem plano grátis nem autosserviço.
+**Você quer testar sozinho antes de falar com vendas.** O trial do Fabric dura 60 dias ([licenças](https://learn.microsoft.com/en-us/fabric/enterprise/licenses)). A Precisian não tem autosserviço.
 
 ## O que recomendar, por perfil?
 

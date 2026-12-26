@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA
 
 > **CDP (customer data platform)**: software que junta os dados de um mesmo cliente vindos de várias fontes num perfil único e persistente e entrega esse perfil a outros sistemas. A diferença entre CDP e data lake, e qual vem primeiro, está em [CDP ou data lake](https://precisian.io/blog/pt-BR/posts/cdp-ou-data-lake/).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher um CDP e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando escolher um CDP e não a Precisian?", abaixo.
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -44,7 +44,7 @@ A qualidade da ativação (jornada, canais, editor de campanha) fica fora da ré
 
 | # | Plataforma | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Pontos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | assinatura mensal, sem setup | 7 |
+| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | sob consulta | 7 |
 | 2 | RudderStack | parcial | parcial | parcial | sim | parcial | não declarado | sim | por eventos/mês, preço público | 4 |
 | 3 | Hightouch | não declarado | parcial | parcial | sim | não | não declarado | sim | por uso, sob consulta | 3 |
 | 4 | Dito | não declarado | não declarado | não declarado | parcial | parcial | sim | parcial | sob consulta | 2,5 |
@@ -125,7 +125,7 @@ Engajamento mobile-first (push, in-app, WhatsApp, RCS) e MCP em beta privado ([d
 
 **Quando a dor é ativação.** Jornada por comportamento, WhatsApp e cashback para a base, audiência para a Meta, push de app: a Precisian não faz nenhum deles por desenho. No Brasil, Dito e Insider One declaram ativação multicanal junto com conector VTEX ou de ERP local.
 
-**Quando você tem time de dados e quer testar sozinho.** A Precisian não tem plano sem cobrança nem autosserviço; Hightouch e RudderStack têm plano de entrada sem custo.
+**Quando você tem time de dados e quer testar sozinho.** A Precisian não tem autosserviço; Hightouch e RudderStack têm plano de entrada sem custo.
 
 **Quando a operação é de infoproduto, dropshipping ou loja de baixo ticket.** Fica fora do público da Precisian, e uma ferramenta de autosserviço resolve com menos custo.
 
