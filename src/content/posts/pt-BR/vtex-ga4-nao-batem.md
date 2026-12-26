@@ -1,119 +1,131 @@
 ---
-title: "VTEX e GA4 com receita diferente: 3 causas e como conferir"
-description: "GA4 exclui frete e imposto da receita; VTEX e Shopify incluem. Três definições diferentes, documentadas, produzem três números."
+title: "VTEX e GA4 não batem: por que a receita diverge e como conferir"
+description: "A VTEX mostra quatro receitas e o GA4 mede outra, que deveria vir sem frete. Veja qual comparar com qual e um passo a passo para achar os pedidos que faltam."
 slug: "vtex-ga4-nao-batem"
 lang: "pt-BR"
 translationKey: "ecommerce-revenue-mismatch"
 publishedAt: 2026-09-24
+updatedAt: 2026-12-24
 tags: ["divergencia-de-dados", "ga4", "ecommerce"]
 draft: false
-llmSummary: "A receita do GA4 não bate com a da plataforma porque as definições diferem por documentação: o GA4 exclui frete e imposto do item revenue, a Shopify soma imposto, frete, duties e fees, e a VTEX inclui frete e imposto e mantém pedido cancelado na receita aprovada. A Adobe afirma que bater é exceção."
-citations: ["https://support.google.com/analytics/answer/12924131", "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/sales-report", "https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada", "https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/diagnosing-google-ecommerce-revenue-discrepancies", "https://portal.febraban.org.br/noticia/4112/pt-br", "https://support.google.com/analytics/answer/11161109"]
+llmSummary: "A receita do GA4 não bate com a da VTEX porque a VTEX mostra quatro receitas (captada, aprovada, faturada, cancelada) e o GA4 mede o value do purchase, que o Google manda enviar sem frete nem imposto. O cruzamento por ID do pedido separa regra de perda de coleta."
+citations: ["https://help.vtex.com/pt/docs/tutorials/performance-de-vendas", "https://help.vtex.com/pt/docs/tutorials/visao-geral-da-loja", "https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada", "https://help.vtex.com/en/docs/tutorials/google-analytics-faq", "https://developers.google.com/analytics/devguides/collection/ga4/reference/events", "https://support.google.com/analytics/answer/12313109", "https://support.google.com/analytics/answer/11198161"]
 about: ["https://en.wikipedia.org/wiki/Google_Analytics", "https://precisian.io"]
 author: "Gabriel Sorato"
-readingTimeMinutes: 8
+readingTimeMinutes: 9
 cta: regua
 ---
-A receita do GA4 não bate com a da sua plataforma de e-commerce porque as duas medem coisas diferentes, de propósito, e nenhuma das duas está errada. A Adobe responde à pergunta de forma direta na própria documentação: se os dois números deveriam ser iguais, "a resposta é 'não' em quase todos os casos" ([Adobe Commerce, atualizado em 28/08/2026](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/diagnosing-google-ecommerce-revenue-discrepancies)).
+A venda da VTEX não bate com o GA4 porque os dois contam coisas diferentes: a VTEX soma pedidos, com quatro receitas possíveis no mesmo painel, e o GA4 soma o valor que a tag enviou na hora da compra. Para achar a diferença, escolha a receita certa da VTEX, tire o frete e cruze os pedidos pelo ID. O que sobrar é venda que a tag perdeu.
 
-> **Divergência de receita**: diferença entre o valor reportado pelo analytics e o reportado pelo sistema de origem, produzida por definições distintas de receita, momentos distintos de reconhecimento e perdas distintas de coleta.
+## Qual receita da VTEX você está comparando?
 
-## As três definições dizem "receita" e contam coisas diferentes
+O painel [Performance de Vendas](https://help.vtex.com/pt/docs/tutorials/performance-de-vendas) tem quatro, e a página Visão Geral mostra uma quinta leitura, segundo a documentação lida em 24 de dezembro de 2026. Antes de culpar a tag, veja de qual delas saiu o número da reunião.
 
-Esta é a parte que quase nenhum material cobre, e é de onde vem a maior parte da diferença. Não é bug, é documentação.
+| Número na VTEX | O que a documentação diz | Serve para comparar com o GA4? |
+|---|---|---|
+| **Receita captada** | Soma dos valores finais dos pedidos captados | Sim, é a mais próxima do momento em que a tag dispara |
+| **Receita aprovada** | Soma dos valores finais dos pedidos com pagamento aprovado no período | Só depois de ajustar boleto e Pix |
+| **Receita faturada** | Soma dos valores finais dos pedidos faturados no período | Não, compare com o ERP |
+| **Receita cancelada** | Soma dos valores finais dos pedidos cancelados no período | Não, use para explicar a diferença |
+| **Receita na [Visão Geral](https://help.vtex.com/pt/docs/tutorials/visao-geral-da-loja)** | Valor final dos pedidos aprovados | Só depois de ajustar boleto e Pix |
 
-| Sistema | O que a doc diz que é receita | Frete | Imposto |
-|---|---|---|---|
-| **GA4** | "The total revenue from items only, excluding tax and shipping. Item revenue = price x quantity" | fora | fora |
-| **Shopify** | "gross sales − discounts − sales reversals + taxes + duties + shipping charges + fees" | dentro | dentro |
-| **VTEX** | "todo pedido financeiramente aprovado tem seu valor total considerado como receita, incluindo o frete e imposto" | dentro | dentro |
+A VTEX também avisa que os próprios painéis divergem do módulo de pedidos: o Performance de Vendas considera o valor dos itens, e o módulo inclui desconto, frete, taxas e promoções. Ela busca manter a diferença em [no máximo 5%](https://help.vtex.com/pt/docs/tutorials/performance-de-vendas). A mesma página fala em "valores finais" e em "valor dos itens", e não esclarece se o frete entra no gráfico. Por isso a conferência abaixo usa a exportação de pedidos.
 
-As fontes são as próprias plataformas: [GA4](https://support.google.com/analytics/answer/12924131), [Shopify](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/sales-report) e [VTEX](https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada).
+Há ainda um sexto número, que confunde o financeiro. O relatório da fatura que a VTEX cobra de você conta como receita [todo pedido aprovado, com frete e imposto](https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada), inclusive o cancelado depois e a compra de teste. Ele existe para calcular a fatura da plataforma. Não use esse relatório como venda do mês.
 
-Numa operação com frete médio de 8% e imposto embutido, isso sozinho produz dois números que divergem estruturalmente, todo mês, para sempre. Nenhuma correção de tag resolve, porque não há nada quebrado.
+## O que o GA4 chama de receita?
 
-Há um detalhe da VTEX que costuma passar despercebido e move bastante: pedidos **cancelados e rejeitados por antifraude continuam contando** como receita aprovada. Quem compara o painel da VTEX com o GA4 está comparando um número que inclui fraude barrada contra outro que nunca a viu.
+O valor do parâmetro `value` que a tag mandou no evento `purchase`. A [referência de eventos do Google](https://developers.google.com/analytics/devguides/collection/ga4/reference/events) pede que ele seja a soma de preço vezes quantidade e diz: "Don't include shipping or tax". Frete e imposto vão em campos separados, `shipping` e `tax`.
 
-## O que acontece entre o clique e o pedido reconhecido?
+Isso é uma orientação, e a tag da sua loja pode não seguir. A página de confirmação da VTEX entrega um campo chamado `transactionTotal`, com [a soma das transações da compra](https://help.vtex.com/en/announcements/2018-09-04-changes-in-the-orderplaced-provide-more-precision-to-google-analytics-data), e o frete separado em `transactionShipping`. Se alguém ligou `transactionTotal` direto em `value`, o seu GA4 pode estar somando frete. Só um pedido de teste responde.
 
-O GA4 mede intenção no checkout. A plataforma mede estado final. Entre os dois há uma fila de eventos que mudam o valor depois que o `purchase` já disparou.
+A métrica também desconta devolução, desde que a loja avise. A [receita de compra do GA4](https://support.google.com/analytics/answer/15227167) é a soma das compras menos os eventos `refund`. Se ninguém envia `refund`, o pedido cancelado continua lá como venda.
 
-Cancelamento, devolução e recusa de antifraude são mudanças de estado posteriores à coleta, a Adobe classifica exatamente assim, como "cancelled, refunded, or frauded orders, which is a state change that happens after" o rastreamento ([Adobe](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/diagnosing-google-ecommerce-revenue-discrepancies)).
+## Como conferir VTEX e GA4 passo a passo?
 
-E há uma assimetria contraintuitiva no GA4: a métrica Transactions **inclui eventos de reembolso**, não apenas de compra ([GA4](https://support.google.com/analytics/answer/13428834)). Quem conta transações no GA4 e compara com pedidos na plataforma está somando duas categorias diferentes.
+Você precisa de acesso aos dois sistemas e de uma planilha. Use uma semana fechada, encerrada há pelo menos três dias: o Google diz que o processamento [pode levar de 24 a 48 horas](https://support.google.com/analytics/answer/11198161) e que o número pode mudar nesse intervalo.
 
-## Quanto o Pix e o boleto deslocam esse número?
+1. **Faça um pedido de teste com frete.** Anote o ID, o valor dos itens e o frete. Ative o modo de depuração da tag e, no DebugView do GA4, veja o que chegou em `value`, `shipping` e `transaction_id`. Isso diz se o frete está dentro ou fora.
+2. **Confira o fuso.** A propriedade do GA4 e o filtro da VTEX precisam estar no mesmo horário. A VTEX avisa que fuso diferente [faz as métricas não baterem](https://help.vtex.com/en/docs/tutorials/vtex-dashboard-guide-for-black-week-faq) nem entre as telas dela.
+3. **Exporte os pedidos da VTEX.** Em Pedidos, filtre a semana pela data de criação e exporte. Tire marketplace e televendas. A exportação traz [uma linha por SKU](https://help.vtex.com/docs/tutorials/calculating-revenue-through-the-worksheet-exported-from-orders-module), então deixe uma linha por número de pedido antes de somar. Calcule o valor de cada pedido sem frete.
+4. **Exporte as compras do GA4.** No [relatório de transações](https://support.google.com/analytics/answer/15227167), leve o ID da transação e a receita de compra.
+5. **Cruze pelo ID.** O `transactionId` da página de confirmação é o [grupo de pedidos](https://help.vtex.com/en/announcements/2018-09-04-changes-in-the-orderplaced-provide-more-precision-to-google-analytics-data), sem o final `-01` ou `-02` que a VTEX põe em [cada pedido dividido por seller](https://help.vtex.com/en/docs/tutorials/how-to-identify-an-order-split-from-omnichannel). Já sem as linhas repetidas, corte o sufixo e some os pedidos do mesmo grupo.
+6. **Separe em três listas:** só na VTEX, só no GA4 e nos dois com valor diferente.
 
-Bastante, e essa parte não existe fora do Brasil.
+Cada lista tem uma causa própria, e quase sempre um dono próprio.
 
-A VTEX documenta a regra de forma explícita: "PIX e Boleto: a marcação ocorre somente após a confirmação de pagamento" ([VTEX](https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada)). O `purchase` do GA4, porém, dispara no checkout. Para cartão os dois momentos quase coincidem. Para boleto, não.
+| O que apareceu | Causa provável | Quem resolve |
+|---|---|---|
+| Só na VTEX, espalhado entre todos os meios de pagamento | Bloqueador de anúncio, navegador restrito, erro no [data layer](https://precisian.io/blog/pt-BR/posts/o-que-e-data-layer/) | Quem cuida da tag |
+| Só na VTEX, concentrado em um meio de pagamento | O cliente não volta para a página de confirmação | Checkout e meio de pagamento |
+| Só no GA4 | Pedido de teste, ID enviado errado ou tag disparada sem compra concluída | Quem cuida da tag |
+| Nos dois, com o GA4 maior no valor exato do frete | `value` recebeu o total do pedido | Quem cuida da tag |
+| Nos dois, com pedido cancelado na VTEX | O evento `refund` não é enviado | Decisão do time |
 
-Quanto é "não coincide"? A FEBRABAN publicou a medição no primeiro mês do novo prazo de cobrança: entre 18/03 e 18/04/2024 houve 376 milhões de transações via boleto, movimentando R$ 540 bilhões, dos quais R$ 260 bilhões foram repassados em D+0, **52% das operações liquidam no mesmo dia** ([FEBRABAN, 10/05/2024](https://portal.febraban.org.br/noticia/4112/pt-br)).
+Ataque as listas pela soma em reais, da maior para a menor. Uma falha que atinge um só meio de pagamento costuma pesar mais do que dezenas de casos soltos, e tem uma causa única para corrigir. Já a perda espalhada por todos os meios tende a cair só em parte, porque o navegador do cliente continua podendo bloquear a tag.
 
-Lido ao contrário: mesmo depois da mudança de prazo, perto de metade do boleto só confirma no dia útil seguinte. Numa operação com fatia relevante de boleto, o fechamento do mês pelo GA4 e o fechamento pela plataforma nunca cobrem o mesmo conjunto de pedidos, porque a virada do mês corta a fila no meio.
+As causas de perda na coleta estão na [FAQ da própria VTEX](https://help.vtex.com/en/docs/tutorials/google-analytics-faq), que lembra um detalhe esquecido: a VTEX não envia dado ao Google Analytics. Quem envia é a tag no navegador do cliente. Quanto dá para recuperar varia de loja para loja. Em uma operação que auditamos, a captura de pedido da VTEX foi de 46% para 100%.
 
-## O que o próprio GA4 faz com o dado depois de coletar?
+## Quanto da diferença é erro de verdade?
 
-Mais do que a maioria dos times imagina, e cada etapa muda o número.
+> Exemplo sintético, com números redondos. A exportação da VTEX soma R$ 500 mil em pedidos captados no período, com frete, e o GA4 mostra R$ 377 mil. A diferença assusta: R$ 123 mil.
 
-**Processamento.** "Data processing can take 24-48 hours. During that time, data in your reports may change" ([GA4](https://support.google.com/analytics/answer/11198161)). Conferir hoje o fechamento de ontem é conferir um número ainda em movimento.
+| Passo | Valor | Saldo |
+|---|---|---|
+| Pedidos captados na VTEX, com frete | | R$ 500 mil |
+| Tirar marketplace e televendas, que não passam pelo site | − R$ 60 mil | R$ 440 mil |
+| Tirar o frete | − R$ 36 mil | R$ 404 mil |
+| Tirar os pedidos que estão só na VTEX | − R$ 45 mil | R$ 359 mil |
+| Somar as compras que estão só no GA4 | + R$ 8 mil | R$ 367 mil |
+| Somar a diferença de valor nos pedidos que estão nos dois | + R$ 10 mil | R$ 377 mil |
+| **Receita no GA4** | | **R$ 377 mil** |
 
-**Eventos atrasados.** O export para BigQuery atualiza as tabelas diárias "for up to three days after the dates of the events" ([GA4](https://support.google.com/analytics/answer/7029846)). Três dias, não um.
+> No exemplo, R$ 96 mil são regra. Sobram R$ 27 mil, mas o cruzamento mostra que a tag perdeu R$ 45 mil, cerca de 11% da venda do site. Os erros para mais esconderam parte da perda.
 
-**Amostragem.** Acima de 10 milhões de eventos por consulta numa propriedade padrão, o relatório passa a ser estimado ([GA4](https://support.google.com/analytics/answer/13331292)). E a contagem de sessões usa HLL++, com precisão de "±1,63% para contagem de sessão" num intervalo de confiança de 95% ([Google for Developers, abr/2023](https://developers.google.com/analytics/blog/2023/bigquery-vs-ui)).
+É na lista "só na VTEX" que vale gastar hora de desenvolvedor. Mexer na tag não muda o que é regra. Quando alguém propõe refazer a instalação inteira do GA4 porque "os números não batem", peça primeiro esta tabela preenchida com os dados da sua loja. Ela mostra o tamanho do que dá para recuperar.
 
-**Modelagem de consentimento.** Aqui está a armadilha mais cara. A modelagem comportamental exige "at least 1,000 events per day with `analytics_storage='denied'` for at least 7 days" e mil usuários diários com consentimento concedido em 7 dos 28 dias anteriores ([GA4](https://support.google.com/analytics/answer/11161109)). Abaixo desse volume não há modelagem: o dado simplesmente não aparece. E acima dele, a mesma fonte do Google avisa que "none of the modeled data is available in the BigQuery event export", o número da interface e o número do BigQuery divergem por construção.
+## O cupom e o desconto também mudam a conta?
 
-**Coleta perdida antes de tudo isso.** A VTEX lista as causas na própria FAQ: bloqueio de JavaScript, ad blockers, [data layer mal configurado](https://precisian.io/blog/pt-BR/posts/o-que-e-data-layer/), página de confirmação que falha ou duplica, e aplicativos de pagamento que concluem a compra sem redirecionar para a confirmação ([VTEX](https://help.vtex.com/en/docs/tutorials/google-analytics-faq)). A Shopify é igualmente direta: "Google can only count visitors with JavaScript and cookies activated" ([Shopify](https://help.shopify.com/en/manual/reports-and-analytics/discrepancies)).
+Mudam, quando a tag envia o preço cheio. O Google pede que, havendo desconto, o campo `price` do item leve o [preço unitário já descontado](https://developers.google.com/analytics/devguides/collection/ga4/reference/events). A Adobe lista o cupom ignorado pela tag entre as [causas de receita maior no Google](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/diagnosing-google-ecommerce-revenue-discrepancies) do que no banco de dados da loja.
 
-E o navegador colabora contra. O WebKit bloqueia cookies de terceiros por padrão desde março de 2020 e apaga o armazenamento gravável por script "after seven days of Safari use without user interaction on the site" ([WebKit, 24/03/2020](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)). Sete dias sem retorno e o visitante recorrente vira visitante novo.
+Para testar, repita o pedido do passo 1 com um cupom ativo. Se o `value` chegar igual ao preço sem cupom, a diferença vai crescer em toda promoção, e a comparação piora nas semanas de desconto forte.
 
-## E por que a ORIGEM do pedido também diverge?
+## Por que o Pix e o boleto mudam o mês da venda?
 
-Porque a divergência de receita tem uma irmã que quase ninguém separa dela, e a causa é outra.
+Porque a VTEX marca o pedido como aprovado [só depois da confirmação de pagamento](https://help.vtex.com/pt/docs/tutorials/compreenda-o-valor-da-receita-aprovada), e a tag dispara quando a página de confirmação abre. O pedido feito no dia 30 e pago no dia 2 entra em meses diferentes. No cartão os dois momentos quase coincidem.
 
-A VTEX mantém uma página só para essa pergunta e a resposta é de modelo, não de coleta: os dois sistemas usam **modelos de atribuição diferentes**, o GA usa Last Interaction por padrão, os cookies são distintos, e o conceito de sessão da VTEX "is not a replica" do conceito do GA, ainda que ambos expirem com trinta minutos de inatividade ([VTEX](https://help.vtex.com/en/faq/why-is-the-origin-of-the-orders-different-on-vtex-and-on-google-analytics--frequentlyAskedQuestions_5030)).
+Se a sua lista "só na VTEX" for quase toda de Pix, o caminho é outro e está em [por que o Pix não aparece no GA4](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/).
 
-Isso importa na prática porque muda quem recebe o crédito. Um pedido que o GA4 atribui a busca paga pode aparecer como orgânico na VTEX, sem que nenhum dos dois esteja errado: eles estão respondendo perguntas diferentes sobre a mesma venda. Se o time de mídia otimiza pelo GA4 e o time comercial fecha o mês pela VTEX, os dois estão certos e vão discordar todo mês.
+## Recarregar a página de confirmação duplica a venda?
 
-Separar as duas divergências é o primeiro movimento de qualquer reconciliação. Diferença de **valor** vem de definição, reconhecimento e coleta. Diferença de **origem** vem de modelo de atribuição e de sessão. Tratar as duas como um problema só é o que faz a investigação não terminar nunca.
+A VTEX registra isso como [problema conhecido](https://help.vtex.com/en/known-issues/duplicate-transactions-being-recorded-in-google-analytics): cada visita à página de pedido concluído dispara o evento de novo. O GA4 se protege quando recebe o mesmo ID, porque [descarta compras repetidas com o mesmo `transaction_id`](https://support.google.com/analytics/answer/12313109) do mesmo usuário.
 
-## Como fica a aritmética da reconciliação?
+A proteção vira problema se a tag mandar o campo vazio. Nesse caso o Google trata todas as compras com `transaction_id` em branco como repetidas e elimina as que considera sobra. Uma tag quebrada assim pode derrubar a receita do GA4 de um dia para o outro.
 
-O formato que funciona é uma cascata, do número do analytics até o da plataforma, com cada linha nomeada e assinada por quem decidiu.
+## E quando a origem do pedido também não bate?
 
-Comece pelo valor do GA4 no período. Some frete e imposto, que ele exclui por definição. Some os pedidos que nunca passaram pelo site. Subtraia cancelamento, devolução e recusa de antifraude, se o seu lado da comparação os mantiver. Ajuste a janela para o reconhecimento de boleto e Pix. O que sobrar de diferença depois dessas cinco linhas é o que realmente merece investigação técnica, e costuma ser uma fração pequena do susto inicial.
+É outro problema, com outra causa. A FAQ da VTEX explica que os dois sistemas usam [modelos de atribuição, cookies e conceito de sessão diferentes](https://help.vtex.com/en/docs/tutorials/google-analytics-faq). O mesmo pedido pode ser busca paga no GA4 e orgânico na VTEX.
 
-A utilidade da cascata não é chegar a zero. É transformar "os números não batem" numa lista de cinco decisões que alguém pode arbitrar, em vez de um mistério que volta toda segunda-feira.
+Na prática, o time de mídia lê uma origem no GA4, o time comercial lê outra na VTEX e os dois defendem verbas diferentes para o mesmo pedido. Escolha um dos sistemas para falar de origem e avise quem usa o outro.
 
-## Como diagnosticar na sua operação esta semana?
+Resolva primeiro o valor, depois a origem. Ao mexer nos dois juntos, você perde a noção de qual ajuste mudou qual número.
 
-Quatro passos, em ordem de esforço. Nenhum exige ferramenta nova.
+## Quando a diferença não tem conserto?
 
-**Escreva as três definições antes de olhar qualquer número.** Frete, imposto, desconto, cancelamento, devolução, antifraude: dentro ou fora, em cada sistema. A maior parte da diferença costuma aparecer aqui, antes de qualquer investigação técnica.
+Marketplace, televendas e loja física não abrem a página de confirmação do site. Nenhuma correção de tag traz esses pedidos para o GA4. Também não volta o passado: o evento que não foi coletado em outubro não aparece no relatório de outubro porque a tag foi corrigida em dezembro.
 
-**Separe por meio de pagamento.** Compare cartão contra cartão. Se a divergência do cartão for pequena e a do boleto for grande, o problema é momento de reconhecimento, não coleta.
-
-**Compare a mesma janela com três dias de folga.** Fechar o mês no dia 1º mistura dado ainda em processamento com dado consolidado.
-
-**Confira se você está acima do limiar de modelagem.** Se não estiver, a fatia sem consentimento não está sendo estimada, está ausente.
-
-## Quando isso não tem conserto?
-
-Quando o pedido nunca passou pelo site.
-
-Televendas, representante, loja física e marketplace produzem receita que a plataforma conhece e o GA4 nunca viu, porque não houve navegador. Nenhuma correção de tag alcança esse pedido: ele não é um evento perdido, é um evento que nunca existiu. A única saída é reconciliar na camada de dados, não na de analytics.
-
-O mesmo vale para a janela de atribuição. O GA4 usa 30 dias para eventos de aquisição e 90 dias para os demais, e mudar a janela "vale só daqui pra frente" ([GA4](https://support.google.com/analytics/answer/10597962)). Histórico não se recalcula.
-
-Reconciliar isso significa trazer as fontes para um lugar onde as definições sejam escritas uma vez e lidas por todos os sistemas, que é o trabalho da [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/) sobre um [data lake isolado por cliente](https://precisian.io/demonstracao). Sem isso, cada relatório reimplementa a regra e a diferença volta no mês seguinte.
+Para esses casos, a receita oficial precisa morar fora do GA4, em um lugar onde o pedido da VTEX, o evento do GA4 e a nota do ERP se encontrem. O GA4 continua útil para comparar campanhas entre si.
 
 ## O que este artigo não cobre?
 
-Não dá uma magnitude típica de divergência, e isso é deliberado. Procurei em Google, Adobe, Shopify e VTEX: **nenhuma publica um percentual esperado**, e a Adobe, que chega mais perto, recusa-se explicitamente a dar um. As faixas do tipo "de cinco a dez por cento é normal" que circulam vêm de material sem dado próprio. Este artigo não repete nenhuma.
+Não existe aqui um percentual "normal" de diferença. Nas páginas da VTEX e do Google que lemos, nenhum dos dois publica essa faixa para receita entre loja e GA4. A Adobe, que compara o Google com a ferramenta de relatórios do Magento, diz que os dois não devem mostrar o mesmo número: a resposta é ["não" em quase todos os casos](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/diagnosing-google-ecommerce-revenue-discrepancies).
 
-Também não cobre implementação de server-side, nem o caso específico de marketplace, que tem uma causa própria: a plataforma do marketplace não devolve origem de venda em nenhum campo de API.
+Também ficam de fora a coleta pelo servidor e a leitura por API, que tem avisos próprios em [API do Google Analytics](https://precisian.io/blog/pt-BR/posts/api-do-google-analytics/).
 
-Se a extração do GA4 é feita pela API, os avisos que mudam o número entre uma leitura e outra estão em [API do Google Analytics](https://precisian.io/blog/pt-BR/posts/api-do-google-analytics/).
+## Como evitar refazer essa conta todo mês?
 
-Se seus dois painéis divergem e ninguém sabe qual está certo, comece escrevendo as três definições de receita antes de abrir qualquer ferramenta. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.vtex-ga4-nao-batem.texto#diagnostico), sem compromisso de contrato.
+Escreva em uma página o que é receita na sua operação: qual data vale, se o frete entra, o que acontece com o cancelado. Depois faça todos os relatórios lerem essa mesma regra, que é o papel de uma [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
+
+A Precisian reúne VTEX, GA4 e as outras fontes em um lake isolado por cliente, aplica a definição de receita escrita com o time do cliente e entrega o número por MCP, API ou no BI que a empresa já usa. Veja como isso funciona em [GA4, loja e ERP não batem](https://precisian.io/numeros-que-batem).
+
+Se a sua conta deixou uma sobra que ninguém explica, comece por ela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.vtex-ga4-nao-batem.texto#diagnostico), sem compromisso de contrato.
