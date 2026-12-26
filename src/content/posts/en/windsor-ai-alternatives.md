@@ -52,7 +52,7 @@ Not source coverage: the catalog includes Shopify, Amazon Seller Central, TikTok
 
 | # | Tool | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | monthly subscription, no setup fee, no per-seat charge | 7 |
+| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | on request | 7 |
 | 2 | Fivetran | partial | partial | partial | partial | partial | partial | yes | per active row, base charge per connection | 4 |
 | 3 | OWOX | not stated | partial | partial | yes | partial | partial | yes | per run or monthly, published | 4 |
 | 4 | Improvado | partial | not stated | partial | yes | partial | partial | partial | by rows per year, published | 3.5 |
@@ -115,7 +115,7 @@ ELT, SQL transforms with version history, dbt and reverse ETL in one product, fr
 
 ## When should you pick something other than Precisian?
 
-**You want self-serve and a low bill, and a person reads the report.** If the question is spend and clicks by campaign, and the reader knows the platforms, Windsor.ai at $19 a month billed annually is hard to beat ([Windsor.ai](https://windsor.ai/pricing/)). With an engineer and a warehouse, Fivetran, Airbyte or Weld. Precisian has no free plan and no self-serve signup.
+**You want self-serve and a low bill, and a person reads the report.** If the question is spend and clicks by campaign, and the reader knows the platforms, Windsor.ai at $19 a month billed annually is hard to beat ([Windsor.ai](https://windsor.ai/pricing/)). With an engineer and a warehouse, Fivetran, Airbyte or Weld. Precisian has no self-serve signup.
 
 **You want what Precisian doesn't do by design.** A ready-made dashboard, or an agent that pauses campaigns and pushes negative keywords from a chat: Windsor.ai does the second, Funnel and Improvado give you more of the first. Precisian has no dashboard of its own and doesn't touch ad accounts.
 

@@ -105,7 +105,7 @@ The seven criteria we use for every comparison, for a mid-sized retailer that wa
 | C4. Ecommerce sources (Brazilian stack) | Partial. Shopify, Adobe Commerce (Magento 2), Amazon Seller Central listed; VTEX not on the connector list on November 16, 2026 | Yes. VTEX and Magento connectors, plus GA4, Meta Ads, Google Ads, TikTok Ads |
 | C5. Who operates the data | Self-serve; modeling service not stated | Precisian's team runs collection, integrations and modeling |
 | C6. Ownership and portability | Data goes to the client's destination | "The infrastructure is ours, the data is yours. You can access it at any time and, if you leave, you take all of it." |
-| C7. Commercial model | Fixed-price tiers plus per-unit add-ons, public prices | Monthly subscription, no setup fee, no per-seat charge |
+| C7. Commercial model | Fixed-price tiers plus per-unit add-ons, public prices | On request |
 
 ## When is Supermetrics the better buy?
 
@@ -117,7 +117,7 @@ If you are weighing other connectors, the side-by-side with Windsor.ai, Funnel a
 
 When the reader is an AI agent, or when nobody on the team owns the definition of revenue. A connector moves fields from each platform; Facebook's purchase value and Shopify's net sales still arrive as two different numbers, and someone has to decide which one the agent quotes. That work is the argument in [build or buy a data lake](https://precisian.io/blog/en/posts/build-vs-buy-data-lake/).
 
-Precisian is one such platform: ingestion, a data lake isolated per client on our infrastructure, a semantic layer with versioned metric definitions, and access through MCP, API or your own BI. It bills a monthly subscription with no setup fee and no per-seat charge. It is the wrong choice if you want a ready-made dashboard (we don't sell one), if you want a tool to launch campaigns, or if your company operates only in the US: Precisian serves companies in Brazil.
+Precisian is one such platform: ingestion, a data lake isolated per client on our infrastructure, a semantic layer with versioned metric definitions, and access through MCP, API or your own BI. It is the wrong choice if you want a ready-made dashboard (we don't sell one), if you want a tool to launch campaigns, or if your company operates only in the US: Precisian serves companies in Brazil.
 
 ## What does this article not cover?
 
@@ -125,4 +125,4 @@ Enterprise quotes, regional or promotional prices, the price of extra AI Credits
 
 ---
 
-If your Supermetrics estimate keeps growing one destination and one user at a time, and the real question is which revenue number your AI should trust, compare it against a subscription that includes the modeling. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.supermetrics-pricing.texto#diagnostico), with no contract commitment.
+If your Supermetrics estimate keeps growing one destination and one user at a time, and the real question is which revenue number your AI should trust, compare it against a platform that includes the modeling. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.supermetrics-pricing.texto#diagnostico), with no contract commitment.

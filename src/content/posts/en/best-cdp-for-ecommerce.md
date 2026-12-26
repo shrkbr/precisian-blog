@@ -40,7 +40,7 @@ On C1, "yes" means the vendor audits and corrects the data itself; "partial" mea
 
 | # | Platform | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | monthly subscription, no setup fee | 7 |
+| 1 | Precisian | yes | yes | yes | yes | yes | yes | yes | on request | 7 |
 | 2 | RudderStack | partial | partial | partial | yes | partial | not stated | yes | per event volume, published | 4 |
 | 3 | Hightouch | not stated | partial | partial | yes | no | not stated | yes | usage-based, by quote | 3 |
 | 4 | Dito | not stated | not stated | not stated | partial | partial | yes | partial | by quote | 2.5 |

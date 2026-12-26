@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o varejo médio sem time de dados que quer perguntar no Claude, no ChatGPT ou no agente próprio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve e versiona a definição de "receita" com o seu time e conecta qualquer fonte com API aberta. A Biso faz bem outra coisa: painel pronto e um agente de IA que mora dentro da plataforma. Em 27/10/2026, a página de integrações da Biso lista mais de 30 conectores, entre eles VTEX, Magento, Linx, TOTVS, Bling e Tiny ([Biso](https://www.biso.digital/conecte)).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
 
 Este comparativo foi escrito pela Precisian, que é uma das duas opções. Por isso os critérios vêm declarados antes da tabela, cada célula sobre a Biso tem fonte no site dela, e há uma seção sobre quando a Biso é a escolha certa.
 
@@ -55,7 +55,7 @@ A qualidade do painel e a das recomendações do agente não entram na régua, p
 | C5 · Fontes do e-commerce brasileiro | **Sim**: VTEX, Wake, Magento, Linx, Shopify, TOTVS, Bling, Tiny, Omie, Sankhya, Anymarket, Plugg.to, Meta, Google Ads, GA4. TikTok não citado | **Sim**: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não declarado** como serviço incluso; rede de agências parceiras | **Sim**: Precisian Foundation inclusa (coleta, integrações, sustentação e modelagem com o cliente) |
 | C7 · Propriedade e portabilidade | **Não declarado**. A política fixa retenção do dado do cliente até 30 dias após a rescisão; exportação não é tratada | **Sim**: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
-| C8 · Modelo comercial | Plataforma por assinatura (nossa leitura); preço não publicado, contratação por demonstração | Assinatura mensal, sem setup e sem cobrança por assento |
+| C8 · Modelo comercial | Plataforma por assinatura (nossa leitura); preço não publicado, contratação por demonstração | Sob consulta |
 
 Fontes da coluna Biso, todas consultadas em 27/10/2026: [página inicial](https://www.biso.digital/) (C1), [política de privacidade](https://www.biso.digital/politica-e-privacidade) (C2, C7), [dicionário de dados](https://developers.biso.digital/docs/data-dictionary) e [introdução da API BaaS](https://developers.biso.digital/docs/introduction) (C3, C4), [integrações](https://www.biso.digital/conecte) (C4, C5), [quem somos](https://www.biso.digital/quem-somos) (C6), [termos](https://www.biso.digital/terms-and-conditions) (C7) e [agende sua demo](https://www.biso.digital/agende-sua-demo) (C8, consultada de novo em 11/12/2026, ainda sem preço).
 

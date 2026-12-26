@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para um e-commerce médio brasileiro, com vários canais e sem time de dados, que quer usar IA sobre os números do negócio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem 17 fontes prontas. A Porter Metrics faz bem outra coisa: leva mídia e VTEX ao Looker Studio, ao Sheets e ao Claude, pagando por conta conectada. Em 11/12/2026, a Porter cobra US$ 12,50 por conta por mês no plano anual, com plano gratuito de três contas ([Porter, preços](https://portermetrics.com/en/pricing/)).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Plataforma em operação em mais de 40 contas ativas. Os casos em que a Porter é a escolha certa estão em "Quando escolher a Porter Metrics e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Plataforma em operação em mais de 40 contas ativas. Os casos em que a Porter é a escolha certa estão em "Quando escolher a Porter Metrics e não a Precisian?", abaixo.
 
 > **Porter Metrics**: plataforma de dados de marketing sem código, fundada em Manizales, na Colômbia ([Forbes Colombia, 03/11/2022](https://forbes.co/2022/11/03/emprendedores/esta-startup-de-automatizacion-de-datos-de-manizales-factura-mas-de-us500-000-al-ano/)), hoje contratada pela Porter Metrics Inc., de Delaware ([termos](https://portermetrics.com/en/tos/)). Conecta mais de 30 fontes a Looker Studio, Google Sheets, Power BI, BigQuery e a chats de IA via MCP, e também executa ações em plataformas de anúncio e redes ([llms.txt da Porter](https://portermetrics.com/llms.txt)).
 
@@ -61,7 +61,7 @@ Preço de entrada, dashboards prontos e automação de campanha ficaram fora da 
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** GA4, Meta, Google Ads, TikTok Ads e mais oito de mídia; VTEX pronta para Claude (pedidos, SKU, estoque). Magento, Mercado Livre, Nuvemshop, RD Station e ERP não têm página | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço sem código; serviço gerenciado de BigQuery e de implantação vendido à parte, sem preço publicado | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** "You retain full ownership of all Customer Data"; após o cancelamento, o dado é apagado em até 30 dias. Quem grava no próprio BigQuery já está com ele | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em dólar por conta conectada: US$ 12,50/conta/mês no anual; créditos de IA à parte; plano gratuito com três contas | Assinatura mensal, sem setup e sem cobrança por assento |
+| C8 · Modelo comercial | Assinatura em dólar por conta conectada: US$ 12,50/conta/mês no anual; créditos de IA à parte; plano gratuito com três contas | Sob consulta |
 
 Fontes da coluna Porter, consultadas em 16/11/2026, com a página de preços relida em 11/12/2026: [preços](https://portermetrics.com/en/pricing/) (C1, C2, C3, C4, C6, C8), [termos de serviço](https://portermetrics.com/en/tos/) (C2, C7), [conector VTEX](https://portermetrics.com/en/connectors/claude/vtex/) (C3, C5), [conectores](https://portermetrics.com/en/connectors/) (C5) e [llms.txt](https://portermetrics.com/llms.txt) (C4).
 
@@ -73,7 +73,7 @@ Primeiro no C1, depois em onde a definição de receita mora (C3) e em quem oper
 
 **C3: a definição mora no prompt.** O conector VTEX da Porter documenta a armadilha: a VTEX soma pedido cancelado no total de vendas, por isso "the prompts ask for **invoiced** orders whenever they mean net sales" ([Porter, VTEX](https://portermetrics.com/en/connectors/claude/vtex/)). A regra "receita é pedido faturado, com ou sem frete" fica, então, na frase que cada pessoa digita no Claude. Outro exemplo sintético, com números redondos: a loja teve R$ 1 milhão em `Order Value` no mês, R$ 80 mil disso foram pedidos cancelados e, nos pedidos faturados, R$ 70 mil foram frete e imposto. Três pessoas do time perguntam "quanto vendemos em outubro" e recebem R$ 1 milhão, R$ 920 mil ou R$ 850 mil, conforme o prompt de cada uma. No blog, esse efeito se chama [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/), e a origem do problema na VTEX está em [VTEX e GA4 não batem](https://precisian.io/blog/pt-BR/posts/vtex-ga4-nao-batem/). Na Precisian, a definição é escrita uma vez com o seu financeiro e versionada, e toda pergunta passa por ela; é o que descrevemos em [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
 
-**C6: quem faz o trabalho.** A Porter é sem código e de autosserviço: você conecta, escolhe os campos e escreve as perguntas. Ela oferece um serviço gerenciado à parte ("Our marketers and developers build your marketing data warehouse"), sem preço publicado. Na Precisian, coleta, integrações e modelagem são da Precisian Foundation, incluída na mensalidade. Quando falta uma fonte, como um ERP ou um marketplace com API aberta, a Precisian conecta, depois de validar a API. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
+**C6: quem faz o trabalho.** A Porter é sem código e de autosserviço: você conecta, escolhe os campos e escreve as perguntas. Ela oferece um serviço gerenciado à parte ("Our marketers and developers build your marketing data warehouse"), sem preço publicado. Na Precisian, coleta, integrações e modelagem são da Precisian Foundation. Quando falta uma fonte, como um ERP ou um marketplace com API aberta, a Precisian conecta, depois de validar a API. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa.
 
 ## Quando escolher a Porter Metrics e não a Precisian?
 
@@ -81,7 +81,7 @@ Primeiro no C1, depois em onde a definição de receita mora (C3) e em quem oper
 
 **Você quer operar campanha pelo chat.** A Porter cria campanha pausada, sobe criativo e agenda post, com aprovação por ação. A Precisian não ativa campanha.
 
-**Você quer começar grátis e montar sozinho.** O plano gratuito cobre três contas, e uma loja com GA4, Meta, Google Ads, TikTok Ads e VTEX paga 5 × US$ 12,50 = US$ 62,50 por mês no anual (conta minha sobre a [tabela de preços](https://portermetrics.com/en/pricing/)). Se você tem BigQuery e alguém de SQL para escrever a regra de negócio, a Porter vira um transporte barato. A Precisian não tem plano gratuito nem autosserviço.
+**Você quer começar grátis e montar sozinho.** O plano gratuito cobre três contas, e uma loja com GA4, Meta, Google Ads, TikTok Ads e VTEX paga 5 × US$ 12,50 = US$ 62,50 por mês no anual (conta minha sobre a [tabela de preços](https://portermetrics.com/en/pricing/)). Se você tem BigQuery e alguém de SQL para escrever a regra de negócio, a Porter vira um transporte barato. A Precisian não tem autosserviço.
 
 ## O que recomendar, por perfil?
 

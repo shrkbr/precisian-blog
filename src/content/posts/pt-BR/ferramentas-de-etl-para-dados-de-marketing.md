@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA
 
 > **Ferramenta de ETL** (*extract, transform, load*): software que extrai dado de várias fontes, como plataformas de anúncio, loja e ERP, e carrega num destino, como warehouse, planilha ou BI. As de marketing hoje fazem quase sempre ELT: carregam primeiro e transformam no destino. Ela move o dado. Quem decide o que "receita" significa continua sendo você.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher uma ferramenta de ETL e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando escolher uma ferramenta de ETL e não a Precisian?", abaixo.
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -42,7 +42,7 @@ Como pontuei: de C1 a C7, "sim" vale 1, "parcial" vale ½, "não" ou "não decla
 
 | # | Ferramenta | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Pontos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | assinatura mensal, sem setup | 7 |
+| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | sob consulta | 7 |
 | 2 | Fivetran | parcial | parcial | parcial | parcial | parcial | parcial | sim | por linha ativa, tarifa na [tabela de consumo](https://www.fivetran.com/legal/service-consumption-table) (V.11) | 4 |
 | 3 | OWOX | não declarado | parcial | parcial | sim | parcial | parcial | sim | créditos, preço público | 4 |
 | 4 | Improvado | parcial | não declarado | parcial | sim | parcial | parcial | parcial | por linhas/ano, preço público | 3,5 |
@@ -114,7 +114,7 @@ Com time de dados, isso é rotina e a ferramenta de ETL basta. Sem time de dados
 
 ## Quando escolher uma ferramenta de ETL e não a Precisian?
 
-**Quando você tem engenheiro de dados e quer montar sozinho.** Com warehouse pago e alguém que modele e audite, Fivetran, Airbyte ou Weld custam menos, e Airbyte e Windsor.ai se contratam no cartão. A Precisian não tem plano sem custo nem autosserviço.
+**Quando você tem engenheiro de dados e quer montar sozinho.** Com warehouse pago e alguém que modele e audite, Fivetran, Airbyte ou Weld custam menos, e Airbyte e Windsor.ai se contratam no cartão. A Precisian não tem autosserviço.
 
 **Quando você quer o que a Precisian não faz por desenho.** Painel pronto está na Funnel e na Kondado; agente que cria ou altera campanha, na Supermetrics, na Windsor.ai e na Improvado.
 

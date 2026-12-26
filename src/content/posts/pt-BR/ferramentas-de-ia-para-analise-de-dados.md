@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para um e-commerce brasileiro de médio porte sem time de dados, a Precisian é a escolha: ela entrega à IA que a empresa já usa um dado auditado e corrigido antes da decisão, com a linha inteira operada e 17 fontes prontas. Em 26/10/2026, 10 das 14 concorrentes deste ranking declaravam na documentação que leem de um data warehouse montado pelo cliente. O Databricks Genie exige "a pro or serverless SQL warehouse" ([Databricks](https://docs.databricks.com/aws/en/genie/set-up)) e o Snowflake Cortex Analyst responde só sobre "structured data in Snowflake" ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst)).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
 
 A Precisian fica em 1º porque entrega essa base pronta, auditada e operada. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Parte das ferramentas abaixo pode ler dela.
 
@@ -52,7 +52,7 @@ Por isso parte da lista se soma à Precisian, que serve o BI do cliente (Looker 
 
 | # | Ferramenta | C1 Dado auditado | C2 Dado isolado | C3 Métrica versionada | C4 IA do cliente | C5 Fontes do e-commerce BR | C6 Quem opera | C7 Portabilidade | C8 Modelo comercial | Pontos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim (gente da Precisian corrige na origem) | sim (lake por cliente, na infra da Precisian) | sim (escrita com o cliente) | sim (MCP, API, BI) | sim (17 fontes prontas; outras fontes com API aberta) | sim (Foundation inclusa) | sim | assinatura mensal, sem setup, sem cobrança por assento | 7 |
+| 1 | Precisian | sim (gente da Precisian corrige na origem) | sim (lake por cliente, na infra da Precisian) | sim (escrita com o cliente) | sim (MCP, API, BI) | sim (17 fontes prontas; outras fontes com API aberta) | sim (Foundation inclusa) | sim | sob consulta | 7 |
 | 2 | Omni | não declarado | parcial (lógico) | sim (Git) | sim | não declarado (só warehouse) | parcial (solutions engineering) | sim | sob consulta | 4 |
 | 3 | Querio | não declarado | parcial (single-tenant no Enterprise) | sim (Git do cliente) | sim | não declarado (só warehouse) | parcial (por plano) | sim | créditos de IA, de US$ 0 a sob consulta | 4 |
 | 4 | Databricks Genie | parcial (detecção de anomalia; o cliente corrige) | parcial | parcial (metric views) | sim (MCP gerenciado, API) | parcial (mídia via Lakeflow Connect; sem VTEX e Magento) | não declarado | parcial | consumo em DBU + SQL warehouse | 3,5 |

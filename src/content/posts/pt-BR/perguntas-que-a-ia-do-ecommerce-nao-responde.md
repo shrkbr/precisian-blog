@@ -85,7 +85,7 @@ Quando duas condições se juntam. A primeira é a empresa já pagar por uma IA 
 
 Para testar hoje, faça à sua IA a pergunta 2 da tabela e compare com o número que o financeiro fechou no mês. Se ela não souber de onde tirar o faturamento, ou se tirar e der um número diferente sem explicar por quê, a pergunta precisa de definição antes de precisar de modelo melhor.
 
-A Precisian não vende a IA nem o painel; ela entrega a parte que falta entre os dois. Pedido (VTEX ou Magento), ERP (com API aberta, depois de validação técnica), Google Ads, Meta, TikTok, GA4 e as demais fontes ficam num data lake de cada cliente, isolado dos outros e hospedado na infraestrutura da Precisian, e as definições de receita, margem, cliente novo e canal são escritas com o time do cliente numa camada semântica versionada, incluída na mensalidade. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo. O modelo que a empresa já usa faz as dez perguntas por MCP; o BI e a automação, por API ou conexão direta.
+A Precisian não vende a IA nem o painel; ela entrega a parte que falta entre os dois. Pedido (VTEX ou Magento), ERP (com API aberta, depois de validação técnica), Google Ads, Meta, TikTok, GA4 e as demais fontes ficam num data lake de cada cliente, isolado dos outros e hospedado na infraestrutura da Precisian, e as definições de receita, margem, cliente novo e canal são escritas com o time do cliente numa camada semântica versionada. A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo. O modelo que a empresa já usa faz as dez perguntas por MCP; o BI e a automação, por API ou conexão direta.
 
 ## O que este artigo não cobre?
 

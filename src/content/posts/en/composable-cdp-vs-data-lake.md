@@ -62,7 +62,7 @@ A lake also keeps **history**, raw and replayable. If you're weighing the storag
 <tr><td>Identity resolution</td><td>In the vendor, real-time profiles</td><td>In your warehouse</td><td>Customer as an analysis entity in the semantic layer; no profile served for triggering</td></tr>
 <tr><td>Reaction time</td><td>Real-time audiences by default</td><td>Scheduled syncs (cron down to 1 minute)</td><td>Triggers nothing</td></tr>
 <tr><td>Non-customer data (spend, shipping, refunds)</td><td>Outside the design</td><td>Whatever is in your warehouse</td><td>The center of the design</td></tr>
-<tr><td>Pricing unit</td><td>Monthly tracked users; rate on request</td><td>Usage-based, no MTU limits; rate on request</td><td>Monthly subscription, no setup fee, no per-seat charge</td></tr>
+<tr><td>Pricing unit</td><td>Monthly tracked users; rate on request</td><td>Usage-based, no MTU limits; rate on request</td><td>On request</td></tr>
 <tr><td>Who operates it</td><td>Lifecycle and CRM team</td><td>Data team plus marketing</td><td>Precisian maintains it; the client's team queries it</td></tr>
 <tr><td>Where the data lives</td><td>Vendor infrastructure</td><td>Your warehouse, plus sync results in a vendor-managed bucket</td><td>A lake isolated per client, on Precisian's infrastructure</td></tr>
 </tbody>

@@ -90,7 +90,7 @@ Auditing is the most underestimated line, because the common failure looks like 
 | Criterion | Precisian | Fivetran | Airbyte Cloud | Airbyte Core (self-hosted) |
 |---|---|---|---|---|
 | Audited before the decision | yes: audited, reconciled and fixed at the source by Precisian's team | partial: dbt tests your team writes and acts on | not stated | you |
-| Billing unit | monthly subscription, no setup fee, no per-seat charge | MAR + US$ 5 base per connection | credits or capacity | no license; infra and people |
+| Billing unit | on request | MAR + US$ 5 base per connection | credits or capacity | no license; infra and people |
 | Predictability | high: one subscription | medium: per-MAR rate published, priced per connection | medium: credit price published | high on infra, low on people |
 | Long-tail ecommerce sources | 17 ready sources; any other source with an open API | listed; check the badge | often community-maintained | community code or yours |
 | Who fixes breakage | Precisian (Precisian Foundation) | Fivetran on its connectors; you on the SDK | Airbyte on 67 connectors; community or you on the rest | you |
@@ -105,7 +105,7 @@ The question that matters most is the first row, and right behind it, who mainta
 
 Precisian is a managed data platform: ingestion, a data lake isolated per client on Precisian's infrastructure, audit and correction at the source, a semantic layer, and access through MCP, API or your BI. Three cases call for something else.
 
-**You want to build it yourself, with an engineer and a warehouse already paid for.** If your team runs BigQuery or Snowflake, already uses dbt, and wants self-serve tooling it controls, Fivetran or Airbyte slots into what you have. Precisian has no free plan and no self-serve signup.
+**You want to build it yourself, with an engineer and a warehouse already paid for.** If your team runs BigQuery or Snowflake, already uses dbt, and wants self-serve tooling it controls, Fivetran or Airbyte slots into what you have. Precisian has no self-serve signup.
 
 **You want what Precisian doesn't do by design.** A dashboard of its own, or a tool that activates campaigns or sends email. Precisian delivers the data to your AI, BI or automation and stops there.
 

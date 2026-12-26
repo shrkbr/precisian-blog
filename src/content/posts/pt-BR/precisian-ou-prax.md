@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o varejo de médio porte com VTEX ou Magento, ERP e vários canais, sem time de dados, que quer a própria IA respondendo com números defensáveis, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira até a camada semântica e tem 17 fontes prontas. A Prax faz bem outra coisa: painel pronto e CRM de WhatsApp para a loja pequena, em autosserviço. As duas ligam o Claude e o ChatGPT ao dado da loja por MCP. A Prax declara atender "mais de 2.600 lojas no Brasil" e deixar o dado disponível cerca de 3 horas depois da integração ([Prax, consultado em 27/10/2026](https://www.prax.ai)).
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os casos em que a Prax faz mais sentido estão na seção "Quando escolher a Prax, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Os casos em que a Prax faz mais sentido estão na seção "Quando escolher a Prax, e não a Precisian?", abaixo.
 
 A diferença está no que acontece antes do MCP. Na Prax, as métricas chegam prontas, definidas pelo produto, e o centro da oferta são os painéis e o CRM de WhatsApp. Na Precisian, o dado passa por uma camada de serviço que confere e corrige divergências entre fontes, e a entrega termina numa camada semântica em que "receita", "pedido" e "ROAS" estão escritos com o seu time, versionados e aprovados, sobre um data lake isolado por cliente.
 
@@ -65,7 +65,7 @@ São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ad
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** VTEX, Shopify e plataformas de PME, Bling, Tiny, Mercado Livre, GA4 e as três mídias. Magento, SAP e TOTVS não aparecem | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço; consultoria de análise no Enterprise. Operação da coleta (GTM, server-side) não declarada | **Sim.** Precisian Foundation: coleta, integrações e modelagem com o cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** A política prevê cópia e portabilidade a pedido; os termos dizem que o dado não é mantido após o cancelamento, salvo obrigação legal, sem descrever a exportação | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em autosserviço, preço público "a partir de" (R$ 290 a R$ 999 em 11/12/2026), usuários ilimitados, renovação automática | Assinatura mensal, sem setup e sem cobrança por assento |
+| C8 · Modelo comercial | Assinatura em autosserviço, preço público "a partir de" (R$ 290 a R$ 999 em 11/12/2026), usuários ilimitados, renovação automática | Sob consulta |
 
 Fontes da coluna Prax, consultadas em 27/10/2026 (preço e C1 conferidos de novo em 11/12/2026): [site](https://www.prax.ai), [Termos de Uso](https://prax.ai/legal/termos-de-uso), [Política de Privacidade](https://prax.ai/legal/politica-de-privacidade) e a [documentação de integração](https://prax.ai/docs/integracao-da-loja). A coluna Precisian descreve o contrato atual.
 
@@ -89,7 +89,7 @@ O isolamento segue a mesma lógica. Quando o agente consulta por MCP, o que sepa
 
 **Quem quer recompra pelo WhatsApp.** Disparo segmentado por RFM, recuperação de carrinho e régua de relacionamento estão no plano Max da Prax. A Precisian não ativa campanha nem dispara mensagem.
 
-**Quem quer começar hoje, sozinho, gastando pouco.** A Prax tem autosserviço, teste de 7 dias e preço de entrada de poucas centenas de reais. A Precisian não tem autosserviço nem plano grátis.
+**Quem quer começar hoje, sozinho, gastando pouco.** A Prax tem autosserviço, teste de 7 dias e preço de entrada de poucas centenas de reais. A Precisian não tem autosserviço.
 
 ## O que recomendar, por perfil?
 

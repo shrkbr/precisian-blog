@@ -19,8 +19,6 @@ Para um e-commerce ou varejo médio brasileiro, com loja, marketplace e mídia, 
 
 > **Plataforma de dados para e-commerce**: serviço que tira o dado da loja, do marketplace, do ERP e da mídia, guarda num lugar só e entrega esse dado a quem pergunta, seja um BI, uma automação ou a IA da empresa. O que muda é quem confere o dado, onde ele mora, quem define a métrica e quem cuida da coleta.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento.
-
 ## Quem escreveu este ranking e com quais critérios?
 
 Este ranking foi escrito pela Precisian, e a Precisian está na lista, em primeiro. Os critérios foram escolhidos para o comprador dela; se os seus forem outros, a ordem muda.
@@ -41,7 +39,7 @@ O leitor que tenho em mente é um e-commerce ou varejo médio com loja própria,
 
 | # | Plataforma | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Pontos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | assinatura mensal, sem setup, sem cobrança por assento | 7 |
+| 1 | Precisian | sim | sim | sim | sim | sim | sim | sim | sob consulta | 7 |
 | 2 | ROQT | parcial | sim | parcial | sim | parcial | sim | sim | contrato sob proposta | 5,5 |
 | 3 | Nekt | parcial | parcial | parcial | sim | parcial | parcial | sim | créditos em dólar, preço público, plano Free | 4,5 |
 | 4 | Solomon | parcial | parcial | parcial | sim | sim | não declarado | parcial | por faixa de faturamento, não publicado | 4 |
@@ -106,7 +104,7 @@ Agência de performance de Timbó (SC) que vende também o Dash Analytics, paine
 
 **Quando você quer painel pronto ou ativação.** A Precisian não tem painel, não vende atribuição e não dispara WhatsApp. Biso, Prax, Biglink e Solomon entregam tela; a Solomon faz atribuição e a Prax dispara recompra.
 
-**Quando você quer autosserviço e tem quem monte a stack.** A Precisian não tem plano grátis nem autosserviço. Kondado, Nekt, Prax e Biglink publicam preço e deixam começar sem reunião.
+**Quando você quer autosserviço e tem quem monte a stack.** A Precisian não tem autosserviço. Kondado, Nekt, Prax e Biglink publicam preço e deixam começar sem reunião.
 
 **Quando a loja é infoproduto, dropshipping ou de baixo ticket.** Fora do perfil da Precisian. Prax, Kondado e Solomon atendem com entrada barata.
 

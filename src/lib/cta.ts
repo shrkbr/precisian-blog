@@ -71,7 +71,7 @@ const COPY: Record<CtaLang, Record<CtaName, { title: string; line: string }>> = 
         },
     ficha: {
       title: 'O que a Precisian inclui',
-      line: 'Assinatura mensal, sem setup e sem cobrança por assento. A ficha técnica detalha conectores, camada semântica, MCP, API e isolamento por cliente.',
+      line: 'A ficha técnica detalha conectores, camada semântica, MCP, API e isolamento por cliente.',
     },
     demo: {
       title: 'Veja a IA respondendo sobre dado definido',
@@ -98,7 +98,7 @@ const COPY: Record<CtaLang, Record<CtaName, { title: string; line: string }>> = 
         },
     ficha: {
       title: 'What Precisian includes',
-      line: 'Monthly subscription, no setup fee, no per-seat charge. The spec sheet covers connectors, semantic layer, MCP, API and per-client isolation.',
+      line: 'The spec sheet covers connectors, semantic layer, MCP, API and per-client isolation.',
     },
     demo: {
       title: 'See AI answer from defined metrics',

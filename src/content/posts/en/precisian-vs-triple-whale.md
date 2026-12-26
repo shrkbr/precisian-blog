@@ -59,7 +59,7 @@ Moby adjusts budgets, pauses ads and launches campaigns "within your approval se
 | C5 · Brazilian e-commerce sources | **Partial.** Shopify, WooCommerce, BigCommerce native; Magento as "custom"; VTEX not listed; broad ad coverage including Meta, Google Ads, TikTok and Amazon Ads | **Yes.** 17 ready-made connectors (VTEX, Magento, GA4, Meta Ads, Google Ads and TikTok Ads among them), and any other source with an open API can be connected |
 | C6 · Who operates the data | **Partial.** Self-serve, with implementation specialists, dedicated success on Enterprise and the Moby Concierge service add-on; on custom platforms the customer sends orders and installs the pixel | **Yes.** Precisian Foundation included: collection, server-side, upkeep, modeling with the client, AI connection, training |
 | C7 · Ownership and portability | **Partial.** Export via Data-Out API and Data Warehouse Sync (add-on); terms grant the company a "perpetual, irrevocable" license to User Content | **Yes.** "The infrastructure is ours, the data is yours. You can access it any time and, if you leave, you take all of it." |
-| C8 · Pricing model | 12-month subscription by annual GMV and package, in USD; unlimited users; entry at $219/mo (Foundation) and $749/mo (Automate) as of October 27, 2026 | Monthly subscription, no setup fee, no per-seat charge |
+| C8 · Pricing model | 12-month subscription by annual GMV and package, in USD; unlimited users; entry at $219/mo (Foundation) and $749/mo (Automate) as of October 27, 2026 | On request |
 
 Sources for the Triple Whale column, checked October 26–27, 2026: [pricing](https://www.triplewhale.com/pricing), [integrations](https://www.triplewhale.com/our-integrations), [Custom Sales Platform](https://triplewhale.readme.io/reference/custom-sales-platform-setup-overview), [MCP](https://kb.triplewhale.com/en/articles/15656798-triple-whale-mcp), [plans](https://kb.triplewhale.com/en/articles/16046642-understanding-triple-whale-plans-foundation-automate-and-enterprise), [sessions](https://kb.triplewhale.com/en/articles/15808805-understanding-how-triple-whale-counts-sessions-across-your-web-analytics-metrics), [Data Platform](https://www.triplewhale.com/data-platform), [Trust Center](https://trust.triplewhale.com/), [terms](https://www.triplewhale.com/pages/terms-of-service) and [Shopify App Store](https://apps.shopify.com/triplewhale-1).
 
@@ -95,7 +95,7 @@ If the open question is how a vendor keeps one client's data apart from another'
 
 **Anyone who wants attribution, marketing mix modeling and incrementality as a product, or an agent acting on ad accounts.** That's Triple Whale's core. By design, Precisian sells no attribution, has no dashboard of its own and doesn't touch campaigns.
 
-**A small store just starting out that wants self-serve.** Precisian has no free tier and no self-serve.
+**A small store just starting out that wants self-serve.** Precisian has no self-serve.
 
 ## What should each profile choose?
 

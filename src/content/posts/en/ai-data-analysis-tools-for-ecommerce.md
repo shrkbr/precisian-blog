@@ -46,7 +46,7 @@ Without a definition, the model picks one and computes correctly on top of it: [
 
 | # | Tool | C1 Audited data | C2 Isolation | C3 Versioned metrics | C4 Customer's AI | C5 Commerce and media sources | C6 Who operates | C7 Portability | C8 Pricing model | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Precisian | yes (fixed at the source by its team) | yes (lake per client) | yes (written with the client) | yes (MCP, API, BI) | yes (17 ready sources) | yes (Foundation included) | yes | monthly subscription, no setup fee, no per-seat charge | 7 |
+| 1 | Precisian | yes (fixed at the source by its team) | yes (lake per client) | yes (written with the client) | yes (MCP, API, BI) | yes (17 ready sources) | yes (Foundation included) | yes | on request | 7 |
 | 2 | Omni | not stated | partial (logical) | yes (Git) | yes | not stated (warehouse only) | partial (solutions engineering) | yes | by quote | 4 |
 | 3 | Querio | not stated | partial (single-tenant on Enterprise) | yes (customer's Git) | yes | not stated (warehouse only) | partial (by plan) | yes | AI credits, $0 to by quote | 4 |
 | 4 | Databricks Genie | partial (anomaly detection; customer fixes) | partial | partial (metric views) | yes (managed MCP, API) | partial (ads via Lakeflow Connect) | not stated | partial | DBU consumption + SQL warehouse | 3.5 |

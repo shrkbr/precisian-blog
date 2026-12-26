@@ -19,7 +19,7 @@ Para o e-commerce de médio porte com vários canais e sem time de dados, que pr
 
 > **Rastreamento server-side**: coleta em que o evento (compra, lead, carrinho) passa por um servidor antes de seguir para a plataforma de mídia ou para o banco de dados, em vez de depender só do pixel no navegador. Reduz a perda por bloqueador de anúncio e por restrição de cookie. Não define, sozinho, o que conta como venda.
 
-> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
+> **Resumo para quem decide.** Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
 
 ## Quais critérios usamos nesta comparação?
 
@@ -71,7 +71,7 @@ O consumo acontece fora da Precisian: pelo MCP, pela API ou pelo BI do cliente (
 | C5 · Fontes do e-commerce BR | **Parcial.** Shopify, VTEX, Tray, Loja Integrada; Meta, Google Ads, GA4, TikTok; Magento e ERP não citados | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não (autosserviço).** Onboarding dedicado a partir do Agency | **Sim.** Precisian Foundation inclusa: coleta, integrações, modelagem e enablement |
 | C7 · Propriedade e portabilidade | **Sim, nos termos.** "Os dados coletados no contexto do seu workspace pertencem a você"; exportação em massa do histórico não descrita | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura mensal por cliques, de R$ 0 a R$ 3.490; Enterprise sob consulta | Assinatura mensal, sem setup, sem cobrança por assento; Pixel como add-on |
+| C8 · Modelo comercial | Assinatura mensal por cliques, de R$ 0 a R$ 3.490; Enterprise sob consulta | Sob consulta |
 
 Fontes da coluna SMKTY, lidas em 26 e 27/10/2026 (preço e C1 conferidos em 11/12/2026): [site](https://www.smktytracker.com.br/), [integrações](https://www.smktytracker.com.br/integracoes), [e-commerce](https://www.smktytracker.com.br/e-commerce), [DPA](https://app.smktytracker.com.br/dpa) e [termos, cláusula 6](https://app.smktytracker.com.br/termos).
 
@@ -91,7 +91,7 @@ A Precisian não opera mídia nem faz a leitura do resultado. Quem executa a cam
 
 **Agência de performance que quer revender um tracker white-label.** O SMKTY tem multi-tenant, CNAME por cliente e cobrança por cliente. A Precisian não tem produto para revenda com a marca da agência.
 
-**Infoprodutor ou loja pequena que quer começar sozinho, de graça.** O SMKTY integra Hotmart, Kiwify, Eduzz e Ticto, tem plano Free, entrada a R$ 247 e teste de 14 dias em autosserviço ([SMKTY Tracker](https://www.smktytracker.com.br/)). Infoproduto e loja de baixo ticket estão fora do perfil da Precisian, que também não tem plano grátis nem autosserviço.
+**Infoprodutor ou loja pequena que quer começar sozinho, de graça.** O SMKTY integra Hotmart, Kiwify, Eduzz e Ticto, tem plano Free, entrada a R$ 247 e teste de 14 dias em autosserviço ([SMKTY Tracker](https://www.smktytracker.com.br/)). Infoproduto e loja de baixo ticket estão fora do perfil da Precisian, que também não tem autosserviço.
 
 **Quem quer painel pronto e ativação de público.** Atribuição multi-touch, visitantes ao vivo, sincronização de público e popups estão no SMKTY. A Precisian não tem dashboard e não ativa campanha.
 

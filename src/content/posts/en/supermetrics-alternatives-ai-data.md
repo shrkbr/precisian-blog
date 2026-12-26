@@ -57,7 +57,7 @@ I left out report templates on purpose. All five options cover the mainstream ad
 | Isolation | Lake isolated per client, on Precisian's infrastructure | Data residency and region control on Enterprise | Not stated on pricing page | Roles, permissions and audit log on Enterprise | Not stated on pricing page; SOC 2 Type II on all plans |
 | MCP | Read access to audited, modeled data; doesn't touch ad accounts | Requires API access; creates and edits campaigns | All plans; reads and writes | All plans; read-only | All plans; reads and writes |
 | Who operates it | Precisian's team (Precisian Foundation), with a dedicated analyst | You | You | You; SLA support on Enterprise | You, with professional services on quoted plans |
-| Pricing | Monthly, no setup fee, no per-seat charge | $44–177/mo billed yearly (checked Dec 11, 2026); Enterprise by quote; metered AI credits | $19–499/mo billed yearly; Enterprise by quote | From $300/mo billed annually; Enterprise via sales | MCP Only $100/mo; Starter from $20,000/yr and Growth from $41,700/yr; Enterprise by quote (checked Dec 11, 2026) |
+| Pricing | On request | $44–177/mo billed yearly (checked Dec 11, 2026); Enterprise by quote; metered AI credits | $19–499/mo billed yearly; Enterprise by quote | From $300/mo billed annually; Enterprise via sales | MCP Only $100/mo; Starter from $20,000/yr and Growth from $41,700/yr; Enterprise by quote (checked Dec 11, 2026) |
 
 Table sources: the official pricing pages of [Supermetrics](https://supermetrics.com/pricing), [Windsor.ai](https://windsor.ai/pricing/), [Funnel](https://funnel.io/pricing) and [Improvado](https://improvado.io/pricing), first checked October 14, 2026, with Supermetrics and Windsor.ai rechecked December 11, 2026, plus each vendor's MCP and product documentation cited above.
 
@@ -77,7 +77,7 @@ Three of the five MCP servers in the table can also change campaigns; Precisian'
 
 ## When should you **not** choose Precisian?
 
-**A small team that only wants the weekly report in Sheets or Looker Studio.** If the reader is a person who knows the platforms and the question is spend and clicks by campaign, a self-serve connector is the right tool: Windsor.ai Basic is $19 a month billed annually and Supermetrics Starter is $44 ([Windsor.ai](https://windsor.ai/pricing/); [Supermetrics](https://supermetrics.com/pricing)). Precisian has no free plan and no self-serve signup. If an AI agent will read that sheet directly, check [what the Google Sheets MCP server can edit](https://precisian.io/blog/en/posts/google-sheets-mcp/) before connecting it.
+**A small team that only wants the weekly report in Sheets or Looker Studio.** If the reader is a person who knows the platforms and the question is spend and clicks by campaign, a self-serve connector is the right tool: Windsor.ai Basic is $19 a month billed annually and Supermetrics Starter is $44 ([Windsor.ai](https://windsor.ai/pricing/); [Supermetrics](https://supermetrics.com/pricing)). Precisian has no self-serve signup. If an AI agent will read that sheet directly, check [what the Google Sheets MCP server can edit](https://precisian.io/blog/en/posts/google-sheets-mcp/) before connecting it.
 
 **Anyone who wants a ready-made dashboard, or an agent that changes campaigns.** Precisian doesn't sell dashboards and doesn't touch ad accounts. Delivery ends at the semantic layer, and consumption happens in the client's own AI, BI or automation.
 
