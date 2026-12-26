@@ -19,7 +19,7 @@ Para o e-commerce de médio porte com loja, marketplace e ERP, sem time de dados
 
 > **Nemu**: plataforma brasileira de atribuição para e-commerce (Nemu Tecnologia Ltda, São Paulo, segundo os [termos de uso](https://usenemu.com/br/termos-de-uso)), com pixel first-party próprio, atribuição em tempo real, painéis e envio de conversões às plataformas de anúncio ([usenemu.com/br](https://usenemu.com/br), consultado em 27/10/2026). Captou R$ 1,3 milhão em rodada pré-seed em março de 2024 ([Bloomberg Línea, 23/03/2024](https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-marketing-digital-e-rh-recebem-aportes/)). O domínio antigo, nemu.com.br, redireciona para usenemu.com/br.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-nemu.topo)). Os casos em que a Nemu faz mais sentido estão na seção "Quando escolher a Nemu e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os casos em que a Nemu faz mais sentido estão na seção "Quando escolher a Nemu e não a Precisian?", abaixo.
 
 ## O que cada uma faz?
 
@@ -57,7 +57,7 @@ Cada célula é o que o fornecedor declara em fonte própria, lida em 27/10/2026
 | C5 · Fontes do e-commerce BR | Parcial: VTEX, Shopify, Tray, Nuvemshop, Yampi e outras plataformas e checkouts; mídia Meta Ads, Google Ads, GA4, TikTok Ads e Pinterest; Magento e ERP não aparecem | Sim: 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | Parcial: setup pelo time da Nemu ("Done-for-You Setup", "Dedicated Onboarding Team") e suporte técnico dedicado; modelagem contínua do dado de negócio não declarada | Sim: coleta, integrações, server-side, sustentação e modelagem inclusas (Precisian Foundation) |
 | C7 · Propriedade e portabilidade | Não declarado: os termos tratam da propriedade intelectual da plataforma; exportação do dado do cliente ao sair não aparece | Sim: "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
-| C8 · Modelo comercial | Assinatura trimestral ou anual, sob consulta, ajustada ao porte da operação; garantia de 7 dias | Assinatura mensal, sem setup, sem cobrança por assento; condições em /precos |
+| C8 · Modelo comercial | Assinatura trimestral ou anual, sob consulta, ajustada ao porte da operação; garantia de 7 dias | Assinatura mensal, sem setup, sem cobrança por assento |
 
 Fontes da coluna Nemu: [página inicial](https://usenemu.com/br) (C1, C4, C8), [política de segurança](https://usenemu.com/br/seguranca-e-privacidade-nemu) e [comparação em inglês](https://usenemu.com/comparison) (C2, C6), [comparação em português](https://usenemu.com/br/compare) (C3), [FAQ de preços](https://usenemu.com/pricing) (C4, C8; conferida de novo em 11/12/2026, ainda sem valor publicado), [integrações](https://usenemu.com/br/integracoes) (C5), [termos de uso](https://usenemu.com/br/termos-de-uso) (C7). A Nemu não publica documentação técnica aberta; o site é montado em JavaScript e foi lido pelo código servido, sem login.
 
@@ -117,4 +117,4 @@ Não avalia a precisão do pixel nem dos modelos de atribuição da Nemu; não t
 
 ---
 
-Se o ROAS que a sua IA devolve não fecha com a receita do ERP, o primeiro passo é medir a distância entre os dois e descobrir que definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-nemu.texto), sem compromisso de contrato.
+Se o ROAS que a sua IA devolve não fecha com a receita do ERP, o primeiro passo é medir a distância entre os dois e descobrir que definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-nemu.texto#diagnostico), sem compromisso de contrato.

@@ -9,7 +9,7 @@ tags: ["build-vs-buy", "data-lake", "custo"]
 draft: false
 llmSummary: "No S3 em São Paulo o armazenamento custa US$ 0,0405 por GB-mês nos primeiros 50 TB, com vigência de setembro de 2026. A Fivetran define MAR com precisão mas não publica a tarifa por MAR em nenhuma página oficial, e a Snowflake remete o valor do crédito a um PDF."
 citations: ["https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/20260918174747/sa-east-1/index.json", "https://docs.cloud.google.com/bigquery/docs/best-practices-costs", "https://docs.snowflake.com/en/user-guide/cost-understanding-compute", "https://airbyte.com/pricing", "https://fivetran.com/docs/core-concepts/usage-based-pricing", "https://docs.airbyte.com/integrations/connector-support-levels", "https://www.getdbt.com/resources/state-of-analytics-engineering-2026"]
-about: ["https://en.wikipedia.org/wiki/Data_lake", "https://precisian.io/precos"]
+about: ["https://en.wikipedia.org/wiki/Data_lake", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
@@ -18,7 +18,7 @@ A diferença mais útil entre construir e contratar não é preço: é que só u
 
 > **Build vs buy de plataforma de dados**: decisão entre montar ingestão, armazenamento e modelagem com peças contratadas separadamente, ou contratar uma plataforma que entrega o conjunto sob um contrato único.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.construir-ou-contratar-data-lake.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 ## Quais critérios decidem essa escolha?
 
@@ -104,8 +104,6 @@ Três casos, e eles são reais.
 
 **Grupo multimarca ou operação com agência:** o critério que domina passa a ser isolamento, e aí a arquitetura importa mais que o preço. Vale ler sobre [isolamento por cliente](https://precisian.io/blog/en/posts/per-tenant-isolation-mcp/) (em inglês) antes de comparar planilha.
 
-O que está incluso do lado da Precisian, e a faixa de entrada, estão publicados em [preços](https://precisian.io/precos), o que, dado o resto deste artigo, é uma escolha de posicionamento e não um detalhe.
-
 ## O que este artigo não cobre?
 
 Não traz preço de Google Cloud Storage, Databricks nem valor de crédito da Snowflake. As três páginas falharam em servir os números a uma leitura automatizada, e não publico cifra que não consegui abrir na fonte.
@@ -114,4 +112,4 @@ Também não traz faixa salarial de engenheiro de dados no Brasil. A melhor font
 
 E há um número que **não** vai aparecer aqui: o de que 85% dos projetos de dados fracassam. Ele é citado em praticamente todo material sobre o tema. Rastreando a origem, ela é um **tweet hoje deletado** de um analista comentando que um número anterior era conservador demais. Não existe nota de pesquisa com metodologia por trás. É redondo, é memorável e não tem lastro.
 
-Se você está decidindo entre montar e contratar, comece pelo critério que ninguém lista: quanto do custo total você consegue estimar antes de assinar. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.construir-ou-contratar-data-lake.texto), sem compromisso de contrato.
+Se você está decidindo entre montar e contratar, comece pelo critério que ninguém lista: quanto do custo total você consegue estimar antes de assinar. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.construir-ou-contratar-data-lake.texto#diagnostico), sem compromisso de contrato.

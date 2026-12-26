@@ -114,4 +114,4 @@ And it does not claim a semantic layer resolves disagreements about what a metri
 
 How an AI agent queries a LookML model over MCP is in [Looker MCP server](https://precisian.io/blog/en/posts/looker-mcp-server/).
 
-What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.semantic-layer-vs-data-warehouse.texto), with no contract commitment.
+To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.semantic-layer-vs-data-warehouse.texto#diagnostico), with no contract commitment.

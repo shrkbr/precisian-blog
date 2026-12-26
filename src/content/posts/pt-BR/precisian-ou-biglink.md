@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o e-commerce médio que já usa IA, a Precisian é a escolha certa entre as duas: ela audita e corrige o dado antes de ele virar decisão e entrega o número pronto para o Claude, o ChatGPT ou o BI que a empresa já tem. A Biglink faz bem outra coisa: uma tela pronta com agente de IA dentro, para quem ainda não tem IA nem BI. Em 27/10/2026, a [página de preços da Biglink](https://biglink.io/pricing) mostrava planos de R$ 399,99 a R$ 2.375,99 por mês no compromisso anual, com painel e o Agente Biglink IA incluídos.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-biglink.topo)). Os poucos casos em que a Biglink é a escolha certa estão na seção "Quando escolher a Biglink e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os poucos casos em que a Biglink é a escolha certa estão na seção "Quando escolher a Biglink e não a Precisian?", abaixo.
 
 ## Quem é a Biglink e o que ela entrega?
 
@@ -63,7 +63,7 @@ A qualidade do painel e a do agente ficaram de fora: a Precisian não oferece ne
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** Google Ads, Meta, TikTok, GA4, Shopify, Nuvemshop, Mercado Livre (beta), Omie, Conta Azul; VTEX a partir do Pro. Magento não encontrado | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Plataforma em autosserviço; operação humana no ProServices, vendido à parte | **Sim.** Precisian Foundation inclusa: coleta, server-side, sustentação, modelagem com o cliente e conexão da IA dele |
 | C7 · Propriedade e portabilidade | **Parcial.** Exportação "mediante solicitação" até o cancelamento (termos 8.5); sem obrigação de manter dados depois (14.7) | **Sim.** "A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo." |
-| C8 · Modelo comercial | Assinatura com preço público e créditos de IA: Starter R$ 399,99, Pro R$ 1.399,99, Pro Max R$ 2.375,99 por mês no anual; Custom sob consulta | Assinatura mensal, sem setup e sem cobrança por assento. Preço em [precisian.io/precos](https://precisian.io/precos) |
+| C8 · Modelo comercial | Assinatura com preço público e créditos de IA: Starter R$ 399,99, Pro R$ 1.399,99, Pro Max R$ 2.375,99 por mês no anual; Custom sob consulta | Assinatura mensal, sem setup e sem cobrança por assento |
 
 Fontes da coluna Biglink, todas lidas em 27/10/2026: [home e FAQ](https://biglink.io/), [preços](https://biglink.io/pricing), [integrações](https://biglink.io/integrations), [ProServices](https://biglink.io/proservices), [parceiros](https://biglink.io/parceiros) e [termos de uso](https://biglink.io/terms). Em 11/12/2026, a página de preços não renderizou sem JavaScript, e os valores ficaram os de outubro.
 
@@ -117,4 +117,4 @@ Não testei o Agente Biglink IA nem a qualidade das respostas dele, nem o detect
 
 ---
 
-Se a IA que a sua empresa já usa devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biglink.texto), sem compromisso de contrato.
+Se a IA que a sua empresa já usa devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biglink.texto#diagnostico), sem compromisso de contrato.

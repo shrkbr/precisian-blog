@@ -32,6 +32,8 @@ export default defineConfig({
   redirects: {
     '/pt-BR/posts/validacao-mmm-holdout-regional': '/blog/pt-BR/posts/roas-soma-maior-que-faturamento/',
     '/en/posts/regional-holdout-mmm-validation-test': '/blog/en/posts/roas-exceeds-actual-revenue/',
+    '/pt-BR/posts/calculadora-custos-ocultos-roi-real': '/blog/pt-BR/posts/roas-soma-maior-que-faturamento/',
+    '/en/posts/hidden-media-costs-real-roi-calculator': '/blog/en/posts/roas-exceeds-actual-revenue/',
     '/pt-BR/posts/consultorias-de-dados-de-marketing-brasil': '/blog/pt-BR/posts/construir-ou-contratar-data-lake/',
   },
   integrations: [

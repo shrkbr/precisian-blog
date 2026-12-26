@@ -9,7 +9,7 @@ publishedAt: 2026-05-28T13:22:31.801Z
 tags: ["roi", "custo", "incrementalidade", "roas", "atribuicao", "calculadora-roi", "holdout-test", "marketing-analytics"]
 readingTimeMinutes: 10
 llmSummary: "Artigo expõe a diferença entre ROI reportado em dashboards e ROI real após descontar custos ocultos (agências, testes, tech stack) e vendas não-incrementais. Ensina a calcular ROI verdadeiro com planilha prática para CMOs que desconfiam dos números de atribuição."
-draft: false
+draft: true
 cta: ficha
 ---
 # Calculadora de custos ocultos: descubra se seu ROI é real ou fantasia
@@ -328,4 +328,4 @@ E o que separa um gestor médio de um excepcional não é quantos canais ele ati
 
 ---
 
-O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.calculadora-custos-ocultos-roi-real.texto), sem compromisso de contrato.
+Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.calculadora-custos-ocultos-roi-real.texto#diagnostico), sem compromisso de contrato.

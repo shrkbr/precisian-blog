@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte, em VTEX ou Magento, com marketpla
 
 > **Triple Whale**: plataforma americana de analytics e atribuição para e-commerce, fundada em 2021, que se descreve como "the AI operating system for ecommerce" ([pricing](https://www.triplewhale.com/pricing); [about](https://www.triplewhale.com/about)). Junta pixel próprio, atribuição multi-touch, warehouse gerenciado, painéis, um agente de IA que age nas contas de anúncio (Moby) e um servidor MCP.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Plataforma em operação em mais de 40 contas ativas. Os casos em que a Triple Whale é a escolha certa estão em "Quando escolher a Triple Whale, e não a Precisian?", abaixo.
 
 ## Quais critérios usei para comparar?
 
@@ -111,4 +111,4 @@ Não testei a Triple Whale numa conta real nem medi a precisão do pixel dela. N
 
 ---
 
-Se o número que a sua IA devolve sobre receita não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada fonte usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.texto), sem compromisso de contrato.
+Se o número que a sua IA devolve sobre receita não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada fonte usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.texto#diagnostico), sem compromisso de contrato.

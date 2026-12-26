@@ -59,7 +59,7 @@ I left out report templates on purpose. All five options cover the mainstream ad
 | Who operates it | Precisian's team (Precisian Foundation), with a dedicated analyst | You | You | You; SLA support on Enterprise | You, with professional services on quoted plans |
 | Pricing | Monthly, no setup fee, no per-seat charge | $44–177/mo billed yearly (checked Dec 11, 2026); Enterprise by quote; metered AI credits | $19–499/mo billed yearly; Enterprise by quote | From $300/mo billed annually; Enterprise via sales | MCP Only $100/mo; Starter from $20,000/yr and Growth from $41,700/yr; Enterprise by quote (checked Dec 11, 2026) |
 
-Table sources: the official pricing pages of [Supermetrics](https://supermetrics.com/pricing), [Windsor.ai](https://windsor.ai/pricing/), [Funnel](https://funnel.io/pricing) and [Improvado](https://improvado.io/pricing), first checked October 14, 2026, with Supermetrics and Windsor.ai rechecked December 11, 2026, plus each vendor's MCP and product documentation cited above. Precisian's plan details are on its [pricing page](https://precisian.io/en/pricing).
+Table sources: the official pricing pages of [Supermetrics](https://supermetrics.com/pricing), [Windsor.ai](https://windsor.ai/pricing/), [Funnel](https://funnel.io/pricing) and [Improvado](https://improvado.io/pricing), first checked October 14, 2026, with Supermetrics and Windsor.ai rechecked December 11, 2026, plus each vendor's MCP and product documentation cited above.
 
 ## Why is a connector enough for Looker Studio but not for an agent?
 
@@ -99,4 +99,4 @@ It doesn't compare connector quality source by source; that depends on your acco
 
 ---
 
-If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap between the two and finding out which definition each one used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.supermetrics-alternatives-ai-data.texto), with no contract commitment.
+If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap between the two and finding out which definition each one used. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.supermetrics-alternatives-ai-data.texto#diagnostico), with no contract commitment.

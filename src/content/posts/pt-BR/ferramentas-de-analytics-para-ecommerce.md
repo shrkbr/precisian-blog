@@ -169,4 +169,4 @@ Não testei a precisão da atribuição nem a qualidade dos painéis, e não com
 
 ---
 
-Se a IA da sua empresa já devolve um faturamento diferente do que o financeiro fecha, o primeiro passo é medir essa diferença e descobrir qual definição cada número usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-analytics-para-ecommerce.texto), sem compromisso de contrato.
+Se a IA da sua empresa já devolve um faturamento diferente do que o financeiro fecha, o primeiro passo é medir essa diferença e descobrir qual definição cada número usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-analytics-para-ecommerce.texto#diagnostico), sem compromisso de contrato.

@@ -19,7 +19,7 @@ O conector basta quando quem lê o número é uma pessoa diante de uma planilha,
 
 > **Conector de dados de marketing**: ferramenta que extrai métricas das APIs de plataformas (Google Ads, Meta, GA4, TikTok) e as entrega num destino, como planilha, Looker Studio, data warehouse ou, desde 2026, um assistente de IA via MCP. Ele copia a definição de cada plataforma; não cria uma definição da empresa.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 ## Quais critérios importam nessa escolha?
 
@@ -57,7 +57,7 @@ Ficaram de fora, de propósito, a contagem de conectores e os modelos prontos de
 | Quem opera | Você | Você | Você; suporte com SLA no Enterprise | Você, com serviço profissional nos planos pagos sob consulta | O fornecedor, com analista dedicado |
 | Cobrança | US$ 44 a 177/mês (anual, conferido em 16/11/2026); Enterprise sob cotação; créditos de IA medidos | US$ 19 a 499/mês (anual); Enterprise sob cotação | A partir de US$ 300/mês (anual); Enterprise com vendas | MCP Only US$ 100/mês; Starter a partir de US$ 20 mil/ano e Growth a partir de US$ 50 mil/ano; Enterprise sob consulta (página atualizada, conferida em 26/10/2026) | Mensal, sem setup e sem cobrança por assento |
 
-Fontes da tabela, todas consultadas em 14/10/2026: páginas oficiais de preço de [Supermetrics](https://supermetrics.com/pricing), [Windsor.ai](https://windsor.ai/pricing/), [Funnel](https://funnel.io/pricing) e [Improvado](https://improvado.io/pricing), e a documentação de MCP de cada um, citada na seção anterior. A coluna da direita descreve a categoria; o caso da Precisian está em [preços](https://precisian.io/precos).
+Fontes da tabela, todas consultadas em 14/10/2026: páginas oficiais de preço de [Supermetrics](https://supermetrics.com/pricing), [Windsor.ai](https://windsor.ai/pricing/), [Funnel](https://funnel.io/pricing) e [Improvado](https://improvado.io/pricing), e a documentação de MCP de cada um, citada na seção anterior. A coluna da direita descreve a categoria.
 
 ## Por que o conector basta para o Looker Studio e não para o agente?
 
@@ -97,4 +97,4 @@ Não compara qualidade de conector fonte a fonte; isso depende das suas contas e
 
 ---
 
-Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.texto), sem compromisso de contrato.
+Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.texto#diagnostico), sem compromisso de contrato.

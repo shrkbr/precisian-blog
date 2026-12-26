@@ -80,7 +80,7 @@ Três verificações, em ordem de esforço. Nenhuma exige ferramenta nova, e as 
 
 **Dê a mesma pergunta ao agente e a uma pessoa que conhece o negócio, sem que uma veja a resposta da outra.** A distância entre as duas é o tamanho do que está implícito.
 
-Nós passamos seis meses tentando plugar agente em dado não modelado antes de aceitar esse diagnóstico. O agente puxava de qualquer lugar, porque não havia mapeamento de indicador nem auditoria do dado, então ele não sabia de onde puxar. A conclusão que tiramos foi que o problema nunca foi de IA: era de dado. A correção é escrever as definições num lugar versionado e auditável, e fazer o agente consultar dali. É isso que o [Precisian Lake](https://precisian.io/demonstracao) entrega: camada semântica versionada sobre um data lake isolado por cliente, acessível por API aberta e por servidor MCP, para que o consumo aconteça na IA que o time já usa. O que está incluso e a faixa de entrada estão em [preços](https://precisian.io/precos).
+Nós passamos seis meses tentando plugar agente em dado não modelado antes de aceitar esse diagnóstico. O agente puxava de qualquer lugar, porque não havia mapeamento de indicador nem auditoria do dado, então ele não sabia de onde puxar. A conclusão que tiramos foi que o problema nunca foi de IA: era de dado. A correção é escrever as definições num lugar versionado e auditável, e fazer o agente consultar dali. É isso que o [Precisian Lake](https://precisian.io/demonstracao) entrega: camada semântica versionada sobre um data lake isolado por cliente, acessível por API aberta e por servidor MCP, para que o consumo aconteça na IA que o time já usa.
 
 ## O que este artigo não cobre?
 

@@ -113,4 +113,4 @@ I didn't test Triple Whale on a live account or measure its pixel accuracy. I do
 
 ---
 
-If you run a store in Brazil and your AI's revenue number doesn't match your books, the first step is checking the data at the source and finding out which definition each source used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.precisian-vs-triple-whale.texto), with no contract commitment.
+If you run a store in Brazil and your AI's revenue number doesn't match your books, the first step is checking the data at the source and finding out which definition each source used. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.precisian-vs-triple-whale.texto#diagnostico), with no contract commitment.

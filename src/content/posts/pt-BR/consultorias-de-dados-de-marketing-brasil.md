@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte, com vários canais e sem time de 
 
 > **Consultoria de dados de marketing**: empresa que vende, por projeto ou por fee, o trabalho de coletar, integrar, modelar e interpretar o dado de mídia, site e vendas de outra empresa. A entrega é trabalho de gente; a ferramenta, quando existe, vem junto ou é de parceiro.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.topo)).
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento.
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -134,4 +134,4 @@ Não avalia a qualidade da entrega de nenhuma consultoria, que só cliente conse
 
 ---
 
-Se o número de receita da sua operação muda conforme quem o calcula, o primeiro passo é medir a distância entre o que a mídia, o GA4 e o ERP dizem e descobrir qual definição cada um usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.texto), sem compromisso de contrato.
+Se o número de receita da sua operação muda conforme quem o calcula, o primeiro passo é medir a distância entre o que a mídia, o GA4 e o ERP dizem e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.texto#diagnostico), sem compromisso de contrato.

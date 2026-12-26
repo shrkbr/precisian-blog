@@ -135,4 +135,4 @@ I didn't test these tools in a live account; everything comes from what each ven
 
 ---
 
-If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap and finding out which definition each side used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.windsor-ai-alternatives.texto), with no contract commitment.
+If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap and finding out which definition each side used. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.windsor-ai-alternatives.texto#diagnostico), with no contract commitment.

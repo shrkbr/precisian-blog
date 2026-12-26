@@ -40,10 +40,9 @@ const DEST: Record<CtaLang, Record<CtaName, CtaButton[]>> = {
     regua: REGUA_LIVE
       ? [{ key: 'regua', label: 'Medir a divergência', href: 'https://precisian.io/regua' }]
       : [{ key: 'diagnostico', label: 'Contar meu caso', href: 'https://precisian.io/#diagnostico' }],
-    ficha: [
-      { key: 'precos', label: 'Ver preços', href: 'https://precisian.io/precos' },
-      { key: 'ficha', label: 'Pedir a ficha técnica', href: 'https://precisian.io/#diagnostico' },
-    ],
+    // Sem botão de preço desde 26/12/2026. O formulário do
+    // site fica na âncora #diagnostico de /precos (a home não tem essa âncora).
+    ficha: [{ key: 'ficha', label: 'Pedir a ficha técnica', href: 'https://precisian.io/precos#diagnostico' }],
     demo: [{ key: 'demo', label: 'Abrir a demonstração', href: 'https://precisian.io/demonstracao' }],
     newsletter: [{ key: 'newsletter', label: 'Receber a newsletter', href: 'https://precisian.io/newsletter' }],
     conversa: [{ key: 'agenda', label: 'Abrir a agenda', href: AGENDA, external: true }],
@@ -52,10 +51,7 @@ const DEST: Record<CtaLang, Record<CtaName, CtaButton[]>> = {
     regua: REGUA_LIVE
       ? [{ key: 'regua', label: 'Measure the gap', href: 'https://precisian.io/en/divergence-check' }]
       : [{ key: 'demo', label: 'Open the live demo', href: 'https://precisian.io/en/demo' }],
-    ficha: [
-      { key: 'pricing', label: 'See pricing', href: 'https://precisian.io/en/pricing' },
-      { key: 'ficha', label: 'Request the spec sheet', href: 'https://precisian.io/en#diagnostico' },
-    ],
+    ficha: [{ key: 'ficha', label: 'Request the spec sheet', href: 'https://precisian.io/en/pricing#diagnostico' }],
     demo: [{ key: 'demo', label: 'Open the live demo', href: 'https://precisian.io/en/demo' }],
     newsletter: [{ key: 'newsletter', label: 'Get the newsletter', href: 'https://precisian.io/en/newsletter' }],
     conversa: [{ key: 'agenda', label: 'Open the calendar', href: AGENDA, external: true }],
@@ -74,8 +70,8 @@ const COPY: Record<CtaLang, Record<CtaName, { title: string; line: string }>> = 
           line: 'Conte onde a diferença aparece: loja, GA4, ERP ou mídia. A conversa começa por ela, sem compromisso de contrato.',
         },
     ficha: {
-      title: 'O que a Precisian inclui, e quanto custa',
-      line: 'Preço publicado, sem setup e sem cobrança por assento. A ficha técnica detalha conectores, camada semântica, MCP, API e isolamento por cliente.',
+      title: 'O que a Precisian inclui',
+      line: 'Assinatura mensal, sem setup e sem cobrança por assento. A ficha técnica detalha conectores, camada semântica, MCP, API e isolamento por cliente.',
     },
     demo: {
       title: 'Veja a IA respondendo sobre dado definido',
@@ -101,8 +97,8 @@ const COPY: Record<CtaLang, Record<CtaName, { title: string; line: string }>> = 
           line: 'The demo runs on a model retail operation with simulated data. Ask it this article’s question.',
         },
     ficha: {
-      title: 'What Precisian includes, and what it costs',
-      line: 'Published pricing, no setup fee, no per-seat charge. The spec sheet covers connectors, semantic layer, MCP, API and per-client isolation.',
+      title: 'What Precisian includes',
+      line: 'Monthly subscription, no setup fee, no per-seat charge. The spec sheet covers connectors, semantic layer, MCP, API and per-client isolation.',
     },
     demo: {
       title: 'See AI answer from defined metrics',

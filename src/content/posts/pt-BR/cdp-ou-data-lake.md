@@ -9,7 +9,7 @@ tags: ["data-lake", "build-vs-buy", "ecommerce", "camada-semantica", "lgpd", "cu
 draft: false
 llmSummary: "O CDP Institute define CDP, na versão de 2026, como software que cria e mantém um registro unificado e persistente do cliente, acessível a outros sistemas. Data lake guarda o dado bruto de todas as fontes para análise. CDP serve para ativar; data lake, para entender."
 citations: ["https://www.cdpinstitute.org/learning-center/what-is-a-cdp/", "https://www.twilio.com/docs/segment/unify", "https://www.twilio.com/docs/segment/engage/audiences/", "https://www.twilio.com/en-us/pricing/customer-data", "https://hightouch.com/docs/identity-resolution/overview", "https://hightouch.com/docs/syncs/schedule-sync-ui", "https://hightouch.com/pricing", "https://www.fivetran.com/press/fivetran-signs-agreement-to-acquire-census-delivering-the-first-end-to-end-data-movement-platform-for-the-ai-era", "https://www.rdstation.com/produtos/marketing/"]
-about: ["https://en.wikipedia.org/wiki/Customer_data_platform", "https://en.wikipedia.org/wiki/Data_lake", "https://precisian.io/precos"]
+about: ["https://en.wikipedia.org/wiki/Customer_data_platform", "https://en.wikipedia.org/wiki/Data_lake", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 8
 cta: ficha
@@ -19,7 +19,7 @@ CDP (customer data platform) é, pela definição de 2026 do CDP Institute, "sof
 > **CDP (customer data platform)**: software que junta os dados de um mesmo cliente vindos de várias fontes num perfil único e persistente, e entrega esse perfil a outros sistemas, normalmente ferramentas de e-mail, mídia e atendimento.
 > **Data lake**: repositório que recebe o dado como a fonte entrega, de todas as fontes, sem esquema imposto na escrita, para análise posterior.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.cdp-ou-data-lake.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 O CDP Institute lista o que um produto precisa fazer para merecer o nome: ingerir dado de qualquer fonte, capturar o detalhe completo, construir perfis unificados e persistentes e disponibilizar esse dado a qualquer outro sistema ([CDP Institute](https://www.cdpinstitute.org/learning-center/what-is-a-cdp/)). O sujeito de tudo isso é o **cliente**. O sujeito de um data lake é a **operação**: pedido, gasto de mídia, devolução, frete, estoque. Essa diferença decide a compra.
 
@@ -72,7 +72,7 @@ Duas consequências práticas. Primeiro, o composable **pressupõe** um warehous
 <tr><td>Resolução de identidade</td><td>No fornecedor, com perfis em tempo real</td><td>No seu warehouse</td><td>Cliente como entidade de análise na camada semântica; não serve perfil para disparo</td></tr>
 <tr><td>Tempo de reação</td><td>Audiência em tempo real por padrão</td><td>Sincronização agendada (cron de até 1 minuto)</td><td>Não dispara nada</td></tr>
 <tr><td>Dado que não é cliente (mídia, frete, devolução)</td><td>Fora do desenho</td><td>Depende do que está no warehouse</td><td>É o centro do desenho</td></tr>
-<tr><td>Unidade de preço</td><td>Usuários acompanhados por mês (MTU), valor sob consulta</td><td>Por uso, sem limite de MTU; valor sob consulta</td><td>Publicado em precisian.io/precos</td></tr>
+<tr><td>Unidade de preço</td><td>Usuários acompanhados por mês (MTU), valor sob consulta</td><td>Por uso, sem limite de MTU; valor sob consulta</td><td>Assinatura mensal, sem setup e sem cobrança por assento</td></tr>
 <tr><td>Quem opera</td><td>Time de CRM e marketing</td><td>Time de dados + marketing</td><td>Equipe da Precisian mantém; o time do cliente consulta</td></tr>
 <tr><td>Onde o dado vive</td><td>Infraestrutura do fornecedor</td><td>Seu warehouse (com cópias de resultado de sincronização no fornecedor)</td><td>Lake isolado por cliente, na infraestrutura da Precisian</td></tr>
 </tbody>
@@ -108,4 +108,4 @@ Não traz preço de CDP empacotado nem composable: nem a [Twilio](https://www.tw
 
 ---
 
-Se a pergunta na sua operação é "quanto essa campanha vendeu de verdade", e não "para quem eu mando a próxima mensagem", o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.cdp-ou-data-lake.texto), sem compromisso de contrato.
+Se a pergunta na sua operação é "quanto essa campanha vendeu de verdade", e não "para quem eu mando a próxima mensagem", o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.cdp-ou-data-lake.texto#diagnostico), sem compromisso de contrato.

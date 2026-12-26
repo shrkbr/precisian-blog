@@ -90,7 +90,7 @@ When there is a single source. One store, one system, one report: the definition
 
 The threshold arrives with the second source describing the same number, or the second person answering the same question. Before that, writing metric contracts is ceremony. After it, every quarter without them costs rework, and the cost grows in an unpleasant way. What increases is not the effort of writing the definition, it is the pile of reports, dashboards, and automations already built on the implicit one, each of which has to be checked when the rule finally gets written.
 
-At Precisian the semantic layer sits over a per-client isolated data lake and is delivered through an open API and an MCP server, so consumption happens in the AI and the BI your team already uses. What is included and where pricing starts are on the [pricing page](https://precisian.io/en/pricing), and the architecture is described at [precisian.io](https://precisian.io/en).
+At Precisian the semantic layer sits over a per-client isolated data lake and is delivered through an open API and an MCP server, so consumption happens in the AI and the BI your team already uses. The architecture is described at [precisian.io](https://precisian.io/en).
 
 ## What does this article not cover?
 

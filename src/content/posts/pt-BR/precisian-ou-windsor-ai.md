@@ -19,7 +19,7 @@ Para um e-commerce médio brasileiro, com vários canais e sem time de dados, qu
 
 > **Windsor.ai**: conector de dados de marketing da Windsor Group AG, empresa suíça, que puxa dados de mais de 350 plataformas e os entrega em ferramenta de BI, planilha, data warehouse e assistente de IA via MCP. O dado processado fica no Windsor só como cache; o histórico permanente mora no destino que o cliente escolher ([Windsor.ai](https://windsor.ai/); [segurança](https://windsor.ai/security/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-windsor-ai.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que o Windsor.ai é a escolha certa estão em "Quando escolher o Windsor.ai e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Plataforma em operação em mais de 40 contas ativas. Os casos em que o Windsor.ai é a escolha certa estão em "Quando escolher o Windsor.ai e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a sua dúvida ainda é de categoria, se basta um conector ou se você precisa de uma plataforma de dados, ela está respondida em [Supermetrics, Windsor.ai ou plataforma de dados](https://precisian.io/blog/pt-BR/posts/supermetrics-windsor-ou-plataforma-de-dados/). Aqui a comparação é um a um.
 
@@ -63,7 +63,7 @@ Os modelos prontos de relatório ficaram fora da régua, porque não respondem �
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** Bling, Shopee, Magento, Shopify, GA4, Meta, Google Ads e TikTok. VTEX, Mercado Livre e Nuvemshop não aparecem no catálogo | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não.** Autosserviço; o Enterprise inclui account manager dedicado e desenvolvimento de conector sob encomenda | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** Pelos termos, o cliente mantém "all rights" sobre o dado; como o Windsor não guarda o dado de forma permanente, o histórico que você leva é o que mantiver no seu destino | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em dólar por número de fontes e contas: US$ 19 a US$ 499 por mês no anual; Enterprise sob cotação | Assinatura mensal, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos)) |
+| C8 · Modelo comercial | Assinatura em dólar por número de fontes e contas: US$ 19 a US$ 499 por mês no anual; Enterprise sob cotação | Assinatura mensal, sem setup e sem cobrança por assento |
 
 Fontes da coluna Windsor.ai, consultadas em 03/11/2026, com a página de preços relida em 11/12/2026: [preços](https://windsor.ai/pricing/) e [segurança](https://windsor.ai/security/) (C1), [segurança](https://windsor.ai/security/) (C2), [data models](https://windsor.ai/pre-built-data-models/) e [preços](https://windsor.ai/pricing/) (C3, C8), [documentação do MCP](https://windsor.ai/documentation/windsor-mcp/how-to-integrate-data-into-claude/) (C4), [catálogo de conectores](https://windsor.ai/data-integration/) (C5), [preços](https://windsor.ai/pricing/) (C6) e [termos de serviço](https://windsor.ai/terms-of-service/), cláusula 16.1 (C7). Os endereços `windsor.ai/connectors/vtex/`, `/mercado-libre/` e `/nuvemshop/` redirecionavam para a home em 03/11/2026.
 
@@ -107,4 +107,4 @@ Não testei o Windsor.ai em uso; tudo o que está aqui sobre ele vem do site, da
 
 ---
 
-Se o Claude ligado ao seu conector já devolve uma receita que não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-windsor-ai.texto), sem compromisso de contrato.
+Se o Claude ligado ao seu conector já devolve uma receita que não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-windsor-ai.texto#diagnostico), sem compromisso de contrato.
