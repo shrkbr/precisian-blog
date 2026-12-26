@@ -16,8 +16,8 @@ const t = useTranslations(lang)
 // sao caminhos absolutos same-origin (nao URL completa). As rotas por idioma
 // vem do site v3 e sao as unicas publicadas: pt-BR na raiz, en sob /en.
 const site = lang === 'en'
-  ? { home: '/en', pricing: '/en/pricing', demo: '/en/demo' }
-  : { home: '/', pricing: '/precos', demo: '/demonstracao' }
+  ? { home: '/en', demo: '/en/demo' }
+  : { home: '/', demo: '/demonstracao' }
 
 const blogHome = `/blog/${lang}/`
 const linkClass = 'text-fg-muted hover:text-fg transition-colors'
@@ -49,7 +49,6 @@ const linkClass = 'text-fg-muted hover:text-fg transition-colors'
       <a href={`/blog/${lang}/tags/`} class={linkClass}>{t('nav.tags')}</a>
       <span aria-hidden="true" class="hidden sm:inline h-4 w-px bg-border"></span>
       <a href={site.home} class:list={['hidden sm:inline', linkClass]}>{t('nav.site')}</a>
-      <a href={site.pricing} class={linkClass}>{t('nav.pricing')}</a>
       <span aria-hidden="true" class="hidden sm:inline h-4 w-px bg-border"></span>
       <LanguageSwitcher alternateUrl={alternateUrl} />
       <ThemeToggle />

@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o e-commerce médio sem time de dados que quer a IA respondendo a receita com a definição do financeiro, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve a métrica com o seu time, serve tudo por MCP e conecta qualquer fonte com API aberta. A Adveronix faz bem outra coisa: puxa várias contas de anúncio para o Google Sheets sem custo para começar. Em 16/11/2026, a listagem da Adveronix na Google Workspace Marketplace soma mais de 259 mil instalações, nota 4,8 em 1.426 avaliações, e declara "Free of charge with paid features" ([Google Workspace Marketplace](https://workspace.google.com/marketplace/app/adveronix/523964251627)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-adveronix.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Adveronix e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher a Adveronix e não a Precisian?", abaixo.
 
 > **Adveronix**: complemento do Google Sheets que importa dados de Google Ads, Facebook Ads, GA4, TikTok Ads, Shopify, Mercado Livre e dezenas de outras fontes para a planilha, com agendamento de atualização. O site se descreve como "a digital services company providing analytics, marketing reports analysis and development" ([Adveronix](https://adveronix.com/)).
 
@@ -96,4 +96,4 @@ Não testei a Adveronix em uso; tudo o que está aqui sobre ela vem do site, da 
 
 ---
 
-Se a sua planilha de mídia mostra uma receita que não bate com a da loja, o primeiro passo é descobrir qual definição cada aba usou e qual delas o financeiro aceita. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-adveronix.texto), sem compromisso de contrato.
+Se a sua planilha de mídia mostra uma receita que não bate com a da loja, o primeiro passo é descobrir qual definição cada aba usou e qual delas o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-adveronix.texto#diagnostico), sem compromisso de contrato.

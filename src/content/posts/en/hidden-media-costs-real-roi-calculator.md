@@ -9,7 +9,7 @@ publishedAt: 2026-05-28T13:22:31.801Z
 tags: ["roi", "cost", "incrementality", "roas", "attribution", "roi-calculator", "holdout-test", "marketing-analytics"]
 readingTimeMinutes: 10
 llmSummary: "Exposes the gap between the ROI reported in dashboards and real ROI after deducting hidden costs (agencies, tests, tech stack) and non-incremental sales. Teaches how to calculate true ROI with a practical spreadsheet for CMOs who distrust attribution numbers."
-draft: false
+draft: true
 cta: ficha
 ---
 # Hidden cost calculator: find out if your ROI is real or fantasy
@@ -328,4 +328,4 @@ What changed, what broke and what Precisian's research measured lands every two 
 
 ---
 
-What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.hidden-media-costs-real-roi-calculator.texto), with no contract commitment.
+To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.hidden-media-costs-real-roi-calculator.texto#diagnostico), with no contract commitment.

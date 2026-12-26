@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para o varejo médio sem time de dados que quer perguntar no Claude, no ChatGPT ou no agente próprio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, escreve e versiona a definição de "receita" com o seu time e conecta qualquer fonte com API aberta. A Biso faz bem outra coisa: painel pronto e um agente de IA que mora dentro da plataforma. Em 27/10/2026, a página de integrações da Biso lista mais de 30 conectores, entre eles VTEX, Magento, Linx, TOTVS, Bling e Tiny ([Biso](https://www.biso.digital/conecte)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-biso.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher a Biso, e não a Precisian?", abaixo.
 
 Este comparativo foi escrito pela Precisian, que é uma das duas opções. Por isso os critérios vêm declarados antes da tabela, cada célula sobre a Biso tem fonte no site dela, e há uma seção sobre quando a Biso é a escolha certa.
 
@@ -87,8 +87,8 @@ Por fim, qual IA responde. A política de privacidade da Biso descreve as funç�
 
 ## O que este artigo não cobre?
 
-Não testei a plataforma da Biso nem o Agente Biso; tudo o que está aqui sobre ela sai das páginas públicas, lidas em 27/10/2026. Não comparo preço: a Biso não publica o dela (conferido de novo em 11/12/2026) e a Precisian não cita no comparativo nada além do que está em /precos. Não citei a contagem de clientes da Biso porque o próprio site traz dois números diferentes. E o escopo exato da API BaaS, a existência de serviço gerenciado incluso e qualquer rotina de auditoria do dado de origem ficam como perguntas para a demonstração ([Biso](https://www.biso.digital/agende-sua-demo)).
+Não testei a plataforma da Biso nem o Agente Biso; tudo o que está aqui sobre ela sai das páginas públicas, lidas em 27/10/2026. Não comparo preço: a Biso não publica o dela (conferido de novo em 11/12/2026). Não citei a contagem de clientes da Biso porque o próprio site traz dois números diferentes. E o escopo exato da API BaaS, a existência de serviço gerenciado incluso e qualquer rotina de auditoria do dado de origem ficam como perguntas para a demonstração ([Biso](https://www.biso.digital/agende-sua-demo)).
 
 ---
 
-Se a sua IA já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biso.texto), sem compromisso de contrato.
+Se a sua IA já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biso.texto#diagnostico), sem compromisso de contrato.

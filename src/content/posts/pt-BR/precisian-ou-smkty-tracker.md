@@ -19,7 +19,7 @@ Para o e-commerce de médio porte com vários canais e sem time de dados, que pr
 
 > **Rastreamento server-side**: coleta em que o evento (compra, lead, carrinho) passa por um servidor antes de seguir para a plataforma de mídia ou para o banco de dados, em vez de depender só do pixel no navegador. Reduz a perda por bloqueador de anúncio e por restrição de cookie. Não define, sozinho, o que conta como venda.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.topo)). Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os casos em que o SMKTY faz mais sentido estão na seção "Quando escolher o SMKTY Tracker e não a Precisian?", abaixo.
 
 ## Quais critérios usamos nesta comparação?
 
@@ -111,4 +111,4 @@ Não testei a taxa de correspondência do SMKTY nem a do Pixel; os 85% a 95% sã
 
 ---
 
-Se o Meta, o Google e o ERP da sua loja contam vendas diferentes para o mesmo mês, o primeiro passo é medir essa distância e descobrir qual definição cada um usa. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.texto), sem compromisso de contrato.
+Se o Meta, o Google e o ERP da sua loja contam vendas diferentes para o mesmo mês, o primeiro passo é medir essa distância e descobrir qual definição cada um usa. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.texto#diagnostico), sem compromisso de contrato.

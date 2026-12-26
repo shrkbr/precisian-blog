@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Nekt**: plataforma brasileira de dados (operada pela Nekt Data Ltda.) que reúne conectores, um lakehouse gerenciado, uma camada de contexto para agentes e um servidor MCP, vendida em autosserviço com cobrança por execuções em dólar. Entrou em operação em janeiro de 2024 e captou R$ 5 milhões numa rodada liderada pela Alexia Ventures ([Startups, 09/06/2025](https://startups.com.br/negocios/rodada-de-investimento/nekt-capta-r-5m-para-ser-a-databricks-brasileira/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-nekt.topo)). Os poucos casos em que a Nekt é a escolha certa estão na seção "Quando escolher a Nekt e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os poucos casos em que a Nekt é a escolha certa estão na seção "Quando escolher a Nekt e não a Precisian?", abaixo.
 
 Os dois produtos partem da mesma tese: a IA erra quando lê tabela sem saber o que cada número significa, o que no blog chamamos de [alucinação de métrica](https://precisian.io/blog/pt-BR/posts/alucinacao-de-metrica/). A Precisian dá um passo antes: confere se o número está certo antes de qualquer IA ler. Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles.
 
@@ -59,7 +59,7 @@ A Nekt também envia dado de volta: conversões offline para a Conversions API d
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** VTEX, marketplaces, ERPs brasileiros e mídia prontos. Magento/Adobe Commerce: não declarado | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço; equipe da Nekt fazendo migração só no plano Enterprise | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Sim.** Na nuvem própria, "full ownership and control"; no término, 60 dias de continuidade com o dado disponível | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em dólar por execuções, armazenamento e workspaces; Free US$ 0, Starter a partir de US$ 75, Growth a partir de US$ 499, Enterprise sob consulta | Assinatura mensal, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos)) |
+| C8 · Modelo comercial | Assinatura em dólar por execuções, armazenamento e workspaces; Free US$ 0, Starter a partir de US$ 75, Growth a partir de US$ 499, Enterprise sob consulta | Assinatura mensal, sem setup e sem cobrança por assento |
 
 Fontes da coluna Nekt, consultadas entre 26/10 e 11/12/2026: [Expectations](https://docs.nekt.com/catalog/expectations.md), [alertas](https://docs.nekt.com/workspaces/alerts.md), [nuvem e Nekt Express](https://docs.nekt.com/workspaces/cloud.md), [camada de contexto](https://docs.nekt.com/semantic-layer/overview.md), [versionamento de Queries](https://docs.nekt.com/queries/versioning.md), [conectores](https://www.nekt.com/connectors), [preços](https://www.nekt.com/pricing) e [termos de uso](https://www.nekt.com/terms-of-use), cláusula 11. A busca por "magento" no [índice da documentação](https://docs.nekt.com/llms.txt) não teve resultado em 27/10/2026.
 
@@ -105,4 +105,4 @@ Não testei a Nekt em uso; tudo o que está aqui sobre ela vem do site, da docum
 
 ---
 
-Se o agente da sua operação já responde uma receita que não bate com o ERP, o primeiro passo é medir essa distância e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-nekt.texto), sem compromisso de contrato.
+Se o agente da sua operação já responde uma receita que não bate com o ERP, o primeiro passo é medir essa distância e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-nekt.texto#diagnostico), sem compromisso de contrato.

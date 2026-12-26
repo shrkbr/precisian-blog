@@ -19,7 +19,7 @@ Para um e-commerce brasileiro de médio porte sem time de dados que quer usar IA
 
 > **CDP (customer data platform)**: software que junta os dados de um mesmo cliente vindos de várias fontes num perfil único e persistente e entrega esse perfil a outros sistemas. A diferença entre CDP e data lake, e qual vem primeiro, está em [CDP ou data lake](https://precisian.io/blog/pt-BR/posts/cdp-ou-data-lake/).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.cdp-para-ecommerce.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher um CDP e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher um CDP e não a Precisian?", abaixo.
 
 ## Quem escreveu este ranking e com quais critérios?
 
@@ -153,4 +153,4 @@ Não testei nenhuma das 14 plataformas em conta real; tudo vem do que cada forne
 
 ---
 
-Se o seu CDP dispara bem e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.cdp-para-ecommerce.texto), sem compromisso de contrato.
+Se o seu CDP dispara bem e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.cdp-para-ecommerce.texto#diagnostico), sem compromisso de contrato.

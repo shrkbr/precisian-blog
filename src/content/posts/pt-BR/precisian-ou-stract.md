@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados que quer a IA respondendo a receita c
 
 > **Stract**: conector brasileiro de dados de marketing, com sede em Curitiba, que extrai dados de Facebook Ads, Google Ads, TikTok Ads, GA4, Hotmart, RD Station e outras fontes para Google Sheets, Looker Studio, WhatsApp, BigQuery, PostgreSQL, MySQL e ferramentas de IA via MCP. O próprio site se apresenta como "Alternativa ao Supermetrics e Adveronix" ([Stract](https://stract.to/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-stract.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher a Stract e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher a Stract e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a sua dúvida ainda é de categoria, se basta um conector ou se você precisa de uma plataforma de dados, ela está respondida em [Supermetrics, Windsor.ai ou plataforma de dados](https://precisian.io/blog/pt-BR/posts/supermetrics-windsor-ou-plataforma-de-dados/). Aqui a comparação é um a um.
 
@@ -61,7 +61,7 @@ Preço de entrada e relatório por WhatsApp não entram na régua, porque não d
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** GA4, Meta, Google Ads, TikTok Ads, LinkedIn Ads, RD Station, Hotmart; Yampi só no Sheets, por webhook. A página da VTEX existe, mas marca todos os destinos como "Indisponível". Magento e ERP não aparecem | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não.** Autosserviço, com suporte por chat, WhatsApp e e-mail | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** O dado extraído já está no destino do usuário; os termos não têm cláusula sobre o dado extraído | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em real por usuário: R$ 149/mês, todos os conectores e destinos | Assinatura mensal, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos)) |
+| C8 · Modelo comercial | Assinatura em real por usuário: R$ 149/mês, todos os conectores e destinos | Assinatura mensal, sem setup e sem cobrança por assento |
 
 Fontes da coluna Stract, consultadas em 11/11/2026 (planos de novo em 11/12/2026): [suporte](https://stract.to/suporte/) (C1), [política de privacidade](https://stract.to/politica-de-privacidade/) (C2), [suporte sobre agregação](https://stract.to/suporte/agregacao-dos-dados-das-suas-contas-e-campanhas/) (C3), [MCP](https://stract.to/suporte/como-conectar-a-mcp-da-stract-as-suas-ferramentas-de-ia/) (C4), [conectores](https://stract.to/conectores/) e [página da VTEX](https://stract.to/conectores/vtex/) (C5), [planos](https://stract.to/plano/) (C6, C8) e [termos de uso](https://stract.to/termos-de-uso/) (C7).
 
@@ -97,4 +97,4 @@ Não testei a Stract em uso; tudo o que está aqui sobre ela vem do site, da cen
 
 ---
 
-Se o Claude ligado ao seu conector de mídia devolve uma receita que não bate com a da loja, o primeiro passo é descobrir qual definição cada fonte usou e qual delas o financeiro aceita. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-stract.texto), sem compromisso de contrato.
+Se o Claude ligado ao seu conector de mídia devolve uma receita que não bate com a da loja, o primeiro passo é descobrir qual definição cada fonte usou e qual delas o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-stract.texto#diagnostico), sem compromisso de contrato.

@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para um e-commerce brasileiro de médio porte sem time de dados, a Precisian é a escolha: ela entrega à IA que a empresa já usa um dado auditado e corrigido antes da decisão, com a linha inteira operada e 17 fontes prontas. Em 26/10/2026, 10 das 14 concorrentes deste ranking declaravam na documentação que leem de um data warehouse montado pelo cliente. O Databricks Genie exige "a pro or serverless SQL warehouse" ([Databricks](https://docs.databricks.com/aws/en/genie/set-up)) e o Snowflake Cortex Analyst responde só sobre "structured data in Snowflake" ([Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.topo)). Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando escolher outra ferramenta e não a Precisian?", abaixo.
 
 A Precisian fica em 1º porque entrega essa base pronta, auditada e operada. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Parte das ferramentas abaixo pode ler dela.
 
@@ -158,4 +158,4 @@ Não mede a acurácia das respostas. Não traz preço de Enterprise, que ningué
 
 ---
 
-Se a sua dúvida é se falta a ferramenta de análise ou a base que ela lê, o primeiro passo é medir se o GA4, a VTEX e o ERP devolvem a mesma receita para o mesmo mês. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.texto), sem compromisso de contrato.
+Se a sua dúvida é se falta a ferramenta de análise ou a base que ela lê, o primeiro passo é medir se o GA4, a VTEX e o ERP devolvem a mesma receita para o mesmo mês. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.texto#diagnostico), sem compromisso de contrato.

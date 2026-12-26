@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Kondado**: plataforma brasileira de integração de dados em autosserviço (Kondado Inteligência em Informação Ltda.), que copia dado de mais de 80 fontes para o destino escolhido pelo cliente, com modelos SQL, servidor MCP e templates de dashboard. Cobra em real, por volume de registros e número de integrações ([Kondado](https://kondado.com.br/); [termos de uso](https://kondado.com.br/wiki/a/nossos-termos-de-uso)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-kondado.topo)). Os poucos casos em que a Kondado é a escolha certa estão na seção "Quando escolher a Kondado e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os poucos casos em que a Kondado é a escolha certa estão na seção "Quando escolher a Kondado e não a Precisian?", abaixo.
 
 As duas levam o dado do e-commerce até a IA. A diferença está em quem confere se o número está certo, em quem escreve o que ele significa e em quem cuida do dado quando ele quebra. Quem escreveu este texto fui eu, da Precisian; por isso os critérios vêm declarados abaixo, para você poder discordar deles.
 
@@ -59,7 +59,7 @@ E o dado pode morar no banco do cliente. Os destinos incluem BigQuery, PostgreSQ
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** VTEX, Shopify, Nuvemshop, Tray, Mercado Livre, Bling, Tiny, Omie, GA4, Meta, Google e TikTok Ads prontos. Magento, SAP e TOTVS: não declarado | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Não.** Autosserviço ("100% sem código"); sessões pagas de ajuste de dashboard, de R$ 199 a R$ 369, a partir do Lite | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** No destino próprio, o dado fica com o cliente ao cancelar; no Via Kondado, é removido. Cláusula 9.4 dos termos autoriza uso do conteúdo para treinar IA (ver abaixo) | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura mensal em real, sem fidelidade, por registros e integrações; R$ 99 a R$ 9.999 por mês, reajuste anual pelo IGP-M | Assinatura mensal, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos)) |
+| C8 · Modelo comercial | Assinatura mensal em real, sem fidelidade, por registros e integrações; R$ 99 a R$ 9.999 por mês, reajuste anual pelo IGP-M | Assinatura mensal, sem setup e sem cobrança por assento |
 
 Fontes da coluna Kondado, consultadas entre 27/10 e 11/12/2026: [home](https://kondado.com.br/), [segurança](https://kondado.com.br/seguranca.html), [documentação de modelos](https://kondado.com.br/wiki/a/documentando-modelos), [MCP](https://kondado.com.br/mcp/), [conectores](https://kondado.com.br/conectores.html), [serviços profissionais](https://kondado.com.br/servicos-profissionais.html), [preços](https://kondado.com.br/pricing.html) e [termos de uso](https://kondado.com.br/wiki/a/nossos-termos-de-uso). Magento, SAP e TOTVS não aparecem na página de conectores em 27/10/2026.
 
@@ -111,4 +111,4 @@ Não testei a Kondado em uso; tudo o que está aqui sobre ela vem do [site](http
 
 ---
 
-Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir essa distância e descobrir qual definição cada lado usou. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-kondado.texto), sem compromisso de contrato.
+Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir essa distância e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-kondado.texto#diagnostico), sem compromisso de contrato.

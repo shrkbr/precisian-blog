@@ -19,7 +19,7 @@ Para o e-commerce médio sem time de dados, a Precisian é a escolha certa entre
 
 > **Microsoft Fabric**: plataforma de analytics da Microsoft, vendida como SaaS sobre a Azure, que reúne Data Factory, Data Engineering, Data Warehouse, Data Science, Real-Time Intelligence, Fabric IQ e Power BI sobre um lake único por tenant, o OneLake ([Microsoft Learn](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.microsoft-fabric-para-ecommerce.topo)). Os poucos casos em que o Fabric é a escolha certa estão na seção "Quando escolher o Microsoft Fabric e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Os poucos casos em que o Fabric é a escolha certa estão na seção "Quando escolher o Microsoft Fabric e não a Precisian?", abaixo.
 
 Quem escreveu este texto fui eu, da Precisian, então os critérios estão declarados abaixo para você poder discordar deles. Se a dúvida ainda é montar ou contratar, a conta dos dois lados está em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/).
 
@@ -123,4 +123,4 @@ Não testei o Fabric em operação de e-commerce; o que está aqui vem da [docum
 
 ---
 
-Se o seu e-commerce está entre montar no Fabric e contratar a plataforma pronta, o primeiro passo é somar capacidade, licenças e as horas de quem vai escrever conector, regra de qualidade e medida. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.microsoft-fabric-para-ecommerce.texto), sem compromisso de contrato.
+Se o seu e-commerce está entre montar no Fabric e contratar a plataforma pronta, o primeiro passo é somar capacidade, licenças e as horas de quem vai escrever conector, regra de qualidade e medida. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.microsoft-fabric-para-ecommerce.texto#diagnostico), sem compromisso de contrato.

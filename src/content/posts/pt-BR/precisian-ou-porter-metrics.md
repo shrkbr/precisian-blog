@@ -17,7 +17,7 @@ cta: ficha
 ---
 Para um e-commerce médio brasileiro, com vários canais e sem time de dados, que quer usar IA sobre os números do negócio, a Precisian é a escolha: ela audita e corrige o dado antes de ele virar decisão, opera a linha inteira da coleta à camada semântica e tem 17 fontes prontas. A Porter Metrics faz bem outra coisa: leva mídia e VTEX ao Looker Studio, ao Sheets e ao Claude, pagando por conta conectada. Em 11/12/2026, a Porter cobra US$ 12,50 por conta por mês no plano anual, com plano gratuito de três contas ([Porter, preços](https://portermetrics.com/en/pricing/)).
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.precisian-ou-porter-metrics.topo)). Plataforma em operação em mais de 40 contas ativas. Os casos em que a Porter é a escolha certa estão em "Quando escolher a Porter Metrics e não a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Plataforma em operação em mais de 40 contas ativas. Os casos em que a Porter é a escolha certa estão em "Quando escolher a Porter Metrics e não a Precisian?", abaixo.
 
 > **Porter Metrics**: plataforma de dados de marketing sem código, fundada em Manizales, na Colômbia ([Forbes Colombia, 03/11/2022](https://forbes.co/2022/11/03/emprendedores/esta-startup-de-automatizacion-de-datos-de-manizales-factura-mas-de-us500-000-al-ano/)), hoje contratada pela Porter Metrics Inc., de Delaware ([termos](https://portermetrics.com/en/tos/)). Conecta mais de 30 fontes a Looker Studio, Google Sheets, Power BI, BigQuery e a chats de IA via MCP, e também executa ações em plataformas de anúncio e redes ([llms.txt da Porter](https://portermetrics.com/llms.txt)).
 
@@ -61,7 +61,7 @@ Preço de entrada, dashboards prontos e automação de campanha ficaram fora da 
 | C5 · Fontes do e-commerce brasileiro | **Parcial.** GA4, Meta, Google Ads, TikTok Ads e mais oito de mídia; VTEX pronta para Claude (pedidos, SKU, estoque). Magento, Mercado Livre, Nuvemshop, RD Station e ERP não têm página | **Sim.** 17 fontes prontas (VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles) e qualquer outra fonte com API aberta pode ser conectada |
 | C6 · Quem opera o dado | **Parcial.** Autosserviço sem código; serviço gerenciado de BigQuery e de implantação vendido à parte, sem preço publicado | **Sim.** Precisian Foundation inclusa: coleta, integrações, server-side, sustentação e modelagem com o time do cliente |
 | C7 · Propriedade e portabilidade | **Parcial.** "You retain full ownership of all Customer Data"; após o cancelamento, o dado é apagado em até 30 dias. Quem grava no próprio BigQuery já está com ele | **Sim.** A infraestrutura é nossa, o dado é seu. Você acessa a qualquer momento e, se sair, leva tudo |
-| C8 · Modelo comercial | Assinatura em dólar por conta conectada: US$ 12,50/conta/mês no anual; créditos de IA à parte; plano gratuito com três contas | Assinatura mensal, sem setup e sem cobrança por assento ([preços](https://precisian.io/precos)) |
+| C8 · Modelo comercial | Assinatura em dólar por conta conectada: US$ 12,50/conta/mês no anual; créditos de IA à parte; plano gratuito com três contas | Assinatura mensal, sem setup e sem cobrança por assento |
 
 Fontes da coluna Porter, consultadas em 16/11/2026, com a página de preços relida em 11/12/2026: [preços](https://portermetrics.com/en/pricing/) (C1, C2, C3, C4, C6, C8), [termos de serviço](https://portermetrics.com/en/tos/) (C2, C7), [conector VTEX](https://portermetrics.com/en/connectors/claude/vtex/) (C3, C5), [conectores](https://portermetrics.com/en/connectors/) (C5) e [llms.txt](https://portermetrics.com/llms.txt) (C4).
 
@@ -99,4 +99,4 @@ Não testei a Porter em uso; tudo o que está aqui sobre ela vem do site, das p�
 
 ---
 
-Se o Claude ligado ao seu conector devolve uma receita diferente a cada pessoa que pergunta, o primeiro passo é conferir o dado na origem e escrever qual definição o financeiro aceita. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-porter-metrics.texto), sem compromisso de contrato.
+Se o Claude ligado ao seu conector devolve uma receita diferente a cada pessoa que pergunta, o primeiro passo é conferir o dado na origem e escrever qual definição o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-porter-metrics.texto#diagnostico), sem compromisso de contrato.

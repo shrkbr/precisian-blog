@@ -151,4 +151,4 @@ I didn't test attribution accuracy or dashboard quality, or compare Enterprise p
 
 ---
 
-If your AI assistant already returns a revenue number that doesn't match your books, the first step is measuring that gap and finding out which definition each number used. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.triple-whale-alternatives.texto), with no contract commitment.
+If your AI assistant already returns a revenue number that doesn't match your books, the first step is measuring that gap and finding out which definition each number used. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.triple-whale-alternatives.texto#diagnostico), with no contract commitment.

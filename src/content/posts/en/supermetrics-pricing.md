@@ -125,4 +125,4 @@ Enterprise quotes, regional or promotional prices, the price of extra AI Credits
 
 ---
 
-If your Supermetrics estimate keeps growing one destination and one user at a time, and the real question is which revenue number your AI should trust, compare it against a subscription that includes the modeling. What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.supermetrics-pricing.texto), with no contract commitment.
+If your Supermetrics estimate keeps growing one destination and one user at a time, and the real question is which revenue number your AI should trust, compare it against a subscription that includes the modeling. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.supermetrics-pricing.texto#diagnostico), with no contract commitment.

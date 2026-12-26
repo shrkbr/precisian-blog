@@ -116,4 +116,4 @@ And it does not claim a trend toward one surface winning. The evidence here supp
 
 ---
 
-What Precisian includes, and what it costs, is on the [pricing page](https://precisian.io/en/pricing?origem=blog.mcp-server-vs-bi-tool.texto), with no contract commitment.
+To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.mcp-server-vs-bi-tool.texto#diagnostico), with no contract commitment.

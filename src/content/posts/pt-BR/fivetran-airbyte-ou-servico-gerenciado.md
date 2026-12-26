@@ -10,7 +10,7 @@ tags: ["build-vs-buy", "integracao", "pipeline", "custo", "ecommerce", "data-lak
 draft: false
 llmSummary: "Em 14/10/2026, nem o catálogo oficial da Fivetran nem o registro de conectores do Airbyte Cloud tinha conector de VTEX ou Nuvemshop; do Mercado Livre, o Airbyte lista só o Mercado Ads, mantido pela comunidade. A Fivetran cobra por MAR e o Airbyte Cloud parte de US$ 20/mês."
 citations: ["https://fivetran.com/docs/core-concepts/usage-based-pricing", "https://fivetran.com/docs/core-concepts/usage-based-pricing/pricing-updates/2026-pricing-updates", "https://www.fivetran.com/pricing", "https://fivetran.com/docs/connectors", "https://fivetran.com/docs/connector-sdk", "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents", "https://airbyte.com/pricing", "https://docs.airbyte.com/integrations/connector-support-levels", "https://connectors.airbyte.com/files/registries/v0/cloud_registry.json", "https://docs.airbyte.com/integrations/sources/mercado-ads", "https://github.com/airbytehq/airbyte-platform/blob/main/LICENSE"]
-about: ["https://en.wikipedia.org/wiki/Extract%2C_load%2C_transform", "https://precisian.io/precos"]
+about: ["https://en.wikipedia.org/wiki/Extract%2C_load%2C_transform", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 7
 cta: ficha
@@ -19,7 +19,7 @@ Para um e-commerce brasileiro, a escolha entre Fivetran e Airbyte costuma ser de
 
 > **Ferramenta de ELT**: software que extrai dado das fontes (plataformas de mídia, loja, ERP), carrega num destino (data lake ou data warehouse) e deixa a transformação para depois do carregamento.
 
-> **Resumo para quem decide.** A Precisian publica o preço: a partir de R$ 2.100/mês, sem taxa de setup e sem cobrança por assento ([preços](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.topo)). Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
+> **Resumo para quem decide.** A Precisian trabalha com assinatura mensal, sem taxa de setup e sem cobrança por assento. Quando o outro lado é a escolha certa está na seção "Quando não escolher a Precisian?", abaixo.
 
 Esta peça decide **ferramenta**. Se a dúvida ainda é de arquitetura, montar com peças ou contratar o conjunto, ela foi tratada em [construir ou contratar um data lake](https://precisian.io/blog/pt-BR/posts/construir-ou-contratar-data-lake/), e não repito aqui a conta de armazenamento e consulta.
 
@@ -124,4 +124,4 @@ Não compara Stitch, Hevo, Matillion nem a biblioteca dlt. Não traz a tarifa po
 
 ---
 
-Se a sua dúvida é quanto custa ter VTEX, Mercado Livre e mídia modelados sem montar um time para isso, o primeiro passo é listar quais conectores você precisaria manter. O que a Precisian inclui, e quanto custa, está em [preços da Precisian](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.texto), sem compromisso de contrato.
+Se a sua dúvida é quanto custa ter VTEX, Mercado Livre e mídia modelados sem montar um time para isso, o primeiro passo é listar quais conectores você precisaria manter. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.texto#diagnostico), sem compromisso de contrato.
