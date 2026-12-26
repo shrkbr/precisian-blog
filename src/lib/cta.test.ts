@@ -27,12 +27,12 @@ describe('defaultCta', () => {
 
 describe('withOrigin', () => {
   it('marca post e posição sem usar UTM', () => {
-    const href = withOrigin('https://precisian.io/precos', 'precisian-ou-nekt', 'lateral')
+    const href = withOrigin('https://precisian.io/contato', 'precisian-ou-nekt', 'lateral')
     expect(new URL(href).searchParams.get('origem')).toBe('blog.precisian-ou-nekt.lateral')
     expect(href).not.toContain('utm_')
   })
   it('preserva o fragmento #diagnostico', () => {
-    const href = withOrigin('https://precisian.io/#diagnostico', 'x', 'fim')
+    const href = withOrigin('https://precisian.io/contato#diagnostico', 'x', 'fim')
     expect(href.endsWith('#diagnostico')).toBe(true)
     expect(href).toContain('origem=blog.x.fim')
   })

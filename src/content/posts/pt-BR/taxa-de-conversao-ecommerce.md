@@ -130,4 +130,4 @@ No ponto em que a taxa vira definição escrita. A Precisian reúne a plataforma
 
 **Não é um guia de otimização de checkout.** Ele trata de medir a taxa, não de aumentá-la. **Não traz benchmark internacional**, que tem os mesmos problemas de definição e outro mercado. **Não cobre conversão por campanha dentro do Google Ads ou da Meta**, que depende das janelas e dos modelos de cada plataforma.
 
-Se a taxa de conversão da sua loja muda de um mês para o outro sem que o número de pedidos pagos acompanhe, divida pedidos pagos por sessões de uma fonte só e compare com o número que circula na reunião. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.taxa-de-conversao-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se a taxa de conversão da sua loja muda de um mês para o outro sem que o número de pedidos pagos acompanhe, divida pedidos pagos por sessões de uma fonte só e compare com o número que circula na reunião. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.taxa-de-conversao-ecommerce.texto#diagnostico), sem compromisso de contrato.

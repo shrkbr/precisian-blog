@@ -137,4 +137,4 @@ Não traz taxa média de recompra do e-commerce brasileiro por mês de safra. Pr
 
 Não trata cohort por canal de aquisição (a safra de quem chegou por Google contra a de quem chegou por Meta), que depende de atribuição e tem os problemas próprios dela. E não cobre modelos preditivos de recompra, que só funcionam sobre uma base de pedidos com as três regras acima resolvidas.
 
-Se a recompra da sua tabela de cohort muda de uma safra para outra sem mudança na operação, o primeiro passo é contar, por safra, quantos e-mails distintos existem para cada documento. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.analise-de-cohort-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se a recompra da sua tabela de cohort muda de uma safra para outra sem mudança na operação, o primeiro passo é contar, por safra, quantos e-mails distintos existem para cada documento. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.analise-de-cohort-ecommerce.texto#diagnostico), sem compromisso de contrato.

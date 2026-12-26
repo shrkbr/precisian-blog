@@ -328,4 +328,4 @@ What changed, what broke and what Precisian's research measured lands every two 
 
 ---
 
-To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.hidden-media-costs-real-roi-calculator.texto#diagnostico), with no contract commitment.
+To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.hidden-media-costs-real-roi-calculator.texto#diagnostico), with no contract commitment.

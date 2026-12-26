@@ -107,4 +107,4 @@ Na Precisian, mídia e RD Station entram no lake isolado por cliente, na infraes
 
 Não traz CAC payback mediano de SaaS brasileiro, porque não encontramos fonte primária com metodologia publicada. Não trata de payback por coorte de clientes, que exige o histórico de receita por cliente, nem de como ratear a folha entre aquisição e expansão, que é decisão de cada empresa e precisa ficar escrita.
 
-Se o payback que circula na sua empresa sai de uma planilha que só tem mídia, o primeiro passo é refazê-lo com o S&M inteiro e a margem bruta que o financeiro fecha. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.cac-payback-saas.texto#diagnostico), sem compromisso de contrato.
+Se o payback que circula na sua empresa sai de uma planilha que só tem mídia, o primeiro passo é refazê-lo com o S&M inteiro e a margem bruta que o financeiro fecha. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.cac-payback-saas.texto#diagnostico), sem compromisso de contrato.

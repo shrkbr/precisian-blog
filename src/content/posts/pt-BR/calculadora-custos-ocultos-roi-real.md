@@ -324,8 +324,8 @@ E o que separa um gestor médio de um excepcional não é quantos canais ele ati
 
 **Baixe a calculadora e descubra: seu ROI é 5x ou 0.5x?**
 
-[Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.calculadora-custos-ocultos-roi-real.texto#diagnostico), sem compromisso de contrato.
+[Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.calculadora-custos-ocultos-roi-real.texto#diagnostico), sem compromisso de contrato.
 
 ---
 
-Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.calculadora-custos-ocultos-roi-real.texto#diagnostico), sem compromisso de contrato.
+Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.calculadora-custos-ocultos-roi-real.texto#diagnostico), sem compromisso de contrato.

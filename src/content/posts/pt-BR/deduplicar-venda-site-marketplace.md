@@ -105,4 +105,4 @@ Não cita o texto do Código de Defesa do Consumidor. O site do Planalto recusou
 
 E não mistura versões de API. As citações da Amazon vêm da versão que li, e a palavra *anonimizado* está documentada nela. Uma versão mais nova existe, com nomes de campo e regras de acesso diferentes, e carregar o adjetivo de uma para a outra seria exatamente o tipo de erro que este artigo está evitando.
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.deduplicar-venda-site-marketplace.texto#diagnostico), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.deduplicar-venda-site-marketplace.texto#diagnostico), sem compromisso de contrato.

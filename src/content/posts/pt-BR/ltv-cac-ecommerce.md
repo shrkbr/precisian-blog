@@ -138,4 +138,4 @@ Não descreve campos da API do Mercado Livre nem da Shopee. A documentação dos
 
 E não trata de LTV preditivo com modelo estatístico. É assunto legítimo, mas depende de uma base de pedidos limpa, que é o que este texto descreve.
 
-Se o seu LTV/CAC parece saudável e o caixa não confirma, o primeiro passo é recalcular o CAC com clientes novos da sua base de pedidos, e não com conversões de plataforma. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ltv-cac-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se o seu LTV/CAC parece saudável e o caixa não confirma, o primeiro passo é recalcular o CAC com clientes novos da sua base de pedidos, e não com conversões de plataforma. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.ltv-cac-ecommerce.texto#diagnostico), sem compromisso de contrato.

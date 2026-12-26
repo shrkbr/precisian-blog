@@ -102,4 +102,4 @@ Na Precisian, mídia, analytics e CRM entram no lake isolado por cliente, na inf
 
 Não traz LTV/CAC mediano de SaaS, brasileiro ou estrangeiro, porque não encontramos mediana publicada com metodologia. Não trata de LTV com desconto a valor presente além da menção da Bessemer, nem de modelos preditivos de churn, que pedem histórico por cliente e merecem texto próprio.
 
-Se o LTV/CAC da sua empresa existe em duas versões, uma do marketing e outra do financeiro, o primeiro passo é descobrir qual churn está em cada uma. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ltv-cac-saas.texto#diagnostico), sem compromisso de contrato.
+Se o LTV/CAC da sua empresa existe em duas versões, uma do marketing e outra do financeiro, o primeiro passo é descobrir qual churn está em cada uma. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.ltv-cac-saas.texto#diagnostico), sem compromisso de contrato.

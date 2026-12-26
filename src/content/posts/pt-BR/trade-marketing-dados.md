@@ -117,4 +117,4 @@ O sell-out de distribuidor e de varejo e o faturamento do ERP podem entrar no la
 
 **O sell-out como sinal de demanda para a mídia.** A relação entre sell-out, sell-in e o investimento em mídia está no [pilar de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
 
-Se a sua verba de trade é aprovada com base em relatório de execução, o primeiro passo é conferir se a lista de lojas da última ação casa, código por código, com o sell-out que o varejista mandou. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.trade-marketing-dados.texto#diagnostico), sem compromisso de contrato.
+Se a sua verba de trade é aprovada com base em relatório de execução, o primeiro passo é conferir se a lista de lojas da última ação casa, código por código, com o sell-out que o varejista mandou. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.trade-marketing-dados.texto#diagnostico), sem compromisso de contrato.

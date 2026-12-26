@@ -146,4 +146,4 @@ Quando a Precisian não é a resposta: se você vende só na Shopee e o repasse 
 
 Registro de método: as páginas da Shopee Open Platform são renderizadas por JavaScript. Li cada endpoint pelo JSON que alimenta a própria página de documentação e conferi as citações contra a versão renderizada. As datas de atualização citadas são as do registro de mudanças ("Update Log") de cada endpoint, lido em 11 de novembro de 2026.
 
-Se o faturamento da Shopee na sua planilha não fecha com o que caiu na carteira, o primeiro passo é medir a distância entre a soma de `total_amount` e a soma de `escrow_amount` do mesmo mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-da-shopee-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
+Se o faturamento da Shopee na sua planilha não fecha com o que caiu na carteira, o primeiro passo é medir a distância entre a soma de `total_amount` e a soma de `escrow_amount` do mesmo mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-da-shopee-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

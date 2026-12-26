@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se o Bling é a única fonte e o fechamen
 
 Registro de método: a página de referência do Bling monta a documentação no navegador a partir de um arquivo OpenAPI. Li esse arquivo, carregado pela própria página em 11 de novembro de 2026, e as páginas de limites, boas práticas, aplicativos, webhooks e MCP, que renderizam no servidor. As versões citadas (291, 310, 341, 344) são as do changelog oficial.
 
-Se a receita que sai do Bling não fecha com o financeiro, o primeiro passo é medir a diferença entre o `total` da listagem e o que sobra depois de comissão, custo de frete e notas de devolução. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-bling-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
+Se a receita que sai do Bling não fecha com o financeiro, o primeiro passo é medir a diferença entre o `total` da listagem e o que sobra depois de comissão, custo de frete e notas de devolução. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-bling-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

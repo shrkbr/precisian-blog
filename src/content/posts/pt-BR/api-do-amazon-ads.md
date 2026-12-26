@@ -161,4 +161,4 @@ Quando a Precisian não é a resposta: se você vende só na Amazon, lê o conso
 
 **Não cobre DSP e Amazon Marketing Cloud.** Os dois têm janelas e relatórios próprios.
 
-Se o ROAS da Amazon Ads não bate com o que a loja recebeu, o primeiro passo é separar no mesmo mês a venda atribuída, por janela e por data do clique, do pedido da SP-API. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-amazon-ads.texto#diagnostico), sem compromisso de contrato.
+Se o ROAS da Amazon Ads não bate com o que a loja recebeu, o primeiro passo é separar no mesmo mês a venda atribuída, por janela e por data do clique, do pedido da SP-API. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-amazon-ads.texto#diagnostico), sem compromisso de contrato.

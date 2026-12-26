@@ -115,4 +115,4 @@ Leads do RD Station e gasto de LinkedIn, Google Ads e Meta entram no mesmo data 
 
 **Escolha de plataforma de portal B2B.** Não há comparativo aqui.
 
-Se o seu comercial fecha pedido por WhatsApp e e-mail e o marketing não consegue dizer qual campanha trouxe qual CNPJ, o primeiro passo é contar quantos pedidos do último trimestre têm o canal de entrada preenchido no ERP. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.ecommerce-b2b-industria.texto#diagnostico), sem compromisso de contrato.
+Se o seu comercial fecha pedido por WhatsApp e e-mail e o marketing não consegue dizer qual campanha trouxe qual CNPJ, o primeiro passo é contar quantos pedidos do último trimestre têm o canal de entrada preenchido no ERP. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.ecommerce-b2b-industria.texto#diagnostico), sem compromisso de contrato.

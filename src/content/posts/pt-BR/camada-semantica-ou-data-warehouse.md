@@ -116,4 +116,4 @@ A nomenclatura de entidades, dimensões e métricas segue a do dbt porque virou 
 
 E um limite no número citado: o teste de abril mede acurácia de resposta num benchmark, com e sem contexto semântico. Ele não mede retorno financeiro, não mede tempo de implementação e não foi feito na sua base. Trate-o como evidência de direção, não como promessa de resultado.
 
-Se duas áreas da sua empresa reportam números diferentes para a mesma métrica, o problema não é o warehouse. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.camada-semantica-ou-data-warehouse.texto#diagnostico), sem compromisso de contrato.
+Se duas áreas da sua empresa reportam números diferentes para a mesma métrica, o problema não é o warehouse. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.camada-semantica-ou-data-warehouse.texto#diagnostico), sem compromisso de contrato.

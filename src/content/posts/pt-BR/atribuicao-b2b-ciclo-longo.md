@@ -121,4 +121,4 @@ O que um agente consegue ler das campanhas do LinkedIn, e com qual permissão, e
 
 Como tirar oportunidade e valor do CRM pela API está em [API do Salesforce](https://precisian.io/blog/pt-BR/posts/api-do-salesforce/).
 
-Se os contratos da sua empresa fecham meses depois do primeiro clique, o primeiro passo é rodar a consulta acima e saber que fração deles cabe em alguma janela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.atribuicao-b2b-ciclo-longo.texto#diagnostico), sem compromisso de contrato.
+Se os contratos da sua empresa fecham meses depois do primeiro clique, o primeiro passo é rodar a consulta acima e saber que fração deles cabe em alguma janela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.atribuicao-b2b-ciclo-longo.texto#diagnostico), sem compromisso de contrato.

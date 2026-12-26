@@ -134,4 +134,4 @@ Para quem vende software B2B, o lugar do LinkedIn ao lado do CRM e do billing, e
 
 O que muda quando quem chama essa API é um agente de IA, e o que se sabe do beta anunciado pelo LinkedIn, está em [MCP do LinkedIn](https://precisian.io/blog/pt-BR/posts/mcp-do-linkedin/).
 
-Se a soma das suas campanhas no LinkedIn passa do total da conta, o primeiro passo é ler o `attributionType` de cada regra de conversão e comparar o pivô `ACCOUNT` com a soma do pivô `CAMPAIGN` no mesmo período. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-linkedin-ads.texto#diagnostico), sem compromisso de contrato.
+Se a soma das suas campanhas no LinkedIn passa do total da conta, o primeiro passo é ler o `attributionType` de cada regra de conversão e comparar o pivô `ACCOUNT` com a soma do pivô `CAMPAIGN` no mesmo período. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-linkedin-ads.texto#diagnostico), sem compromisso de contrato.

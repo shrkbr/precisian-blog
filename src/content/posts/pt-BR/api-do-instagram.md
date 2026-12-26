@@ -144,4 +144,4 @@ Quando a Precisian não é a resposta: se o Instagram é o único canal e a perg
 
 **Business Discovery e busca por hashtag**, que seguem outro limite de chamada.
 
-Se a sua planilha soma o alcance de cada dia, o primeiro passo é pedir o mesmo mês com `total_value` e medir a distância entre os dois números. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-instagram.texto#diagnostico), sem compromisso de contrato.
+Se a sua planilha soma o alcance de cada dia, o primeiro passo é pedir o mesmo mês com `total_value` e medir a distância entre os dois números. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-instagram.texto#diagnostico), sem compromisso de contrato.

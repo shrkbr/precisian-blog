@@ -117,4 +117,4 @@ Três números foram deixados de fora de propósito. Uma redução de retorno mu
 
 Esse é um dos problemas de dado do e-commerce; os outros, com os números públicos do setor, estão no [panorama de dados no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
 
-Se as suas plataformas declaram mais receita do que o ERP fechou, o primeiro passo é parar de somá-las. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.roas-soma-maior-que-faturamento.texto#diagnostico), sem compromisso de contrato.
+Se as suas plataformas declaram mais receita do que o ERP fechou, o primeiro passo é parar de somá-las. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.roas-soma-maior-que-faturamento.texto#diagnostico), sem compromisso de contrato.

@@ -151,4 +151,4 @@ O roteiro de conferência é o mesmo, e mudam os nomes dos campos. Temos textos 
 
 A Precisian coloca o pedido da loja e o do ERP no mesmo lake, isolado por cliente, e aplica as regras de canal, data e cancelamento escritas com o time do cliente. Olist, Omie e Bling não têm conector pronto: conectamos qualquer fonte com API aberta, depois de uma validação técnica. A página [integração VTEX e ERP](https://precisian.io/integracao-vtex-erp) mostra o que dá para responder quando os dois se encontram.
 
-O valor que ficar sem grupo depois do cruzamento é o melhor assunto para uma primeira conversa. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.o-que-o-erp-devolve-de-dado-de-venda.texto#diagnostico), sem compromisso de contrato.
+O valor que ficar sem grupo depois do cruzamento é o melhor assunto para uma primeira conversa. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.o-que-o-erp-devolve-de-dado-de-venda.texto#diagnostico), sem compromisso de contrato.

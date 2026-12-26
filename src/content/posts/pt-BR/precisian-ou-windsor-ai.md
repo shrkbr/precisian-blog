@@ -107,4 +107,4 @@ Não testei o Windsor.ai em uso; tudo o que está aqui sobre ele vem do site, da
 
 ---
 
-Se o Claude ligado ao seu conector já devolve uma receita que não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-windsor-ai.texto#diagnostico), sem compromisso de contrato.
+Se o Claude ligado ao seu conector já devolve uma receita que não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-windsor-ai.texto#diagnostico), sem compromisso de contrato.

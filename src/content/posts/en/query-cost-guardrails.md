@@ -96,7 +96,7 @@ A cap stops a runaway query. It does not make the agent ask a better one.
 
 An agent that scans a whole fact table because it cannot tell which column carries net revenue is not a budget problem; it is a modeling problem wearing a budget costume. Capping it converts an expensive wrong answer into a failed query, which is progress, but the question still has no cheap path to an answer.
 
-That is where the two problems meet. Definitions written once, in a place the agent queries before it plans, shrink the search space that produces the expensive query in the first place. That is what a [semantic layer](https://precisian.io/blog/en/posts/what-goes-into-a-semantic-layer/) does, and why cost and correctness tend to get fixed by the same work. At Precisian that layer sits over a per-client isolated lake, reached through an open API and an MCP server ([precisian.io](https://precisian.io/en)).
+That is where the two problems meet. Definitions written once, in a place the agent queries before it plans, shrink the search space that produces the expensive query in the first place. That is what a [semantic layer](https://precisian.io/blog/en/posts/what-goes-into-a-semantic-layer/) does, and why cost and correctness tend to get fixed by the same work. At Precisian that layer sits over a per-client isolated lake, reached through an open API and an MCP server ([precisian.io](https://precisian.io/)).
 
 ## What does this article not cover?
 

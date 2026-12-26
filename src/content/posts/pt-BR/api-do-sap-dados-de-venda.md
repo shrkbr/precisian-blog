@@ -137,4 +137,4 @@ Não ensina a criar o arranjo de comunicação passo a passo, que muda por vers�
 
 ---
 
-Se o total de "venda do SAP" que chega ao marketing fica acima do fechamento, conte quantos pedidos do mês ainda estão com `OverallOrdReltdBillgStatus` em aberto e quantas notas G2 a soma ignorou. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-sap-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
+Se o total de "venda do SAP" que chega ao marketing fica acima do fechamento, conte quantos pedidos do mês ainda estão com `OverallOrdReltdBillgStatus` em aberto e quantas notas G2 a soma ignorou. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-sap-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

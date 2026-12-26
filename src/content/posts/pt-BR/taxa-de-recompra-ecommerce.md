@@ -106,4 +106,4 @@ Recompra só se mede com histórico, e é aí que a Precisian entra. Plataforma 
 
 **Não traz taxa de recompra média do e-commerce brasileiro**, porque não encontramos nenhuma com janela e metodologia publicadas. **Não cobre modelos preditivos de recompra** nem LTV probabilístico. **Não trata de marketplace como canal próprio**, em que a recompra é do marketplace, não da loja.
 
-Se o CAC da sua operação subiu e ninguém sabe dizer se a recompra ainda o cobre, escreva a janela, a chave de cliente e a regra de cancelamento antes de qualquer conta, e meça com elas a recompra da última safra. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.taxa-de-recompra-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se o CAC da sua operação subiu e ninguém sabe dizer se a recompra ainda o cobre, escreva a janela, a chave de cliente e a regra de cancelamento antes de qualquer conta, e meça com elas a recompra da última safra. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.taxa-de-recompra-ecommerce.texto#diagnostico), sem compromisso de contrato.

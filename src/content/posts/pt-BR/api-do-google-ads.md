@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se você só compra Google Ads, vende só
 
 A mesma leitura para o Pinterest, em que o gasto vem na moeda da conta, está em [API do Pinterest](https://precisian.io/blog/pt-BR/posts/api-do-pinterest-ads/).
 
-Se a receita que a API atribui ao Google Ads não fecha com o pedido faturado, o primeiro passo é medir a distância entre `conversions_value_by_conversion_date` e o ERP no mesmo mês, no mesmo fuso. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-google-ads.texto#diagnostico), sem compromisso de contrato.
+Se a receita que a API atribui ao Google Ads não fecha com o pedido faturado, o primeiro passo é medir a distância entre `conversions_value_by_conversion_date` e o ERP no mesmo mês, no mesmo fuso. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-google-ads.texto#diagnostico), sem compromisso de contrato.

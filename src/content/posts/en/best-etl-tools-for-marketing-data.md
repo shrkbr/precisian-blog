@@ -129,4 +129,4 @@ I didn't test any of these tools in a live account; everything comes from what e
 
 ---
 
-If your ETL tool delivers every row on schedule and nobody can still say how much a campaign sold, the first step is measuring the gap between what the ad platforms report and what your books show. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.best-etl-tools-for-marketing-data.texto#diagnostico), with no contract commitment.
+If your ETL tool delivers every row on schedule and nobody can still say how much a campaign sold, the first step is measuring the gap between what the ad platforms report and what your books show. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.best-etl-tools-for-marketing-data.texto#diagnostico), with no contract commitment.

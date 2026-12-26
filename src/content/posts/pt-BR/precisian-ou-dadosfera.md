@@ -101,4 +101,4 @@ Não testei a Dadosfera em uso. Tudo o que está aqui sobre ela vem do site, da 
 
 ---
 
-Se a IA da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir essa distância e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-dadosfera.texto#diagnostico), sem compromisso de contrato.
+Se a IA da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir essa distância e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-dadosfera.texto#diagnostico), sem compromisso de contrato.

@@ -105,4 +105,4 @@ Não avalia a qualidade dos modelos de atribuição da Solomon nem a precisão d
 
 ---
 
-Se a receita que a sua IA devolve não bate com a do ERP, o primeiro passo é medir a distância entre as duas e descobrir que definição cada uma usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-solomon.texto#diagnostico), sem compromisso de contrato.
+Se a receita que a sua IA devolve não bate com a do ERP, o primeiro passo é medir a distância entre as duas e descobrir que definição cada uma usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-solomon.texto#diagnostico), sem compromisso de contrato.

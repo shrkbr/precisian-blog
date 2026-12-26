@@ -137,4 +137,4 @@ No cruzamento entre o pagamento e o pedido. VTEX e Magento têm conector pronto 
 
 **Assinaturas.** Os tópicos `subscription_authorized_payment` e `subscription_preapproval` têm regras próprias. A cobrança e o estorno vistos pelo lado do Stripe estão em [a API do Stripe](https://precisian.io/blog/pt-BR/posts/api-do-stripe/), e a venda de infoproduto com garantia em [a API da Hotmart](https://precisian.io/blog/pt-BR/posts/api-da-hotmart/).
 
-Rode a busca do mesmo mês duas vezes, uma com `range=date_approved` e outra com `range=money_release_date`, e anote a distância entre as duas somas de `net_received_amount`. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-mercado-pago.texto#diagnostico), sem compromisso de contrato.
+Rode a busca do mesmo mês duas vezes, uma com `range=date_approved` e outra com `range=money_release_date`, e anote a distância entre as duas somas de `net_received_amount`. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-mercado-pago.texto#diagnostico), sem compromisso de contrato.

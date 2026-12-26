@@ -132,4 +132,4 @@ Não testei nenhuma das dez em conta real; uma célula "não declarado" pode vir
 
 Os problemas de dado que qualquer uma delas precisa resolver, com os números públicos do setor, estão no [panorama de dados no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
 
-Se a plataforma que você usa hoje mostra um faturamento e o ERP mostra outro, o primeiro passo é medir essa distância antes de pôr uma IA para ler o número. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.plataformas-de-dados-para-ecommerce-brasil.texto#diagnostico), sem compromisso de contrato.
+Se a plataforma que você usa hoje mostra um faturamento e o ERP mostra outro, o primeiro passo é medir essa distância antes de pôr uma IA para ler o número. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.plataformas-de-dados-para-ecommerce-brasil.texto#diagnostico), sem compromisso de contrato.

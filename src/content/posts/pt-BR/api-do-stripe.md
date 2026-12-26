@@ -132,4 +132,4 @@ O MRR do financeiro e o do Billing podem ser números diferentes; o problema é 
 
 **A Queries API.** O SQL livre sobre os dados da conta é um terceiro produto de dados; a página da Stripe diz que ele não tem cobrança até 23/02/2027 e que a cobrança por uso começa em 24/02/2027 ([Queries API](https://docs.stripe.com/data/api/queries)).
 
-Se o relatório do mês soma charges, refaça a mesma soma pelas balance transactions do período e anote quanto da diferença vem de `refund` e quanto de contestação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-stripe.texto#diagnostico), sem compromisso de contrato.
+Se o relatório do mês soma charges, refaça a mesma soma pelas balance transactions do período e anote quanto da diferença vem de `refund` e quanto de contestação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-stripe.texto#diagnostico), sem compromisso de contrato.

@@ -90,7 +90,7 @@ Per-client isolation puts each tenant in its own environment. It costs more to o
 
 Neither is universally right. What decides is what a breach would cost you, and whether your clients are competitors with each other. For a platform where agencies and brands would rather not share infrastructure with rivals, the second model is not paranoia; it is the product.
 
-This is the shape [Precisian](https://precisian.io/en) uses, and the reason it shows up in this article at all: an isolated lake per client, with a semantic layer over it, reached through an open API and an MCP server. The isolation is architectural rather than predicate-based, which is a different set of tradeoffs.
+This is the shape [Precisian](https://precisian.io/) uses, and the reason it shows up in this article at all: an isolated lake per client, with a semantic layer over it, reached through an open API and an MCP server. The isolation is architectural rather than predicate-based, which is a different set of tradeoffs.
 
 ## How do you test isolation instead of assuming it?
 

@@ -147,4 +147,4 @@ I didn't test any of the 14 in a live account; everything comes from what each v
 
 ---
 
-If your CDP fires on time and nobody can say how much a campaign sold, start by measuring the gap between what the ad platforms report and what your books show. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.best-cdp-for-ecommerce.texto#diagnostico), with no contract commitment.
+If your CDP fires on time and nobody can say how much a campaign sold, start by measuring the gap between what the ad platforms report and what your books show. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.best-cdp-for-ecommerce.texto#diagnostico), with no contract commitment.

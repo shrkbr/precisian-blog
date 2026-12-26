@@ -114,4 +114,4 @@ Na Precisian, o lead do CRM (RD Station), os cliques e o gasto do Google Ads e d
 
 Não traz o passo a passo de tela do Google Ads nem do Gerenciador de Eventos, que muda com frequência; as páginas oficiais citadas são a referência. Não cobre TikTok nem LinkedIn. E não traz a distribuição de dias entre clique e matrícula no setor, porque nenhuma fonte primária a publica; ela existe no histórico de cada instituição.
 
-Para uma campanha de captação que otimiza envio de formulário, a medida que define o projeto é quantos dias separam o clique da matrícula paga nas matrículas do último ciclo. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.conversao-offline-de-matricula.texto#diagnostico), sem compromisso de contrato.
+Para uma campanha de captação que otimiza envio de formulário, a medida que define o projeto é quantos dias separam o clique da matrícula paga nas matrículas do último ciclo. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.conversao-offline-de-matricula.texto#diagnostico), sem compromisso de contrato.

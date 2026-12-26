@@ -39,10 +39,10 @@ const DEST: Record<CtaLang, Record<CtaName, CtaButton[]>> = {
   'pt-BR': {
     regua: REGUA_LIVE
       ? [{ key: 'regua', label: 'Medir a divergência', href: 'https://precisian.io/regua' }]
-      : [{ key: 'diagnostico', label: 'Contar meu caso', href: 'https://precisian.io/#diagnostico' }],
+      : [{ key: 'diagnostico', label: 'Contar meu caso', href: 'https://precisian.io/contato#diagnostico' }],
     // Sem botão de preço desde 26/12/2026. O formulário do
-    // site fica na âncora #diagnostico de /precos (a home não tem essa âncora).
-    ficha: [{ key: 'ficha', label: 'Pedir a ficha técnica', href: 'https://precisian.io/precos#diagnostico' }],
+    // site fica na âncora #diagnostico de /contato (a home não tem essa âncora).
+    ficha: [{ key: 'ficha', label: 'Pedir a ficha técnica', href: 'https://precisian.io/contato#diagnostico' }],
     demo: [{ key: 'demo', label: 'Abrir a demonstração', href: 'https://precisian.io/demonstracao' }],
     newsletter: [{ key: 'newsletter', label: 'Receber a newsletter', href: 'https://precisian.io/newsletter' }],
     conversa: [{ key: 'agenda', label: 'Abrir a agenda', href: AGENDA, external: true }],
@@ -51,7 +51,7 @@ const DEST: Record<CtaLang, Record<CtaName, CtaButton[]>> = {
     regua: REGUA_LIVE
       ? [{ key: 'regua', label: 'Measure the gap', href: 'https://precisian.io/en/divergence-check' }]
       : [{ key: 'demo', label: 'Open the live demo', href: 'https://precisian.io/en/demo' }],
-    ficha: [{ key: 'ficha', label: 'Request the spec sheet', href: 'https://precisian.io/en/pricing#diagnostico' }],
+    ficha: [{ key: 'ficha', label: 'Request the spec sheet', href: 'https://precisian.io/en/contact#diagnostico' }],
     demo: [{ key: 'demo', label: 'Open the live demo', href: 'https://precisian.io/en/demo' }],
     newsletter: [{ key: 'newsletter', label: 'Get the newsletter', href: 'https://precisian.io/en/newsletter' }],
     conversa: [{ key: 'agenda', label: 'Open the calendar', href: AGENDA, external: true }],

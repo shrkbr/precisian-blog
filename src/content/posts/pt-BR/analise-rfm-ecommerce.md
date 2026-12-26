@@ -122,4 +122,4 @@ Não traz percentual médio de clientes de compra única no e-commerce brasileir
 
 Não descreve a fórmula interna do grupo RFM da Shopify, que a documentação da API não publica. E não trata de modelos preditivos de valor do cliente, como o Pareto/NBD do próprio estudo da CDNOW, que dependem de uma base de pedidos limpa, que é o assunto deste texto.
 
-Se a sua segmentação RFM muda de uma rodada para a outra sem que ninguém tenha comprado nada, o primeiro passo é contar quantos e-mails distintos existem para cada documento na sua base de pedidos. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.analise-rfm-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se a sua segmentação RFM muda de uma rodada para a outra sem que ninguém tenha comprado nada, o primeiro passo é contar quantos e-mails distintos existem para cada documento na sua base de pedidos. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.analise-rfm-ecommerce.texto#diagnostico), sem compromisso de contrato.

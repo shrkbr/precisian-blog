@@ -99,4 +99,4 @@ It doesn't compare connector quality source by source; that depends on your acco
 
 ---
 
-If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap between the two and finding out which definition each one used. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.supermetrics-alternatives-ai-data.texto#diagnostico), with no contract commitment.
+If your agent already returns a revenue figure that doesn't match your books, the first step is measuring the gap between the two and finding out which definition each one used. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.supermetrics-alternatives-ai-data.texto#diagnostico), with no contract commitment.

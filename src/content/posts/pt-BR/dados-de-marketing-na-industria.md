@@ -134,4 +134,4 @@ Na Precisian, leads do RD Station, mídia de Google Ads, Meta e LinkedIn e pedid
 
 **Tamanho do e-commerce B2B no Brasil.** Não há número primário com metodologia declarada; o que existe é o dado de canal da Cetic.br.
 
-Se a sua indústria avalia a mídia pelo faturamento ao distribuidor, o primeiro passo é pôr o sell-in e o sell-out da mesma região e do mesmo trimestre lado a lado e ver quanto da diferença é estoque. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-na-industria.texto#diagnostico), sem compromisso de contrato.
+Se a sua indústria avalia a mídia pelo faturamento ao distribuidor, o primeiro passo é pôr o sell-in e o sell-out da mesma região e do mesmo trimestre lado a lado e ver quanto da diferença é estoque. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.dados-de-marketing-na-industria.texto#diagnostico), sem compromisso de contrato.

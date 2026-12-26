@@ -115,4 +115,4 @@ Não cobre o modo de consentimento, que muda o que as tags podem gravar mesmo co
 
 Não confirma a regra de mesclagem dentro do contêiner do GTM, porque o Google só a documenta na biblioteca `data-layer-helper`.
 
-Se o seu GA4 fecha o mês com receita diferente do ERP, comece cruzando os `transaction_id` de um único dia com os pedidos aprovados. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.o-que-e-data-layer.texto#diagnostico), sem compromisso de contrato.
+Se o seu GA4 fecha o mês com receita diferente do ERP, comece cruzando os `transaction_id` de um único dia com os pedidos aprovados. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.o-que-e-data-layer.texto#diagnostico), sem compromisso de contrato.

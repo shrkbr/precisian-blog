@@ -109,4 +109,4 @@ Não cobre infraestrutura de site, que é outra disciplina, e não cobre estrat�
 
 Deixei de fora um limite muito citado de linhas em explorações do GA4, porque não o encontrei em documentação do Google — apenas em material secundário. Deixei de fora o conteúdo da cartilha de Black Friday da VTEX, que fica atrás de login e não pude verificar. E deixei de fora limites de outras APIs da VTEX além do Catalog, porque só esse tem número publicado, e extrapolar de um endpoint para os outros seria invenção.
 
-Se a sua operação triplica em novembro, a verificação de maior retorno é comparar o volume diário de eventos com o teto do export. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.black-friday-o-que-quebra-no-dado.texto#diagnostico), sem compromisso de contrato.
+Se a sua operação triplica em novembro, a verificação de maior retorno é comparar o volume diário de eventos com o teto do export. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.black-friday-o-que-quebra-no-dado.texto#diagnostico), sem compromisso de contrato.

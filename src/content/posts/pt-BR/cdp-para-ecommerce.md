@@ -153,4 +153,4 @@ Não testei nenhuma das 14 plataformas em conta real; tudo vem do que cada forne
 
 ---
 
-Se o seu CDP dispara bem e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.cdp-para-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se o seu CDP dispara bem e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.cdp-para-ecommerce.texto#diagnostico), sem compromisso de contrato.

@@ -124,4 +124,4 @@ Não compara Stitch, Hevo, Matillion nem a biblioteca dlt. Não traz a tarifa po
 
 ---
 
-Se a sua dúvida é quanto custa ter VTEX, Mercado Livre e mídia modelados sem montar um time para isso, o primeiro passo é listar quais conectores você precisaria manter. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.fivetran-airbyte-ou-servico-gerenciado.texto#diagnostico), sem compromisso de contrato.
+Se a sua dúvida é quanto custa ter VTEX, Mercado Livre e mídia modelados sem montar um time para isso, o primeiro passo é listar quais conectores você precisaria manter. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.fivetran-airbyte-ou-servico-gerenciado.texto#diagnostico), sem compromisso de contrato.

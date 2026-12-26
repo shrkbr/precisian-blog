@@ -108,4 +108,4 @@ Não traz preço de CDP empacotado nem composable: nem a [Twilio](https://www.tw
 
 ---
 
-Se a pergunta na sua operação é "quanto essa campanha vendeu de verdade", e não "para quem eu mando a próxima mensagem", o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.cdp-ou-data-lake.texto#diagnostico), sem compromisso de contrato.
+Se a pergunta na sua operação é "quanto essa campanha vendeu de verdade", e não "para quem eu mando a próxima mensagem", o primeiro passo é medir a distância entre o que as plataformas declaram e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.cdp-ou-data-lake.texto#diagnostico), sem compromisso de contrato.
