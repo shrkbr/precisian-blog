@@ -126,4 +126,4 @@ Não descreve a computação confidencial que o Google anunciou para o gateway *
 
 Não cobre o passo a passo de cada CDN além do resumo acima. O guia oficial tem as telas e o código de cada uma.
 
-Se o GA4 e o ERP divergem na sua operação, o primeiro passo é contar pedidos dos dois lados, dia a dia, antes e depois de mudar a rota da tag. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.google-tag-gateway.texto#diagnostico), sem compromisso de contrato.
+Se o GA4 e o ERP divergem na sua operação, o primeiro passo é contar pedidos dos dois lados, dia a dia, antes e depois de mudar a rota da tag. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.google-tag-gateway.texto#diagnostico), sem compromisso de contrato.

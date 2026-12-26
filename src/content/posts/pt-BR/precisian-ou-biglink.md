@@ -117,4 +117,4 @@ Não testei o Agente Biglink IA nem a qualidade das respostas dele, nem o detect
 
 ---
 
-Se a IA que a sua empresa já usa devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biglink.texto#diagnostico), sem compromisso de contrato.
+Se a IA que a sua empresa já usa devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-biglink.texto#diagnostico), sem compromisso de contrato.

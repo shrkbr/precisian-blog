@@ -132,4 +132,4 @@ Não temos esse número: as páginas do Banco Central e dos provedores citadas a
 
 Aí o Pix volta a dar três totais, mesmo com a tag certa. A Precisian junta o pedido da loja e o evento do GA4 em um lake isolado por cliente e escreve com o time do cliente a regra do que conta como venda: gerado, pago ou faturado. O número sai igual por MCP, por API ou no BI da empresa. A página [GA4, loja e ERP não batem](https://precisian.io/numeros-que-batem) mostra a conta por causa.
 
-As três compras de teste dizem se o seu Pix some, sobra ou faz as duas coisas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.pix-quebra-o-purchase-do-ga4.texto#diagnostico), sem compromisso de contrato.
+As três compras de teste dizem se o seu Pix some, sobra ou faz as duas coisas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.pix-quebra-o-purchase-do-ga4.texto#diagnostico), sem compromisso de contrato.

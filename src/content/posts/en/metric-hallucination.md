@@ -80,7 +80,7 @@ Three checks, in order of effort. None requires new tooling, and all three produ
 
 **Give the same question to the agent and to someone who knows the business, without either seeing the other's answer.** The distance between them is the size of what is implicit.
 
-We spent six months trying to plug an agent into unmodeled data before accepting this diagnosis. The agent pulled from anywhere, because there was no indicator mapping and no data audit, so it did not know where to pull from. The conclusion we reached was that the problem was never AI. It was data. The fix is to write the definitions somewhere versioned and auditable, and have the agent read from there. That is what [Precisian](https://precisian.io/en) delivers: a versioned semantic layer over a per-client isolated data lake, reachable through an open API and an MCP server, so consumption happens inside the AI your team already uses.
+We spent six months trying to plug an agent into unmodeled data before accepting this diagnosis. The agent pulled from anywhere, because there was no indicator mapping and no data audit, so it did not know where to pull from. The conclusion we reached was that the problem was never AI. It was data. The fix is to write the definitions somewhere versioned and auditable, and have the agent read from there. That is what [Precisian](https://precisian.io/) delivers: a versioned semantic layer over a per-client isolated data lake, reachable through an open API and an MCP server, so consumption happens inside the AI your team already uses.
 
 ## What does this article not cover?
 

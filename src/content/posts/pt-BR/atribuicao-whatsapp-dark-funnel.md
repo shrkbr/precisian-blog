@@ -113,4 +113,4 @@ Três afirmações técnicas muito repetidas também ficaram de fora por não te
 
 A primeira é a mais importante, porque é a premissa de qualquer arquitetura de captura, e é testável em uma hora, com um anúncio barato e três mensagens seguidas. Vale mais fazer o teste do que copiar a afirmação.
 
-Se a sua operação vende por WhatsApp e não consegue dizer qual anúncio gerou a venda, o primeiro passo é verificar se alguém está guardando o `ctwa_clid`. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.atribuicao-whatsapp-dark-funnel.texto#diagnostico), sem compromisso de contrato.
+Se a sua operação vende por WhatsApp e não consegue dizer qual anúncio gerou a venda, o primeiro passo é verificar se alguém está guardando o `ctwa_clid`. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.atribuicao-whatsapp-dark-funnel.texto#diagnostico), sem compromisso de contrato.

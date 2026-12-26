@@ -127,4 +127,4 @@ It does not evaluate Stitch, Hevo, Matillion, Portable or the dlt library. Fivet
 
 ---
 
-If the real question is what it costs to have your store, marketplace and ad data modeled without hiring a team for it, start by listing which connectors you would have to maintain yourself. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/pricing?origem=blog.fivetran-alternatives-ecommerce.texto#diagnostico), with no contract commitment.
+If the real question is what it costs to have your store, marketplace and ad data modeled without hiring a team for it, start by listing which connectors you would have to maintain yourself. To see what Precisian would include in your case, [talk to the Precisian team](https://precisian.io/en/contact?origem=blog.fivetran-alternatives-ecommerce.texto#diagnostico), with no contract commitment.

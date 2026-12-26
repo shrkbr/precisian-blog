@@ -138,4 +138,4 @@ Não testei nenhuma das 11 em conta real; tudo vem do que cada fornecedor public
 
 ---
 
-Se a sua ferramenta de ETL entrega a linha todo dia e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que a mídia declara e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-etl-para-dados-de-marketing.texto#diagnostico), sem compromisso de contrato.
+Se a sua ferramenta de ETL entrega a linha todo dia e mesmo assim ninguém sabe dizer quanto a campanha vendeu, o primeiro passo é medir a distância entre o que a mídia declara e o que o ERP faturou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.ferramentas-de-etl-para-dados-de-marketing.texto#diagnostico), sem compromisso de contrato.

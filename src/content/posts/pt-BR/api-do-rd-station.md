@@ -130,4 +130,4 @@ Não detalha os servidores MCP da RD Station, tratados no post próprio. Não co
 
 Quando a venda fecha no Pipedrive e não no RD Station CRM, o caminho é a [API do Pipedrive](https://precisian.io/blog/pt-BR/posts/api-do-pipedrive/).
 
-Se o relatório de leads do marketing e o de oportunidades do comercial nunca fecham na mesma conta, comece medindo quantos leads do mês têm origem gravada e quantos deles aparecem como negociação no CRM. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-rd-station.texto#diagnostico), sem compromisso de contrato.
+Se o relatório de leads do marketing e o de oportunidades do comercial nunca fecham na mesma conta, comece medindo quantos leads do mês têm origem gravada e quantos deles aparecem como negociação no CRM. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-rd-station.texto#diagnostico), sem compromisso de contrato.

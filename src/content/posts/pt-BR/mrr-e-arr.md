@@ -116,4 +116,4 @@ Quando o MRR vem pronto do Stripe, a definição é a dele; o que o servidor MCP
 
 O que a API de pagamentos do Stripe devolve, e por que o MRR não sai dela, está em [API do Stripe](https://precisian.io/blog/pt-BR/posts/api-do-stripe/).
 
-Se o MRR do billing e o da planilha do board não batem, o primeiro passo é escrever as cinco decisões acima e recalcular os dois com elas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.mrr-e-arr.texto#diagnostico), sem compromisso de contrato.
+Se o MRR do billing e o da planilha do board não batem, o primeiro passo é escrever as cinco decisões acima e recalcular os dois com elas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.mrr-e-arr.texto#diagnostico), sem compromisso de contrato.

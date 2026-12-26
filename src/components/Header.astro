@@ -14,10 +14,10 @@ const t = useTranslations(lang)
 
 // Links do site institucional. O blog e servido em precisian.io/blog, entao
 // sao caminhos absolutos same-origin (nao URL completa). As rotas por idioma
-// vem do site v3 e sao as unicas publicadas: pt-BR na raiz, en sob /en.
+// vem do site v3 e sao as unicas publicadas: en na raiz (/), pt-BR em /pt.
 const site = lang === 'en'
-  ? { home: '/en', demo: '/en/demo' }
-  : { home: '/', demo: '/demonstracao' }
+  ? { home: '/', demo: '/en/demo' }
+  : { home: '/pt', demo: '/demonstracao' }
 
 const blogHome = `/blog/${lang}/`
 const linkClass = 'text-fg-muted hover:text-fg transition-colors'

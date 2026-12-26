@@ -140,4 +140,4 @@ Não afirma que "Pendente" e "Em análise" são o mesmo estado. Os dois termos a
 
 E não traz data de atualização das páginas citadas. Nenhuma delas expõe data visível de publicação. Tudo aqui está datado por **quando eu li**, em setembro de 2026, que é a única afirmação honesta possível sobre a atualidade dessas fontes.
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.produto-nao-aparece-google-shopping.texto#diagnostico), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.produto-nao-aparece-google-shopping.texto#diagnostico), sem compromisso de contrato.

@@ -111,4 +111,4 @@ Não testei a Triple Whale numa conta real nem medi a precisão do pixel dela. N
 
 ---
 
-Se o número que a sua IA devolve sobre receita não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada fonte usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-triple-whale.texto#diagnostico), sem compromisso de contrato.
+Se o número que a sua IA devolve sobre receita não bate com o ERP, o primeiro passo é conferir o dado na origem e descobrir qual definição cada fonte usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-triple-whale.texto#diagnostico), sem compromisso de contrato.

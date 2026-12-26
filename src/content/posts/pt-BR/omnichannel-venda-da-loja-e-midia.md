@@ -106,4 +106,4 @@ Não traz percentual de ship from store, de retirada em loja nem de venda influe
 
 A loja física aparece também no post sobre [ruptura de estoque e mídia](https://precisian.io/blog/pt-BR/posts/ruptura-de-estoque-e-midia/), quando o mesmo saldo atende site e loja, e o panorama do segmento está em [dados de marketing no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
 
-Se a campanha online é cortada por ROAS baixo enquanto as lojas vendem, a primeira medida é quantas vendas do caixa têm cliente identificado. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.omnichannel-venda-da-loja-e-midia.texto#diagnostico), sem compromisso de contrato.
+Se a campanha online é cortada por ROAS baixo enquanto as lojas vendem, a primeira medida é quantas vendas do caixa têm cliente identificado. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.omnichannel-venda-da-loja-e-midia.texto#diagnostico), sem compromisso de contrato.

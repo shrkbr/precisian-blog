@@ -105,4 +105,4 @@ Quando o MQL mora no RD Station Marketing e o SQL no CRM, o que cada API devolve
 
 Quando o funil mora no HubSpot, o que a API entrega de negócio e estágio está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/).
 
-Se a reunião de pipeline da sua empresa discute qualidade de lead sem saber quando a regra de MQL mudou pela última vez, o primeiro passo é escrever a regra atual com data e versão. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.mql-e-sql.texto#diagnostico), sem compromisso de contrato.
+Se a reunião de pipeline da sua empresa discute qualidade de lead sem saber quando a regra de MQL mudou pela última vez, o primeiro passo é escrever a regra atual com data e versão. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.mql-e-sql.texto#diagnostico), sem compromisso de contrato.

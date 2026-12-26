@@ -185,4 +185,4 @@ Quando a Precisian não é a resposta: se a loja vende só na Shopify, o time l�
 
 **Não cobre outras APIs da Shopify**, como a Storefront API. Este texto trata só da Admin API GraphQL.
 
-Se a receita da Shopify não bate entre o BI e o financeiro, o primeiro passo é comparar, no mesmo mês, `totalPriceSet` e `currentTotalPriceSet` dos pedidos pagos e ver quanto da distância é devolução. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-da-shopify-dados-de-pedido.texto#diagnostico), sem compromisso de contrato.
+Se a receita da Shopify não bate entre o BI e o financeiro, o primeiro passo é comparar, no mesmo mês, `totalPriceSet` e `currentTotalPriceSet` dos pedidos pagos e ver quanto da distância é devolução. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-da-shopify-dados-de-pedido.texto#diagnostico), sem compromisso de contrato.

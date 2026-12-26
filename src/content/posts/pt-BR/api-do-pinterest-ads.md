@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se o Pinterest pesa pouco na verba e ning
 
 **A API de Conversões em detalhe.** O envio de evento tem regras próprias de token, formato e deduplicação, que aqui aparecem só no que afetam o relatório.
 
-Se o custo do Pinterest na sua planilha parece fora de escala, o primeiro passo é conferir a moeda da conta de anúncios antes de qualquer cotação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-pinterest-ads.texto#diagnostico), sem compromisso de contrato.
+Se o custo do Pinterest na sua planilha parece fora de escala, o primeiro passo é conferir a moeda da conta de anúncios antes de qualquer cotação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-pinterest-ads.texto#diagnostico), sem compromisso de contrato.

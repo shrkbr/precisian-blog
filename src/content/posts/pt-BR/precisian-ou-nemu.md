@@ -117,4 +117,4 @@ Não avalia a precisão do pixel nem dos modelos de atribuição da Nemu; não t
 
 ---
 
-Se o ROAS que a sua IA devolve não fecha com a receita do ERP, o primeiro passo é medir a distância entre os dois e descobrir que definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-nemu.texto#diagnostico), sem compromisso de contrato.
+Se o ROAS que a sua IA devolve não fecha com a receita do ERP, o primeiro passo é medir a distância entre os dois e descobrir que definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-nemu.texto#diagnostico), sem compromisso de contrato.

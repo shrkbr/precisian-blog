@@ -131,4 +131,4 @@ O Pipedrive não está entre os conectores nativos da Precisian: entra no lake c
 
 Ficam de fora a escrita pela API (criar e editar negócios), os leads, as atividades e os e-mails do Pipedrive. O mesmo recorte para outro CRM está em [API do HubSpot](https://precisian.io/blog/pt-BR/posts/api-do-hubspot/), e o lado do lead que nasce no marketing está em [API do RD Station](https://precisian.io/blog/pt-BR/posts/api-do-rd-station/).
 
-Separe, no último trimestre fechado, quantos negócios ganhos têm nota emitida no mesmo mês e quanto o `value` deles difere do valor faturado. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-pipedrive.texto#diagnostico), sem compromisso de contrato.
+Separe, no último trimestre fechado, quantos negócios ganhos têm nota emitida no mesmo mês e quanto o `value` deles difere do valor faturado. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-pipedrive.texto#diagnostico), sem compromisso de contrato.

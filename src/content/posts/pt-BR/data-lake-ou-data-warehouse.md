@@ -112,4 +112,4 @@ E a tabela de perguntas reflete o padrão de uso mais comum de cada arquitetura.
 
 ---
 
-Se a receita de setembro tem um número diferente em cada relatório da empresa, a arquitetura não é o primeiro suspeito. O primeiro passo é medir quantas definições de receita existem hoje e em quais sistemas cada uma vive. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.data-lake-ou-data-warehouse.texto#diagnostico), sem compromisso de contrato.
+Se a receita de setembro tem um número diferente em cada relatório da empresa, a arquitetura não é o primeiro suspeito. O primeiro passo é medir quantas definições de receita existem hoje e em quais sistemas cada uma vive. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.data-lake-ou-data-warehouse.texto#diagnostico), sem compromisso de contrato.

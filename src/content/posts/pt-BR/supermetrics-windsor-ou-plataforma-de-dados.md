@@ -97,4 +97,4 @@ Não compara qualidade de conector fonte a fonte; isso depende das suas contas e
 
 ---
 
-Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.texto#diagnostico), sem compromisso de contrato.
+Se o agente da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.supermetrics-windsor-ou-plataforma-de-dados.texto#diagnostico), sem compromisso de contrato.

@@ -110,4 +110,4 @@ Não testei nenhuma das duas plataformas lado a lado com o mesmo dado. Para o pa
 
 ---
 
-Se o número que a sua IA devolve para "receita do mês" não bate com o ERP, o primeiro passo é medir essa diferença e descobrir qual definição cada fonte usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-roqt.texto#diagnostico), sem compromisso de contrato.
+Se o número que a sua IA devolve para "receita do mês" não bate com o ERP, o primeiro passo é medir essa diferença e descobrir qual definição cada fonte usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-roqt.texto#diagnostico), sem compromisso de contrato.

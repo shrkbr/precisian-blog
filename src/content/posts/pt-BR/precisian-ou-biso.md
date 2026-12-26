@@ -91,4 +91,4 @@ Não testei a plataforma da Biso nem o Agente Biso; tudo o que está aqui sobre 
 
 ---
 
-Se a sua IA já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-biso.texto#diagnostico), sem compromisso de contrato.
+Se a sua IA já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-biso.texto#diagnostico), sem compromisso de contrato.

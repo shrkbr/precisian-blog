@@ -99,4 +99,4 @@ Não testei a Porter em uso; tudo o que está aqui sobre ela vem do site, das p�
 
 ---
 
-Se o Claude ligado ao seu conector devolve uma receita diferente a cada pessoa que pergunta, o primeiro passo é conferir o dado na origem e escrever qual definição o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-porter-metrics.texto#diagnostico), sem compromisso de contrato.
+Se o Claude ligado ao seu conector devolve uma receita diferente a cada pessoa que pergunta, o primeiro passo é conferir o dado na origem e escrever qual definição o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-porter-metrics.texto#diagnostico), sem compromisso de contrato.

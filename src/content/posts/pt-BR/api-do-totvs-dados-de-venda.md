@@ -141,4 +141,4 @@ Para a indústria que vende por distribuidor, o pedido do ERP é sell-in, e a di
 
 No SAP, pedido e faturamento saem por APIs e cenários de comunicação diferentes, como mostra [API do SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
 
-Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-totvs-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
+Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-totvs-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

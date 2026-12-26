@@ -104,4 +104,4 @@ Onde a Precisian entra: ela é uma plataforma de dados gerenciados. Conecta Goog
 
 Não trata de marketplace como estratégia de canal, de logística como operação nem de comparação entre plataformas de loja. Não traz cifra de caso de cliente. E os números de mercado acima são de 2024 a 2026; a série será revisada quando sair nova edição das fontes.
 
-Se a sua operação fecha o mês com um número de receita por área, comece escrevendo qual deles governa a verba de mídia. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-no-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se a sua operação fecha o mês com um número de receita por área, comece escrevendo qual deles governa a verba de mídia. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.dados-de-marketing-no-ecommerce.texto#diagnostico), sem compromisso de contrato.

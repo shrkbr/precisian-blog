@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se o TikTok é seu único canal pago e o 
 
 **TikTok Shop e GMV Max.** O `TT_SHOP` está marcado como *to-be-deprecated* e tem regras próprias.
 
-Se o ROAS que a sua extração calcula para o TikTok não bate com a receita da loja, o primeiro passo é separar `cta_conversion` de `vta_conversion` no mesmo mês e ver quanto do número é compra sem clique. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-tiktok-ads.texto#diagnostico), sem compromisso de contrato.
+Se o ROAS que a sua extração calcula para o TikTok não bate com a receita da loja, o primeiro passo é separar `cta_conversion` de `vta_conversion` no mesmo mês e ver quanto do número é compra sem clique. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-tiktok-ads.texto#diagnostico), sem compromisso de contrato.

@@ -111,4 +111,4 @@ Não testei a taxa de correspondência do SMKTY nem a do Pixel; os 85% a 95% sã
 
 ---
 
-Se o Meta, o Google e o ERP da sua loja contam vendas diferentes para o mesmo mês, o primeiro passo é medir essa distância e descobrir qual definição cada um usa. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-smkty-tracker.texto#diagnostico), sem compromisso de contrato.
+Se o Meta, o Google e o ERP da sua loja contam vendas diferentes para o mesmo mês, o primeiro passo é medir essa distância e descobrir qual definição cada um usa. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-smkty-tracker.texto#diagnostico), sem compromisso de contrato.

@@ -123,4 +123,4 @@ E não trata de modelo de propensão construído do zero. As métricas de reten�
 
 No Pipedrive, o negócio ganho e o funil saem da API v2, explicada em [API do Pipedrive](https://precisian.io/blog/pt-BR/posts/api-do-pipedrive/).
 
-Se a faixa A do seu score converte mais em SQL e não retém mais que a C, o primeiro passo é cruzar a nota do momento da passagem com o contrato ativo um ano depois. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.lead-scoring-com-dado-de-receita.texto#diagnostico), sem compromisso de contrato.
+Se a faixa A do seu score converte mais em SQL e não retém mais que a C, o primeiro passo é cruzar a nota do momento da passagem com o contrato ativo um ano depois. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.lead-scoring-com-dado-de-receita.texto#diagnostico), sem compromisso de contrato.

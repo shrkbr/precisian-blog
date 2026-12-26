@@ -135,4 +135,4 @@ Os nove posts do segmento, cada um com a pergunta que responde:
 
 Não traz case: os exemplos numéricos deste post e dos posts do segmento são sintéticos e declarados. Não cobre SaaS B2C nem produto vendido só por autosserviço, em que o lead nunca passa por um vendedor. E não compara ferramentas de CRM, billing ou BI.
 
-Se o seu marketing reporta lead e o seu board pergunta por receita que fica, o primeiro passo é ligar a oportunidade do CRM à assinatura do billing e medir quanto do MRR atual encontra a campanha de origem. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-em-saas.texto#diagnostico), sem compromisso de contrato.
+Se o seu marketing reporta lead e o seu board pergunta por receita que fica, o primeiro passo é ligar a oportunidade do CRM à assinatura do billing e medir quanto do MRR atual encontra a campanha de origem. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.dados-de-marketing-em-saas.texto#diagnostico), sem compromisso de contrato.

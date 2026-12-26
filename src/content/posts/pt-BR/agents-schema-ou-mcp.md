@@ -106,4 +106,4 @@ E não afirma que um dos dois vencerá. Eles resolvem camadas diferentes, e o de
 
 ---
 
-Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.agents-schema-ou-mcp.texto#diagnostico), sem compromisso de contrato.
+Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.agents-schema-ou-mcp.texto#diagnostico), sem compromisso de contrato.

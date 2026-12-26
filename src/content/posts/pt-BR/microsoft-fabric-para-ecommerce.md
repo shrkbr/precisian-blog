@@ -123,4 +123,4 @@ Não testei o Fabric em operação de e-commerce; o que está aqui vem da [docum
 
 ---
 
-Se o seu e-commerce está entre montar no Fabric e contratar a plataforma pronta, o primeiro passo é somar capacidade, licenças e as horas de quem vai escrever conector, regra de qualidade e medida. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.microsoft-fabric-para-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se o seu e-commerce está entre montar no Fabric e contratar a plataforma pronta, o primeiro passo é somar capacidade, licenças e as horas de quem vai escrever conector, regra de qualidade e medida. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.microsoft-fabric-para-ecommerce.texto#diagnostico), sem compromisso de contrato.

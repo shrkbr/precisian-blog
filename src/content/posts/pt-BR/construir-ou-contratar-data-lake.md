@@ -112,4 +112,4 @@ Também não traz faixa salarial de engenheiro de dados no Brasil. A melhor font
 
 E há um número que **não** vai aparecer aqui: o de que 85% dos projetos de dados fracassam. Ele é citado em praticamente todo material sobre o tema. Rastreando a origem, ela é um **tweet hoje deletado** de um analista comentando que um número anterior era conservador demais. Não existe nota de pesquisa com metodologia por trás. É redondo, é memorável e não tem lastro.
 
-Se você está decidindo entre montar e contratar, comece pelo critério que ninguém lista: quanto do custo total você consegue estimar antes de assinar. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.construir-ou-contratar-data-lake.texto#diagnostico), sem compromisso de contrato.
+Se você está decidindo entre montar e contratar, comece pelo critério que ninguém lista: quanto do custo total você consegue estimar antes de assinar. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.construir-ou-contratar-data-lake.texto#diagnostico), sem compromisso de contrato.

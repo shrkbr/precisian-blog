@@ -102,4 +102,4 @@ Também deixei de fora a data comumente citada como prazo de exigência do Conse
 
 Vale uma nota de calendário: essa divergência tende a crescer, não a encolher. Cada ajuste de banner que melhora a conformidade aumenta a taxa de recusa, e cada ponto de recusa aumenta a fatia estimada na interface sem mudar nada no warehouse. Quem tratou isso como ruído em 2024 vai encontrar um número maior em 2027, pelo funcionamento normal do sistema.
 
-Se o seu GA4 e o seu BigQuery divergem, o primeiro passo não é investigar a tag. É verificar se você está comparando estimativa com observação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.consent-mode-dado-modelado.texto#diagnostico), sem compromisso de contrato.
+Se o seu GA4 e o seu BigQuery divergem, o primeiro passo não é investigar a tag. É verificar se você está comparando estimativa com observação. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.consent-mode-dado-modelado.texto#diagnostico), sem compromisso de contrato.

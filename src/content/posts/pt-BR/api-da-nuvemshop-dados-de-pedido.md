@@ -148,4 +148,4 @@ Registro de método: li as páginas em pt-BR do portal nuvemshop.dev com `curl`,
 
 O equivalente na Shopify, com os campos de valor e de devolução, está em [API da Shopify](https://precisian.io/blog/pt-BR/posts/api-da-shopify-dados-de-pedido/).
 
-Se a receita da Nuvemshop no seu relatório não fecha com o extrato do meio de pagamento, comece medindo a diferença entre `total` e o que sobra depois de `merchant_cost`, reembolso e taxa. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-da-nuvemshop-dados-de-pedido.texto#diagnostico), sem compromisso de contrato.
+Se a receita da Nuvemshop no seu relatório não fecha com o extrato do meio de pagamento, comece medindo a diferença entre `total` e o que sobra depois de `merchant_cost`, reembolso e taxa. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-da-nuvemshop-dados-de-pedido.texto#diagnostico), sem compromisso de contrato.

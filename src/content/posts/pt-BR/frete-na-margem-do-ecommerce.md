@@ -103,4 +103,4 @@ Onde a fatura da transportadora encontra o pedido. A Precisian põe lado a lado,
 
 **Não compara tabelas de transportadora nem de marketplace**, que não conferimos em fonte oficial para este texto. **Não é orientação tributária** sobre frete na nota fiscal. **Não cobre retirada em loja nem entrega a partir da loja física**, que mudam o custo e o canal do pedido ao mesmo tempo.
 
-Se a campanha com melhor ROAS da sua loja é a que mais vende para longe ou logo acima do limite de frete grátis, calcule, pedido a pedido, o frete pago menos o frete cobrado, e agrupe por campanha. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.frete-na-margem-do-ecommerce.texto#diagnostico), sem compromisso de contrato.
+Se a campanha com melhor ROAS da sua loja é a que mais vende para longe ou logo acima do limite de frete grátis, calcule, pedido a pedido, o frete pago menos o frete cobrado, e agrupe por campanha. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.frete-na-margem-do-ecommerce.texto#diagnostico), sem compromisso de contrato.

@@ -96,4 +96,4 @@ Não testei a Adveronix em uso; tudo o que está aqui sobre ela vem do site, da 
 
 ---
 
-Se a sua planilha de mídia mostra uma receita que não bate com a da loja, o primeiro passo é descobrir qual definição cada aba usou e qual delas o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-adveronix.texto#diagnostico), sem compromisso de contrato.
+Se a sua planilha de mídia mostra uma receita que não bate com a da loja, o primeiro passo é descobrir qual definição cada aba usou e qual delas o financeiro aceita. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-adveronix.texto#diagnostico), sem compromisso de contrato.

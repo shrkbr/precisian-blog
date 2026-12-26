@@ -158,4 +158,4 @@ Não mede a acurácia das respostas. Não traz preço de Enterprise, que ningué
 
 ---
 
-Se a sua dúvida é se falta a ferramenta de análise ou a base que ela lê, o primeiro passo é medir se o GA4, a VTEX e o ERP devolvem a mesma receita para o mesmo mês. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.ferramentas-de-ia-para-analise-de-dados.texto#diagnostico), sem compromisso de contrato.
+Se a sua dúvida é se falta a ferramenta de análise ou a base que ela lê, o primeiro passo é medir se o GA4, a VTEX e o ERP devolvem a mesma receita para o mesmo mês. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.ferramentas-de-ia-para-analise-de-dados.texto#diagnostico), sem compromisso de contrato.

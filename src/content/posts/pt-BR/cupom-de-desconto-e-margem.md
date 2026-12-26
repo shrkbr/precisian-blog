@@ -101,4 +101,4 @@ Não traz o percentual de pedidos com cupom no e-commerce brasileiro, que não l
 
 Este post faz parte da série sobre [dados de marketing no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/); a venda que volta depois do checkout está em [devolução no e-commerce](https://precisian.io/blog/pt-BR/posts/devolucao-no-ecommerce-e-roas/).
 
-Se o cupom do influenciador bate meta todo mês e a margem não acompanha, cruze o código com a origem de cada pedido antes de renovar o acordo. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.cupom-de-desconto-e-margem.texto#diagnostico), sem compromisso de contrato.
+Se o cupom do influenciador bate meta todo mês e a margem não acompanha, cruze o código com a origem de cada pedido antes de renovar o acordo. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.cupom-de-desconto-e-margem.texto#diagnostico), sem compromisso de contrato.

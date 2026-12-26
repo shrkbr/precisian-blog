@@ -130,4 +130,4 @@ Não trata da educação básica, cuja captação segue outro calendário e outr
 
 Para quem vende curso pela Hotmart, venda, comissão e reembolso saem da API explicada em [API da Hotmart](https://precisian.io/blog/pt-BR/posts/api-da-hotmart/).
 
-Para uma captação avaliada por custo por lead, o começo é pôr matrícula paga e rematrícula na mesma linha da campanha que trouxe o aluno. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.dados-de-marketing-na-educacao.texto#diagnostico), sem compromisso de contrato.
+Para uma captação avaliada por custo por lead, o começo é pôr matrícula paga e rematrícula na mesma linha da campanha que trouxe o aluno. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.dados-de-marketing-na-educacao.texto#diagnostico), sem compromisso de contrato.

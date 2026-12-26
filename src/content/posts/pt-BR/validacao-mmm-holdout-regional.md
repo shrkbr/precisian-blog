@@ -207,4 +207,4 @@ E quem terceiriza validação pro vendor que vendeu o modelo vira operador de bo
 
 ---
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.validacao-mmm-holdout-regional.texto#diagnostico), sem compromisso de contrato.
+Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.validacao-mmm-holdout-regional.texto#diagnostico), sem compromisso de contrato.

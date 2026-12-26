@@ -128,4 +128,4 @@ Escreva em uma página o que é receita na sua operação: qual data vale, se o 
 
 A Precisian reúne VTEX, GA4 e as outras fontes em um lake isolado por cliente, aplica a definição de receita escrita com o time do cliente e entrega o número por MCP, API ou no BI que a empresa já usa. Veja como isso funciona em [GA4, loja e ERP não batem](https://precisian.io/numeros-que-batem).
 
-Se a sua conta deixou uma sobra que ninguém explica, comece por ela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.vtex-ga4-nao-batem.texto#diagnostico), sem compromisso de contrato.
+Se a sua conta deixou uma sobra que ninguém explica, comece por ela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.vtex-ga4-nao-batem.texto#diagnostico), sem compromisso de contrato.

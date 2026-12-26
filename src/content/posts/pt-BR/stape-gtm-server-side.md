@@ -143,4 +143,4 @@ Não traz preço em real nem impostos de importação de serviço. A página con
 
 E não afirma nada sobre o funcionamento interno do `Cookie Keeper` ou do `Click ID Restorer` além da descrição publicada pela Stape.
 
-Se o GA4 e o ERP divergem na sua operação, o primeiro passo é contar pedidos dos dois lados, num dia fechado, antes de mudar onde a tag roda. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.stape-gtm-server-side.texto#diagnostico), sem compromisso de contrato.
+Se o GA4 e o ERP divergem na sua operação, o primeiro passo é contar pedidos dos dois lados, num dia fechado, antes de mudar onde a tag roda. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.stape-gtm-server-side.texto#diagnostico), sem compromisso de contrato.

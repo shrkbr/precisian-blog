@@ -52,7 +52,7 @@ Sobre preço, a página mostra três planos com valor "a partir de": Pro a R$ 29
 
 A Precisian é uma plataforma de dados gerenciados e cobre todas as camadas do dado. A coleta é operada pela Precisian Foundation, inclusa: GTM, GA4, server-side, APIs de conversão, consentimento e monitoramento. O dado de cada cliente fica num data lake isolado, na infraestrutura da Precisian. Antes de chegar a quem decide, ele passa por uma camada de serviço que audita, reconcilia e corrige na origem: o software sinaliza a divergência e gente da Precisian conserta. Sobre esse dado fica a camada semântica, com entidades de negócio modeladas e métricas com definição única, versionada com data e autor, escrita com o cliente.
 
-São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O consumo acontece fora da Precisian, pela IA do cliente via MCP, por API ou pelo BI dele (Looker, Power BI, Metabase, Tableau). Não há front próprio. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Plataforma em operação em mais de 40 contas ativas ([Precisian](https://precisian.io)).
+São 17 fontes prontas, com VTEX, Magento, GA4, Meta Ads, Google Ads e TikTok Ads entre eles, e qualquer outra fonte com API aberta pode ser conectada. O consumo acontece fora da Precisian, pela IA do cliente via MCP, por API ou pelo BI dele (Looker, Power BI, Metabase, Tableau). Não há front próprio. A gente entrega o dado pronto para ser perguntado. Quem pergunta é a IA que você já usa. Plataforma em operação em mais de 40 contas ativas ([Precisian](https://precisian.io/pt)).
 
 ## Como Precisian e Prax se comparam, critério a critério?
 
@@ -109,4 +109,4 @@ Não testei o produto da Prax: tudo o que está aqui é o que ela publica no [si
 
 ---
 
-Se o Claude da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois números e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.precisian-ou-prax.texto#diagnostico), sem compromisso de contrato.
+Se o Claude da sua operação já devolve uma receita que não bate com o ERP, o primeiro passo é medir a distância entre os dois números e descobrir qual definição cada lado usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.precisian-ou-prax.texto#diagnostico), sem compromisso de contrato.

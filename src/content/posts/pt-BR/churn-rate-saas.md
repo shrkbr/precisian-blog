@@ -116,4 +116,4 @@ Não traz mediana de churn de clientes, porque não encontramos em fonte primár
 
 O churn que o Stripe calcula, e como um agente de IA o lê, está em [MCP do Stripe](https://precisian.io/blog/pt-BR/posts/mcp-do-stripe/).
 
-Se o churn da sua empresa aparece com dois valores em duas reuniões, o primeiro passo é escrever qual é de clientes e qual é de receita, e de qual ferramenta cada um saiu. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.churn-rate-saas.texto#diagnostico), sem compromisso de contrato.
+Se o churn da sua empresa aparece com dois valores em duas reuniões, o primeiro passo é escrever qual é de clientes e qual é de receita, e de qual ferramenta cada um saiu. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.churn-rate-saas.texto#diagnostico), sem compromisso de contrato.

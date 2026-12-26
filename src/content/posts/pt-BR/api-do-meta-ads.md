@@ -150,4 +150,4 @@ Quando a Precisian não é a resposta: se você anuncia só na Meta, lê o Geren
 
 O alcance e o engajamento orgânico ficam em outra API, com outras regras: o que ela devolve está em [API do Instagram](https://precisian.io/blog/pt-BR/posts/api-do-instagram/). A mesma pergunta para o TikTok, com janela e métricas próprias, está em [API do TikTok Ads](https://precisian.io/blog/pt-BR/posts/api-do-tiktok-ads/).
 
-Se o número da sua extração da Meta não bate com o Gerenciador, o primeiro passo é rodar a mesma consulta duas vezes, com e sem `use_unified_attribution_setting=true`, e medir a distância. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-do-meta-ads.texto#diagnostico), sem compromisso de contrato.
+Se o número da sua extração da Meta não bate com o Gerenciador, o primeiro passo é rodar a mesma consulta duas vezes, com e sem `use_unified_attribution_setting=true`, e medir a distância. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-meta-ads.texto#diagnostico), sem compromisso de contrato.

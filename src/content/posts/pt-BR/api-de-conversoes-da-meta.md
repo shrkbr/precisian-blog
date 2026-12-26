@@ -139,4 +139,4 @@ Não cobre eventos de aplicativo, porque a Event Match Quality hoje só existe p
 
 E não diz quantas conversões a API vai recuperar na sua loja. A Meta não publica esse número fora do exemplo de payload citado acima, e o que circula vem de quem vende a implantação.
 
-Se as compras do Gerenciador de Anúncios passaram dos pedidos aprovados depois que a API de Conversões entrou, o primeiro passo é medir quantos eventos chegam sem `event_id` igual nos dois lados. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/?origem=blog.api-de-conversoes-da-meta.texto#diagnostico), sem compromisso de contrato.
+Se as compras do Gerenciador de Anúncios passaram dos pedidos aprovados depois que a API de Conversões entrou, o primeiro passo é medir quantos eventos chegam sem `event_id` igual nos dois lados. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-de-conversoes-da-meta.texto#diagnostico), sem compromisso de contrato.

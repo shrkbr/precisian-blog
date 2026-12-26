@@ -134,4 +134,4 @@ Não avalia a qualidade da entrega de nenhuma consultoria, que só cliente conse
 
 ---
 
-Se o número de receita da sua operação muda conforme quem o calcula, o primeiro passo é medir a distância entre o que a mídia, o GA4 e o ERP dizem e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/precos?origem=blog.consultorias-de-dados-de-marketing-brasil.texto#diagnostico), sem compromisso de contrato.
+Se o número de receita da sua operação muda conforme quem o calcula, o primeiro passo é medir a distância entre o que a mídia, o GA4 e o ERP dizem e descobrir qual definição cada um usou. Para saber o que a Precisian inclui no seu caso, [fale com o time da Precisian](https://precisian.io/contato?origem=blog.consultorias-de-dados-de-marketing-brasil.texto#diagnostico), sem compromisso de contrato.
