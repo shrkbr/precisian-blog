@@ -18,6 +18,8 @@ export const CTA_NAMES: readonly CtaName[] = ['regua', 'ficha', 'demo', 'newslet
 export const REGUA_LIVE = false
 
 const AGENDA = 'https://cal.com/martucci/precisian'
+// WhatsApp do comercial: cotação nos comparativos em pt-BR (28/12/2026).
+const WHATSAPP = 'https://wa.me/551151947870'
 
 export interface CtaButton {
   key: string
@@ -40,9 +42,8 @@ const DEST: Record<CtaLang, Record<CtaName, CtaButton[]>> = {
     regua: REGUA_LIVE
       ? [{ key: 'regua', label: 'Medir a divergência', href: 'https://precisian.io/regua' }]
       : [{ key: 'diagnostico', label: 'Contar meu caso', href: 'https://precisian.io/contato#diagnostico' }],
-    // Sem botão de preço desde 26/12/2026. O formulário do
-    // site fica na âncora #diagnostico de /contato (a home não tem essa âncora).
-    ficha: [{ key: 'ficha', label: 'Pedir a ficha técnica', href: 'https://precisian.io/contato#diagnostico' }],
+    // Sem preço no blog desde 26/12/2026: o comparativo leva à cotação no WhatsApp.
+    ficha: [{ key: 'whatsapp', label: 'Pedir cotação no WhatsApp', href: WHATSAPP, external: true }],
     demo: [{ key: 'demo', label: 'Abrir a demonstração', href: 'https://precisian.io/demonstracao' }],
     newsletter: [{ key: 'newsletter', label: 'Receber a newsletter', href: 'https://precisian.io/newsletter' }],
     conversa: [{ key: 'agenda', label: 'Abrir a agenda', href: AGENDA, external: true }],
@@ -70,8 +71,8 @@ const COPY: Record<CtaLang, Record<CtaName, { title: string; line: string }>> = 
           line: 'Conte onde a diferença aparece: loja, GA4, ERP ou mídia. A conversa começa por ela, sem compromisso de contrato.',
         },
     ficha: {
-      title: 'O que a Precisian inclui',
-      line: 'A ficha técnica detalha conectores, camada semântica, MCP, API e isolamento por cliente.',
+      title: 'Quanto custa a Precisian na sua operação?',
+      line: 'Peça uma cotação ao comercial pelo WhatsApp: +55 11 5194-7870.',
     },
     demo: {
       title: 'Veja a IA respondendo sobre dado definido',
@@ -140,10 +141,15 @@ export function defaultCta(slug: string, tags: readonly string[], lang: CtaLang 
 /**
  * Marca o post e a posição num parâmetro próprio, `origem=blog.<slug>.<posição>`.
  * Não usa UTM: blog e site são o mesmo domínio, e UTM em link interno abre outra
- * origem no GA4 e apaga a busca que trouxe o leitor. A agenda fica limpa.
+ * origem no GA4 e apaga a busca que trouxe o leitor. A agenda fica limpa. No
+ * WhatsApp, o post vai na mensagem já escrita, que é o que o comercial lê.
  */
 export function withOrigin(href: string, slug: string, position: CtaPosition): string {
   if (href.startsWith(AGENDA)) return href
+  if (href.startsWith(WHATSAPP)) {
+    const text = `Olá! Quero uma cotação da Precisian. Vim do post ${slug}.`
+    return `${WHATSAPP}?text=${encodeURIComponent(text)}`
+  }
   const u = new URL(href)
   u.searchParams.set('origem', `blog.${slug}.${position}`)
   return u.toString()
