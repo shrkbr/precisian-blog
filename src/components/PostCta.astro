@@ -92,8 +92,9 @@ const cta = resolveCta(post.data, lang, position)
     }
     document.addEventListener('click', (ev) => {
       const target = ev.target as HTMLElement
-      // Link de CTA no corpo do texto: carrega `origem=blog.<slug>.<posição>`.
-      const inline = target.closest<HTMLAnchorElement>('a[href*="origem=blog."]')
+      // Link de CTA no corpo do texto: carrega `origem=blog.<slug>.<posição>`
+      // ou abre o WhatsApp do comercial.
+      const inline = target.closest<HTMLAnchorElement>('a[href*="origem=blog."], article a[href^="https://wa.me/"]')
       if (inline && !inline.closest('[data-cta]') && cards[0]) {
         w.dataLayer!.push({
           event: 'cta_click',

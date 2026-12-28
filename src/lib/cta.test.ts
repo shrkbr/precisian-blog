@@ -40,9 +40,20 @@ describe('withOrigin', () => {
     const agenda = 'https://cal.com/martucci/precisian'
     expect(withOrigin(agenda, 'x', 'fim')).toBe(agenda)
   })
+  it('no WhatsApp, leva o post na mensagem', () => {
+    const u = new URL(withOrigin('https://wa.me/551151947870', 'precisian-ou-nekt', 'fim'))
+    expect(u.searchParams.get('text')).toContain('precisian-ou-nekt')
+    expect(u.searchParams.has('origem')).toBe(false)
+  })
 })
 
 describe('resolveCta', () => {
+  it('comparativo em pt-BR pede cotação no WhatsApp; em en, segue no formulário', () => {
+    const pt = resolveCta({ slug: 's', tags: [], cta: 'ficha' }, 'pt-BR', 'lateral')
+    expect(pt.buttons[0].href).toContain('https://wa.me/551151947870?text=')
+    expect(pt.buttons[0].external).toBe(true)
+    expect(resolveCta({ slug: 's', tags: [], cta: 'ficha' }, 'en', 'fim').buttons[0].href).toContain('/en/contact')
+  })
   it('post en nunca aponta para a agenda do Rodrigo', () => {
     for (const cta of ['regua', 'ficha', 'demo', 'newsletter'] as const) {
       const r = resolveCta({ slug: 's', tags: [], cta }, 'en', 'fim')
