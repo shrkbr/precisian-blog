@@ -35,7 +35,7 @@ const textos: Record<Lang, {
   abrir: string; fechar: string; titulo: string; texto: string
   nome: string; email: string; empresa: string; celular: string; exemploCelular: string; negocio: string; selecione: string
   enviar: string; enviando: string; sucesso: string
-  erroNome: string; erroEmail: string; erroEmpresa: string; erroCelular: string; erroEnvio: string
+  erroNome: string; erroEmail: string; erroEmpresa: string; erroEnvio: string
   opcoes: readonly string[]
 }> = {
   'pt-BR': {
@@ -46,7 +46,7 @@ const textos: Record<Lang, {
     nome: 'Nome',
     email: 'Email',
     empresa: 'Empresa',
-    celular: 'Celular',
+    celular: 'Celular com WhatsApp (opcional)',
     exemploCelular: '(11) 91234-5678',
     negocio: 'Como você descreve o seu negócio:',
     selecione: 'Selecione',
@@ -56,7 +56,6 @@ const textos: Record<Lang, {
     erroNome: 'Digite seu nome.',
     erroEmail: 'Digite um email válido.',
     erroEmpresa: 'Digite o nome da empresa.',
-    erroCelular: 'Digite o celular com DDD. Se for de fora do Brasil, comece com + e o código do país.',
     erroEnvio: 'Não foi possível enviar agora. Tente de novo em instantes.',
     opcoes: opcoesValor,
   },
@@ -68,7 +67,7 @@ const textos: Record<Lang, {
     nome: 'Name',
     email: 'Email',
     empresa: 'Company',
-    celular: 'Mobile',
+    celular: 'Mobile or WhatsApp (optional)',
     exemploCelular: '+1 212 555 0123',
     negocio: 'How would you describe your business:',
     selecione: 'Select',
@@ -78,7 +77,6 @@ const textos: Record<Lang, {
     erroNome: 'Enter your name.',
     erroEmail: 'Enter a valid email.',
     erroEmpresa: 'Enter the company name.',
-    erroCelular: 'Enter your mobile number with the country code, starting with +.',
     erroEnvio: 'We could not send it right now. Please try again in a moment.',
     opcoes: [
       'I am starting a B2C e-commerce',
@@ -97,7 +95,7 @@ const t = textos[getLangFromUrl(Astro.url)]
 // Mensagens que o script usa no navegador, no idioma da página.
 const mensagens = {
   enviar: t.enviar, enviando: t.enviando, sucesso: t.sucesso, abrir: t.abrir, fechar: t.fechar,
-  erroNome: t.erroNome, erroEmail: t.erroEmail, erroEmpresa: t.erroEmpresa, erroCelular: t.erroCelular, erroEnvio: t.erroEnvio,
+  erroNome: t.erroNome, erroEmail: t.erroEmail, erroEmpresa: t.erroEmpresa, erroEnvio: t.erroEnvio,
 }
 ---
 
@@ -129,8 +127,8 @@ const mensagens = {
         <input id="zap-company" name="company_name" type="text" required autocomplete="organization" maxlength="160" />
       </div>
       <div class="zap-campo">
-        <label for="zap-phone">{t.celular}<span aria-hidden="true">*</span></label>
-        <input id="zap-phone" name="mobile_phone" type="tel" required placeholder={t.exemploCelular} autocomplete="tel" maxlength="24" />
+        <label for="zap-phone">{t.celular}</label>
+        <input id="zap-phone" name="mobile_phone" type="tel" placeholder={t.exemploCelular} autocomplete="tel" maxlength="24" />
       </div>
       <div class="zap-campo">
         <label for="zap-negocio">{t.negocio}</label>
@@ -168,8 +166,6 @@ const mensagens = {
 </div>
 
 <script>
-  import { normalizarTelefone } from '../lib/telefone'
-
   const API = 'https://api.precisian.io/api/rd/conversion'
 
   const raiz = document.querySelector<HTMLElement>('.zap')
@@ -241,9 +237,6 @@ const mensagens = {
       if (valor('name').length < 2) return mostrarErro(msg.erroNome)
       if (!/^[^@\s]+@[^@\s.]+(\.[^@\s.]+)+$/.test(valor('email'))) return mostrarErro(msg.erroEmail)
       if (valor('company_name').length < 2) return mostrarErro(msg.erroEmpresa)
-      const idioma = document.documentElement.lang
-      const celular = normalizarTelefone(valor('mobile_phone'), idioma === 'pt-BR')
-      if (!celular) return mostrarErro(msg.erroCelular)
 
       mostrarErro(null)
       enviando = true
@@ -252,8 +245,8 @@ const mensagens = {
 
       const corpo: Record<string, string> = { formulario: 'whatsapp' }
       for (const [k, v] of dados.entries()) if (typeof v === 'string' && v) corpo[k] = v
-      corpo.mobile_phone = celular
-      corpo.idioma = idioma
+      // O celular vai como foi digitado: o servidor acerta o formato e nunca recusa o lead por isso.
+      corpo.idioma = document.documentElement.lang
       corpo.conversion_url = window.location.href.slice(0, 300)
       const url = new URLSearchParams(window.location.search)
       for (const k of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid']) {
