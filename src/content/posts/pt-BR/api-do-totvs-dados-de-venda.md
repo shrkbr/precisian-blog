@@ -1,144 +1,162 @@
 ---
-title: "TOTVS Protheus: onde ficam venda e nota e o que a API entrega"
-description: "Na API do TOTVS (Protheus), o pedido mora nas tabelas SC5 e SC6 e a nota na SF2. A API de Faturamento da TDN não traz endpoint de pedido de venda."
+title: "TOTVS Protheus: por que a venda não bate com a loja virtual"
+description: "Pedido incluído, liberado e faturado são três números no Protheus. Veja que relatório tirar, como tratar resíduo e devolução e o que pedir à TI."
 slug: "api-do-totvs-dados-de-venda"
 lang: "pt-BR"
 translationKey: "api-do-totvs-dados-de-venda"
 publishedAt: 2026-11-23
+updatedAt: 2026-12-29
 tags: ["erp", "integracao", "divergencia-de-dados", "ecommerce"]
 draft: false
-llmSummary: "Segundo a TDN, lida em 23/11/2026, a API REST de Faturamento do Protheus (/api/fat/v1) documenta transportadora, cliente e SalesTaxes, sem endpoint de pedido de venda. O pedido fica nas tabelas SC5 e SC6, a nota na SF2, e a genericQuery omite campos sem permissão."
-citations: ["https://tdn.totvs.com/pages/viewpage.action?pageId=894394585", "https://tdn.totvs.com/pages/viewpage.action?pageId=696684804", "https://tdn.totvs.com/pages/viewpage.action?pageId=505764846", "https://tdn.totvs.com/pages/viewpage.action?pageId=687146952", "https://tdn.totvs.com/pages/viewpage.action?pageId=190518726", "https://tdn.totvs.com/pages/viewpage.action?pageId=789976267", "https://tdn.totvs.com/pages/viewpage.action?pageId=465383509", "https://tdn.totvs.com/pages/viewpage.action?pageId=22479565", "https://tdn.totvs.com/pages/viewpage.action?pageId=6784155", "https://tdn.totvs.com/pages/viewpage.action?pageId=438281192", "https://tdn.totvs.com/pages/viewpage.action?pageId=1101127407"]
+llmSummary: "No Protheus, pedido incluído, liberado e faturado são números diferentes. O campo C5_NOTA preenchido não prova faturamento: segundo a TOTVS, pedido eliminado por resíduo recebe XXXXXX nesse campo. O número da loja virtual fica em C5_PEDECOM."
+citations: ["https://tdn.totvs.com/display/public/PROT/FAT0121_Legendas_Status_do_Pedido_de_Vendas", "https://tdn.totvs.com/pages/viewpage.action?pageId=402068451", "https://tdn.totvs.com/pages/viewpage.action?pageId=789976267", "https://tdn.totvs.com/pages/viewpage.action?pageId=505764846", "https://tdn.totvs.com/pages/viewpage.action?pageId=687146952", "https://tdn.totvs.com/pages/viewpage.action?pageId=696684804", "https://tdn.totvs.com/pages/viewpage.action?pageId=465383509", "https://tdn.totvs.com/pages/viewpage.action?pageId=22479565"]
 about: ["https://pt.wikipedia.org/wiki/TOTVS", "https://pt.wikipedia.org/wiki/Planejamento_de_recursos_empresariais", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 10
 cta: regua
 ---
-A "API do TOTVS" para venda, no Protheus, não é um endpoint único: é o servidor REST do próprio cliente, com APIs por módulo. A página de integração do Faturamento na TDN, atualizada em 05/12/2024 e lida em 23 de novembro de 2026, documenta `/api/fat/v1/carrier` e a API de clientes, sem endpoint de pedido de venda ([FAT0321](https://tdn.totvs.com/pages/viewpage.action?pageId=894394585)). O pedido mora nas tabelas `SC5` e `SC6`, e a nota de saída na `SF2`.
+A venda do Protheus não bate com a loja virtual porque o ERP tem três números para o mesmo mês: pedido incluído, pedido liberado e nota emitida. Se a loja mostra o primeiro e o financeiro fecha pelo terceiro, os totais não batem. Some a isso atacado, outras filiais e devolução, e a distância cresce sem que ninguém tenha errado. Para fechar a conta, escolha um dos três e cruze os pedidos pelo número da loja, que o Protheus guarda no campo `C5_PEDECOM` ([TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=505764846)).
 
-Li as páginas da TDN, o portal de documentação da TOTVS, em 23/11/2026. O portal de referência de APIs, api.totvs.com.br, respondeu com erro 503 nas tentativas que fiz nesse dia. Nome de tabela, campo e endpoint estão escritos como aparecem na TDN, com a data de modificação que cada página exibe.
+Este guia vale para o Protheus, com a documentação da TOTVS lida em 29 de dezembro de 2026. RM, Datasul e Winthor têm outras telas e outras APIs.
 
-> **No Protheus, a pergunta "o que a API devolve" tem duas respostas: o que a TOTVS documenta e o que a instalação do seu cliente publicou.** Para ler venda, quem decide é a segunda.
+## Qual dos três números você está olhando?
 
-## Qual é o sintoma?
+A cor do pedido na rotina **Pedidos de Venda (MATA410)** já responde. A tabela segue a [página de legendas da TOTVS](https://tdn.totvs.com/display/public/PROT/FAT0121_Legendas_Status_do_Pedido_de_Vendas).
 
-A integração com o Protheus devolve um total de vendas que o comercial não reconhece. Ou o número bate numa filial e falta nas outras. Ou um campo que existe na tela do ERP chega vazio na carga, sem erro nenhum.
-
-Todos têm a mesma raiz que descrevi em [o que o ERP devolve de dado de venda](https://precisian.io/blog/pt-BR/posts/o-que-o-erp-devolve-de-dado-de-venda/): a carga confiou num formato que o ERP não promete. No Protheus, o problema é maior, porque o formato muda de cliente para cliente.
-
-## Existe uma API do TOTVS para pedido de venda?
-
-Para o módulo de Faturamento (SIGAFAT), a documentação pública lista pouco. A [FAT0321](https://tdn.totvs.com/pages/viewpage.action?pageId=894394585) descreve a estrutura do endereço: `<servidor>/api/fat/v1/carrier`, em que `api`, `fat` e `v1` são "Fixo, é definido pelo produto" e o `<servidor>` é "Alterável, depende de cada cliente". As APIs dessa página são de transportadora (tabela `SA4`) e de cliente (`SA1`, em `/api/crm/v1/customerVendor`).
-
-O que a TDN documenta com dado de pedido está espalhado por módulo:
-
-| API | Módulo | O que devolve, segundo a TDN |
+| Cor | O que significa | É venda faturada? |
 |---|---|---|
-| `/api/fat/v1/SalesTaxes/{SalesOrderId}` | Faturamento | "os Valores e Tributos de um Pedido de Venda já gravado" ([FAT0308](https://tdn.totvs.com/pages/viewpage.action?pageId=696684804), modificada em 18/08/2025) |
-| `/retailSalesOrders` e `/retailSalesOrders/{internalId}/items` | Varejo (SIGALOJA) | Cabeçalho e itens do pedido, com "dados das tabelas SC5, SC6 e SC9" ([DVARLOJ1-3856](https://tdn.totvs.com/pages/viewpage.action?pageId=505764846), de 08/08/2019) |
-| `/api/framework/v1/genericQuery` | Framework | Qualquer tabela, por alias, com filtro SQL ([GenericQuery](https://tdn.totvs.com/pages/viewpage.action?pageId=687146952), modificada em 10/10/2024) |
-| `/fwmodel/<nome>` | Framework | O modelo MVC que o cliente publicar com `PUBLISH MODEL REST` ([FWRestModel](https://tdn.totvs.com/pages/viewpage.action?pageId=190518726), modificada em 28/09/2026) |
+| Verde | Em aberto, ainda não passou pela liberação | Não |
+| Amarelo | Liberado, pendente de faturamento | Não |
+| Vermelho | Encerrado: 100% faturado **ou** eliminado por resíduo | Nem sempre |
+| Azul e laranja | Bloqueio por regra de negócio ou por verba | Não |
 
-Há ainda endpoints de pedido em módulos de segmento, como `/api/agd/v1/rebate/outros/pedidos` no TOTVS Agro, que lê `SC5`, `SC6` e `SC7` e só fica disponível "quando o módulo SIGAAGD estiver ativo" ([TDN](https://tdn.totvs.com/pages/viewpage.action?pageId=1101127407), 25/08/2026). Serve para quem tem o módulo, não para o varejo.
+A [página da rotina](https://tdn.totvs.com/pages/viewpage.action?pageId=789976267), atualizada em 30 de setembro de 2026, lista também status de aprovação por alçada.
 
-A autenticação também é do servidor do cliente. O endpoint `/api/oauth2/v1/token` devolve um token de acesso que, segundo a [TDN](https://tdn.totvs.com/pages/viewpage.action?pageId=465383509) (modificada em 19/11/2026), expira em "uma hora", e um token de refresh que expira em "vinte e quatro horas". Carga noturna que guarda só o token de acesso recebe `401` na primeira execução depois de uma hora, como a mesma página descreve.
+O amarelo tem uma pegadinha. A página de legendas avisa que essa tela não mostra bloqueio de crédito nem de estoque. Um pedido parado por falta de limite aparece como liberado.
 
-## Onde a venda mora nas tabelas?
+O vermelho tem outra, e ela altera o relatório.
 
-A página da API de varejo é a fonte mais útil para mapear campo, porque publica a origem de cada tag do JSON. O cabeçalho do pedido vem da `SC5`:
+## Pedido encerrado é pedido faturado?
 
-| Campo | Descrição na TDN | O que isso significa para o número |
+Nem sempre. Quando o saldo de um pedido é eliminado por resíduo, ele também fica encerrado. O campo `C5_NOTA`, que guarda o número da nota, recebe então `XXXXXX`, com 6 ou 9 dígitos ([TOTVS](https://tdn.totvs.com/display/public/PROT/FAT0121_Legendas_Status_do_Pedido_de_Vendas)).
+
+Se o seu relatório usa a regra "campo da nota preenchido é igual a faturado", o saldo que a empresa desistiu de entregar entra como venda. Peça a quem mantém o relatório para separar os pedidos em que `C5_NOTA` começa com X e conferir o que saiu em nota de cada um.
+
+O pedido entregue em partes pede outro cuidado. O campo só recebe o número da nota quando o pedido está 100% faturado, e o número gravado é o da última nota ([TOTVS](https://tdn.totvs.com/display/public/PROT/FAT0121_Legendas_Status_do_Pedido_de_Vendas)). Até lá, um pedido com metade dos itens já faturada continua com `C5_NOTA` em branco e parece venda pendente inteira. Para saber quanto saiu, some as notas, e não os pedidos.
+
+## Qual número usar para cada decisão?
+
+| Decisão | Número | Por quê |
 |---|---|---|
-| `C5_NUM`, `C5_FILIAL` | Número e filial do pedido | O número só é único dentro da filial |
-| `C5_EMISSAO` | Emissão | Data do pedido, não da nota |
-| `C5_NOTA`, `C5_SERIE` | Número e série da nota fiscal | Ligação do pedido com o faturamento |
-| `C5_PEDECOM` | Número do pedido e-commerce | Chave para casar com VTEX, Magento ou marketplace |
-| `C5_STATUS` | Status do pedido no e-commerce (campo "Status Ecom" na MATA410) | Inclui `90-Cancelado` e `91-Devolvido` |
-| `C5_FRETE`, `C5_DESPESA`, `C5_DESC1` | Frete, despesa acessória, desconto 1 | O desconto pode estar em mais de um campo |
-| `C5_ORIGEM` | Origem do pedido | Sem lista de valores na página; não é origem de tráfego |
+| Avaliar campanha e vendedor | Pedido incluído, sem cancelado | Mostra a venda no dia em que ela aconteceu |
+| Cobrar a operação | Saldo liberado e ainda sem nota | É a fila que precisa sair |
+| Fechar o mês | Nota emitida, com devolução separada | É o número que costuma ir para o fechamento |
 
-Os itens vêm da `SC6`, e dois campos de preço convivem: `C6_PRCVEN`, "Preco Unitario Liquido", e `C6_PRUNIT`, "Preco Unitario de Tabela". Somar o errado troca receita por preço de lista. A liberação fica na `SC9`, com `C9_QTDLIB` e os bloqueios `C9_BLEST` (estoque) e `C9_BLCRED` (crédito). Os valores de `C5_STATUS` estão na documentação da rotina [MATA410](https://tdn.totvs.com/pages/viewpage.action?pageId=789976267) (modificada em 30/09/2026), que lista de `00-Gerado` a `91-Devolvido`.
+Os três podem ir para a mesma reunião, desde que cada um leve o nome certo. O conflito começa quando o slide diz só "vendas". Marketing leu pedido incluído, o financeiro leu nota emitida, e a conversa vira disputa sobre quem está errado. Esse desencontro tem um guia próprio em [marketing e financeiro sobre a receita](https://precisian.io/blog/pt-BR/posts/mesma-definicao-de-receita/).
 
-A nota de saída fica na `SF2`, que a própria página da MATA410 chama de "Arquivo de Cabeçalho de Notas Fiscais de Venda". A chave da NF-e está no campo `F2_CHVNFE`, citado numa [nota técnica de 2018](https://tdn.totvs.com/pages/viewpage.action?pageId=438281192) sobre o TOTVS Colaboração.
+Escreva a definição em uma linha para cada número: tabela, data, filial, o que entra e o que sai. Quem trocar o relatório no ano que vem precisa conseguir repetir a conta sem perguntar a ninguém.
 
-## Pedido incluído é venda?
+## Que relatório tirar para comparar com a loja?
 
-Não, e a documentação da MATA410 é explícita: "Quando um pedido de venda é inserido no sistema, ele ainda não está pronto para ser faturado". O pedido passa por liberação de pedido, de crédito e de estoque, e só depois da "preparação do documento de saída" aparece como "Pedido de Venda encerrado".
+Os nomes e as descrições vêm da [lista de relatórios de Faturamento da TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=402068451), de 19 de junho de 2023. A sua instalação pode ter versões próprias. A TOTVS avisa na mesma página que esses relatórios não tratam cupom fiscal da venda direta do módulo de loja, então a venda de balcão pode estar fora deles.
 
-Isso cria três números legítimos para o mesmo mês: pedidos incluídos (`SC5` por `C5_EMISSAO`), pedidos liberados (`SC9`) e notas emitidas (`SF2`). A mesma página diz que pedido com nota gerada não pode ser excluído "a menos que as notas fiscais correspondentes sejam canceladas", e que a eliminação de resíduo faz o pedido "constar como encerrado" sem ter sido faturado por inteiro.
-
-Há um detalhe de gravação que afeta carga em tempo real. A MATA410 grava o cabeçalho na `SC5` e depois os itens na `SC6`, um por vez. Se um item não consegue o lock de outra tabela, "O item não é gravado na SC6" e os já gravados ficam: "o pedido fica parcialmente gravado". A TDN diz que o comportamento é intencional. Uma extração que lê o pedido nesse intervalo carrega um pedido incompleto como se fosse o inteiro.
-
-## O que a genericQuery devolve e o que ela esconde?
-
-A [GenericQuery](https://tdn.totvs.com/pages/viewpage.action?pageId=687146952) é o caminho mais direto para ler `SC5`, `SC6` e `SF2` sem desenvolvimento: `api/framework/v1/genericQuery?tables=SC5&fields=...&where=...`, com paginação (`hasNext`, `remainingRecords`). Exige a chave `SECURITY=1` no servidor REST. Quatro comportamentos documentados mudam o número:
-
-1. **Filtro de filial ligado por padrão.** O parâmetro `FilialFilter` "Indica se deve ser feito o filtro da filial ([ALIAS]_FILIAL)", com valor padrão `true`. Uma carga que não trata isso pode trazer só parte das filiais.
-2. **Registro apagado fica na tabela.** `DeletedFilter` filtra os "campos deletados de forma lógica (D_E_L_E_T_)", também `true` por padrão. Quem desliga o filtro, ou lê o banco direto, soma pedido apagado.
-3. **Campo sem permissão some em silêncio.** "Caso o usuário que consuma a API não tenha acesso a algum campo, esses campos não são retornados", e a lista aparece em `protectedDataFields` ou `nivelFields`. A carga não dá erro: a coluna chega vazia. Se a instalação marca CPF e e-mail como dado protegido, são eles que somem; confira a lista na própria resposta.
-4. **Join sem filtro explode.** Com mais de um alias e sem `FromQry`, a TDN alerta para "JOIN sem WHERE ou ON, gerando uma quantidade de registros muito gande" (sic).
-
-## O que depende da customização de cada cliente?
-
-Quase tudo o que importa para o relatório. A documentação dá três pistas de onde olhar.
-
-**Campo criado pelo cliente.** No dicionário `SX3`, o atributo `X3_PROPRI` "Quando preenchido com U indica campo customizado" ([SX3](https://tdn.totvs.com/pages/viewpage.action?pageId=22479565), modificada em 07/07/2023). Quando a operação registra canal de venda, cupom ou marketplace num campo que o padrão não tem, ele é um desses, com nome e significado que só a equipe do cliente sabe. Nenhuma doc da TOTVS vai descrever esse campo.
-
-**Regra executada na gravação.** Pontos de entrada como o [M410STTS](https://tdn.totvs.com/pages/viewpage.action?pageId=6784155), "Executado após todas as alterações no arquivo de pedidos terem sido feitas", permitem ao cliente alterar o pedido depois da gravação padrão. Dois clientes com o mesmo Protheus podem gravar o mesmo pedido de formas diferentes.
-
-**Tamanho do campo.** A [FAT0308](https://tdn.totvs.com/pages/viewpage.action?pageId=696684804) avisa que campo de texto vem com o tamanho do dicionário, completado com espaços. O exemplo da própria página é "Campo B1_COD → Tamanho 30" com o código "WFRS-12", que volta com espaços à direita até completar o tamanho; o tamanho de cada campo é o do dicionário da sua instalação. Join com o SKU da loja virtual sem `trim` não casa nada.
-
-E há a parte que não é dado: o endereço, a porta, as APIs publicadas com `PUBLISH MODEL REST` e as permissões do usuário de integração são decisões da instalação. Antes de estimar prazo, peça ao cliente a lista do que já está publicado.
-
-## Como diagnosticar na sua integração?
-
-Rode estas checagens num mês fechado, contra o relatório de faturamento do próprio Protheus:
-
-| Verificação | Onde olhar | O que indica divergência |
+| Pergunta | Relatório | Cuidado |
 |---|---|---|
-| Filiais | contagem por `C5_FILIAL` | Filial faltando por `FilialFilter` |
-| Pedido sem nota | `C5_NOTA` vazio no mês | Pedido incluído contado como venda |
-| Cancelado e devolvido | `C5_STATUS` 90 e 91 | Receita bruta tratada como líquida |
-| Preço | `C6_PRCVEN` × `C6_PRUNIT` | Soma pelo preço de tabela |
-| Campos ocultos | `protectedDataFields`, `nivelFields` | Coluna vazia por permissão |
-| Chave com a loja | `C5_PEDECOM` com e sem `trim` | Venda do site que não casa com o ERP |
-| Campos do cliente | `X3_PROPRI = 'U'` em `SC5` e `SC6` | Regra de negócio fora da doc |
+| O que ainda falta faturar? | MATR680, situação "Aberto" | Inclui o pedido faturado em parte |
+| Que notas saíram? | MATR550 | Mistura venda com complemento, devolução e beneficiamento |
+| Quanto a empresa faturou? | MATR590, por cliente | Um parâmetro decide se a devolução é considerada |
+| Quanto vendeu no período? | MATR660, resumo de vendas | A pergunta "Inclui Devolução?" muda o total |
 
-Se a loja também é carregada pela API da plataforma, o `C5_PEDECOM` é a ponte. Sem ele preenchido, a mesma venda entra duas vezes, o problema de [deduplicar venda entre site e marketplace](https://precisian.io/blog/pt-BR/posts/deduplicar-venda-site-marketplace/).
+O MATR660 mostra bem o problema. Respondendo "NF Original", a venda devolvida aparece com valor zerado. Respondendo "Não Considera", a mesma venda aparece cheia e nada indica que houve devolução. Duas pessoas tiram o mesmo relatório, do mesmo mês, e levam totais diferentes para a reunião. A terceira opção, "NF Devolução", mostra a venda cheia e lista as devoluções à parte, e é a mais útil para esta conferência.
 
-## Como corrigir?
+Combine a resposta de cada parâmetro e anote junto do número.
 
-Escreva a definição antes da query. "Venda do Protheus" pode ser pedido incluído, pedido liberado, nota emitida ou nota emitida menos devolução. Todas são defensáveis; o erro é cada relatório escolher uma sem dizer qual. Uma definição escrita, versionada e consultada sempre do mesmo jeito é o que chamamos de camada semântica, e é o motivo de [marketing e financeiro não fecharem o mesmo número](https://precisian.io/blog/pt-BR/posts/mesma-definicao-de-receita/).
+## Como fechar a conta com a loja em um mês?
 
-Na extração, regras tiradas da própria TDN:
+1. **Escolha um mês fechado e uma data.** Pedido pela emissão (`C5_EMISSAO`) ou nota pela emissão da nota. Não misture.
+2. **Peça a lista de pedidos com `C5_PEDECOM`.** É o número do pedido no e-commerce. Se vier vazio, o pedido não nasceu na loja ou a integração não gravou o número.
+3. **Confira se todas as filiais entraram.** Conte os pedidos por `C5_FILIAL`.
+4. **Cruze com a exportação da loja** e marque cada pedido: só na loja, só no Protheus, nos dois.
+5. **Nos que estão nos dois, divida o valor item a item:** o que saiu em nota, o que está pendente, o que foi eliminado por resíduo e o que voltou. Um pedido pode ter valor em mais de um grupo.
+6. **Some cada grupo em reais.** A soma dos grupos tem de explicar a diferença inteira.
 
-1. **Leia a nota para receita e o pedido para intenção.** `SF2` responde o que foi faturado; `SC5` e `SC6`, o que foi vendido. Não misture no mesmo número.
-2. **Declare a filial.** Passe `FilialFilter` de forma explícita ou rode uma carga por filial, e confira a contagem.
-3. **Peça um usuário de integração com nível de campo conhecido** e grave `protectedDataFields` e `nivelFields` de cada resposta. Coluna vazia sem esse registro é indistinguível de dado ausente.
-4. **Faça `trim` em toda chave de texto** antes do join.
-5. **Renove pelo refresh token** antes das 24 horas ([TDN](https://tdn.totvs.com/pages/viewpage.action?pageId=465383509)), ou a carga volta a depender de usuário e senha.
-6. **Mapeie os campos `U`** com quem administra o Protheus, por escrito, com o significado de cada um.
+> Exemplo sintético, com números redondos: a coluna "Valor Total" do MATR590 mostra R$ 620 mil no mês, já com as devoluções abatidas, e a loja mostra R$ 500 mil em pedidos aprovados, com frete. Essa coluna soma impostos e despesas; se a sua loja não inclui frete, compare com "Valor Mercadoria".
 
-Quem já passou pelo [Bling](https://precisian.io/blog/pt-BR/posts/api-do-bling-dados-de-venda/) ou pela [VTEX](https://precisian.io/blog/pt-BR/posts/api-da-vtex-dados-de-pedido/) vai reconhecer a regra 1. A diferença é que, lá, o formato é o mesmo para todos os lojistas.
+| Ajuste | Valor |
+|---|---|
+| Faturado no Protheus | R$ 620 mil |
+| Tirar atacado e venda que não nasceu na loja | − R$ 148 mil |
+| Tirar notas de pedidos do mês anterior | − R$ 32 mil |
+| Somar saldo de pedidos do mês ainda sem nota | + R$ 45 mil |
+| Somar de volta as devoluções abatidas | + R$ 10 mil |
+| Somar pedidos pagos que não chegaram ao ERP | + R$ 5 mil |
+| **Pedidos aprovados na loja** | **R$ 500 mil** |
 
-## Quando isso não tem conserto?
+A linha de R$ 5 mil é a que pede ação hoje: são clientes que pagaram e cujo pedido não está no ERP. O mesmo roteiro, para outros ERPs, está em [venda do ERP não bate com a loja](https://precisian.io/blog/pt-BR/posts/o-que-o-erp-devolve-de-dado-de-venda/).
 
-**Origem da venda.** O `C5_ORIGEM` aparece na TDN só como "Origem do Pedido", sem lista de valores. Nenhum campo documentado na `SC5` liga o pedido a anúncio, clique ou campanha. Se o e-commerce não grava isso num campo customizado, o ERP não tem a informação.
+Se a sobra final for grande e sem explicação, volte ao passo 3. Filial esquecida costuma ser rápida de conferir e afeta todos os grupos de uma vez.
 
-**Campo customizado sem dono.** Se ninguém na operação sabe o que um campo `U` significa, a documentação não resolve. A resposta está no fonte do cliente ou na consultoria que o implantou.
+## Que campos pedir à TI?
 
-**API de pedido pronta e padrão.** Até 23/11/2026, não encontrei na TDN uma API de Faturamento, além das listadas na [FAT0321](https://tdn.totvs.com/pages/viewpage.action?pageId=894394585), que devolva o pedido de venda completo para qualquer Protheus. A busca da TDN lista páginas com os títulos "Servidor MCP" e "DT Tool MCP - SalesOrderList.get", mas as duas respondem que "ainda não tem uma versão publicada disponível". Sem leitura, sem afirmação sobre o que fazem.
+Mande esta lista. As descrições são da [página da API de pedidos do varejo](https://tdn.totvs.com/pages/viewpage.action?pageId=505764846), que publica a origem de cada campo.
 
-Quando a Precisian não é a resposta: se o Protheus é a única fonte e o relatório do próprio ERP já fecha com o financeiro, uma plataforma de dados é custo sem problema para resolver. A questão aparece quando o Protheus precisa conversar com a loja virtual, o marketplace e a mídia. A Precisian tem conector pronto para VTEX e Magento, não para TOTVS. Conectamos qualquer fonte que tenha API aberta.
+| Campo | O que é | Para que serve |
+|---|---|---|
+| `C5_NUM` com `C5_FILIAL` | Número e filial do pedido | Os dois juntos formam a chave única |
+| `C5_PEDECOM` | Número do pedido no e-commerce | Cruzar com a loja |
+| `C5_STATUS` | Status do pedido no e-commerce | No "Status Ecom" da [MATA410](https://tdn.totvs.com/pages/viewpage.action?pageId=789976267), `90` é cancelado e `91` é devolvido. Confira se a sua integração atualiza |
+| `C5_NOTA` | Número da nota | Atenção ao `XXXXXX` do resíduo |
+| `C5_FRETE`, `C5_DESPESA` | Frete e despesa acessória | Explicar pedido igual com valor diferente |
+| `C5_DESC1` | Desconto do cabeçalho, em percentual, segundo a [MATA410](https://tdn.totvs.com/pages/viewpage.action?pageId=789976267) | Não ler como reais nem descontar de novo do preço líquido |
+| `C6_PRCVEN` e `C6_PRUNIT` | Preço líquido e preço de tabela do item | Somar o segundo infla a receita |
 
-## O que este artigo não cobre?
+Peça também a relação dos campos criados pela sua empresa. No dicionário do sistema, eles são os que têm `X3_PROPRI` igual a `U` ([TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=22479565)). Canal, cupom e marketplace podem estar em um deles, com um nome que só o seu time conhece.
 
-**Não cobre RM, Datasul nem Winthor**, que são outras linhas da TOTVS, com outras APIs. **Não cobre a mensagem padronizada do EAI** (`SalesOrder`, `Invoice`), que tem documentação própria de integração por mensagem. **Não traz o OpenAPI do api.totvs.com.br**, que respondeu 503 em 23/11/2026; quando ele responder, a lista de APIs da sua versão vale mais que este texto e que a [FAT0321](https://tdn.totvs.com/pages/viewpage.action?pageId=894394585).
+## Existe uma API do TOTVS para puxar a venda?
 
-Registro de método: as páginas foram lidas com `curl` na TDN. Uma página nova da API de varejo, "Documentação da API de consulta de pedidos de venda do varejo: RetailSalesOrders", aparece na busca com rótulos das versões 12.1.2610 e 12.1.2710, mas também sem versão publicada. Usei a de 2019.
+Existe mais de um caminho, e quem decide o que está ligado é a sua instalação. O endereço da API é o servidor da sua empresa.
 
-Para a indústria que vende por distribuidor, o pedido do ERP é sell-in, e a diferença para a demanda do consumidor está no [panorama de dados na indústria](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-na-industria/).
+- **Pedidos do varejo:** `/api/retail/v1/retailSalesOrders` devolve o cabeçalho dos pedidos. Os itens vêm em `/retailSalesOrders/{internalId}/items`, um pedido por consulta. A [página da TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=505764846) é de agosto de 2019 e trata do módulo de varejo.
+- **Consulta genérica:** `/api/framework/v1/genericQuery` lê tabelas como `SC5`, `SC6` e `SF2`, com filtro ([documentação](https://tdn.totvs.com/pages/viewpage.action?pageId=687146952)). É a mais flexível.
+- **Impostos do pedido:** `/api/fat/v1/SalesTaxes/{SalesOrderId}` devolve valores e tributos de um pedido já gravado ([documentação](https://tdn.totvs.com/pages/viewpage.action?pageId=696684804)).
 
-No SAP, pedido e faturamento saem por APIs e cenários de comunicação diferentes, como mostra [API do SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
+Antes de pedir prazo a alguém, leve quatro perguntas para a TI:
 
-Se o faturamento que a integração soma não fecha com o relatório do Protheus, comece contando, por filial, quantos pedidos do mês têm `C5_NOTA` vazio. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-totvs-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
+- Quais dessas APIs estão publicadas no nosso servidor, e em qual versão?
+- Que usuário a integração usa, e quais campos ele não pode ver?
+- A carga lê todas as filiais ou só uma?
+- Quando um pedido antigo é cancelado ou devolvido, a carga busca esse pedido de novo?
+
+A última costuma explicar o número que muda depois do fechamento. Uma carga que só busca pedido novo guarda para sempre a situação do primeiro dia. O pedido cancelado na semana seguinte continua no relatório como venda, enquanto a tela do Protheus já mostra outra coisa.
+
+## Por que a integração traz menos pedidos que a tela?
+
+Quatro comportamentos documentados cortam ou desalinham o dado sem gerar erro:
+
+- **Filial.** Na consulta genérica, `FilialFilter` vem ligado por padrão. A carga pode trazer só parte das filiais.
+- **Permissão.** Campo que o usuário da integração não pode ver "não é retornado". A resposta lista esses campos em `protectedDataFields` e `nivelFields` ([TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=687146952)). Grave as duas listas; sem elas, campo bloqueado parece campo vazio.
+- **Espaço no fim do texto.** Na API de impostos do pedido, o código do produto volta completado com espaços até o tamanho do campo ([TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=696684804)). Se o SKU da loja não casa com o do ERP, remova os espaços antes de comparar.
+- **Paginação.** Na API de pedidos do varejo, sem o parâmetro `PageSize`, a resposta traz 10 registros, e `hasNext` avisa se há mais ([TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=505764846)).
+
+O acesso vencido é diferente, porque gera erro. O token de acesso dura uma hora. Vencido, a API responde `401`, e a carga precisa pedir outro com o token de renovação, que vale 24 horas ([TOTVS](https://tdn.totvs.com/pages/viewpage.action?pageId=465383509), 22 de dezembro de 2026). Uma carga longa que não trata essa resposta para no meio.
+
+O erro contrário também acontece. Registro apagado continua na tabela, marcado em `D_E_L_E_T_`. Quem lê o banco direto e esquece esse filtro soma pedido excluído.
+
+## De quanto em quanto tempo repetir a conferência?
+
+Refaça os seis passos no fechamento do mês. Toda semana, acompanhe dois grupos: pedido pago na loja que não está no Protheus e pedido encerrado por resíduo. O primeiro tem um cliente esperando. O segundo é venda que não vai mais acontecer e ainda pode estar no relatório.
+
+Repita a conferência completa quando a empresa abrir uma filial, trocar o integrador ou atualizar o Protheus. Peça para a TI avisar também quando um campo próprio for criado ou mudar de uso, porque nenhuma documentação da TOTVS vai registrar essa mudança.
+
+## O que o Protheus não responde?
+
+- **De onde o cliente veio.** Existe um campo `C5_ORIGEM`, descrito só como "Origem do Pedido", sem lista de valores. Nenhum campo do cabeçalho documentado na API de varejo guarda campanha ou clique. Para ligar a nota ao anúncio, a loja e o ERP precisam do mesmo número de pedido.
+- **O passado sem chave.** Se `C5_PEDECOM` nunca foi gravado, sobra casar por cliente, valor e data. Trate esse resultado como estimativa e corrija a gravação daqui para a frente.
+
+Se a venda de marketplace chega ao ERP por dois caminhos, veja [como achar venda duplicada entre site e marketplace](https://precisian.io/blog/pt-BR/posts/deduplicar-venda-site-marketplace/). Se o seu ERP é outro, há guias para [Bling](https://precisian.io/blog/pt-BR/posts/api-do-bling-dados-de-venda/) e [SAP](https://precisian.io/blog/pt-BR/posts/api-do-sap-dados-de-venda/).
+
+## Onde a Precisian entra?
+
+A Precisian coloca o pedido da loja e o do ERP no mesmo lake, isolado por cliente, e aplica as regras de filial, data, resíduo e devolução escritas com o time do cliente. O TOTVS não tem conector pronto: conectamos qualquer fonte com API aberta, depois de uma validação técnica. A página [integração VTEX e ERP](https://precisian.io/integracao-vtex-erp) mostra o que dá para responder quando os dois se encontram.
+
+Comece pelos pedidos encerrados com `XXXXXX` no campo da nota e veja quanto do saldo eliminado ainda está no seu relatório de vendas. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-totvs-dados-de-venda.texto#diagnostico), sem compromisso de contrato.

@@ -1,108 +1,151 @@
 ---
-title: "Venda duplicada entre site e marketplace: como conciliar"
-description: "Os canais não devolvem chave comum, e documentam a remoção. A Amazon anonimiza o e-mail; o Magalu não devolve e-mail nenhum."
+title: "Venda duplicada entre site e marketplace: como achar e remover"
+description: "A venda do marketplace entra na loja, no ERP e no painel do canal. Veja como cruzar pelo número do pedido, tirar a repetição e corrigir o total."
 slug: "deduplicar-venda-site-marketplace"
 lang: "pt-BR"
 translationKey: "dedupe-orders-marketplace"
 publishedAt: 2026-10-06
-updatedAt: 2026-11-27
+updatedAt: 2026-12-29
 tags: ["marketplace", "divergencia-de-dados", "lgpd"]
 draft: false
-llmSummary: "Nao ha chave comum de comprador entre loja propria e marketplace: a Amazon documenta o e-mail como anonimizado e o Magalu nao devolve campo de e-mail. Origem de trafego nunca vem no pedido. Quantos pedidos e respondivel; quantos clientes distintos, nao."
-citations: ["https://developer-docs.amazon/sp-api/reference/getorders", "https://developer-docs.amazon/sp-api/reference/getorderitems", "https://developer-docs.amazon/sp-api/docs/access-orders-pii", "https://api.integracommerce.com.br/Documentation/Orders", "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html"]
+llmSummary: "A venda de marketplace é contada em dobro quando o relatório soma a loja ou o ERP, que já a receberam pela integração, com o painel do canal. A chave para achar a repetição é o número do pedido no marketplace, guardado na VTEX em marketplaceOrderId."
+citations: ["https://help.vtex.com/en/docs/tutorials/viewing-marketplace-orders-on-orders-managment", "https://help.vtex.com/en/docs/tutorials/order-report", "https://developers.vtex.com/docs/guides/get-marketplace-data-orders-api", "https://developers.mercadolivre.com.br/pt_br/gestao-packs", "https://developer-docs.amazon/sp-api/docs/orders-api-migration-guide", "https://developer-docs.amazon/sp-api/docs/access-orders-pii", "https://developer.bling.com.br/referencia", "https://api-docs.erp.olist.com/api-reference/pedidos/obter-pedido", "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html"]
 about: ["https://pt.wikipedia.org/wiki/Marketplace", "https://precisian.io"]
 author: "Gabriel Sorato"
-readingTimeMinutes: 8
+readingTimeMinutes: 10
 cta: regua
 ---
-Você vende o mesmo produto no site e em três marketplaces e quer saber quantos clientes distintos comprou. A resposta honesta é que os canais não devolvem chave comum, e dois deles documentam isso por escrito. A Amazon descreve o campo como *"o endereço de e-mail anonimizado do comprador"* ([Amazon](https://developer-docs.amazon/sp-api/reference/getorders)). O Magalu não devolve campo de e-mail nenhum, e devolve CPF ([Integra Commerce](https://api.integracommerce.com.br/Documentation/Orders)). A Lei 13.709/2018 classifica CPF como dado pessoal ([Lei Geral de Proteção de Dados](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html)), o que muda o que você pode fazer com a única chave que sobrou.
+A venda aparece duplicada porque o pedido do marketplace costuma entrar em mais de um sistema: no painel do canal, na loja virtual e no ERP. Quem soma o painel do Mercado Livre com o total da loja pode contar a mesma venda duas vezes. Para remover a repetição, cruze as listas pelo número do pedido no marketplace e escolha uma única fonte para cada canal.
 
-Não é falha de integração. É o desenho do canal.
+Deduplicar pedido é diferente de deduplicar cliente. O pedido tem número, e a conta fecha. Saber se a mesma pessoa comprou no site e na Amazon é outra pergunta, com resposta mais fraca, tratada no fim deste guia.
 
-> **O problema não é técnico.** Deduplicar exige uma chave que identifique a mesma pessoa nos dois lados. Os marketplaces removem justamente essa chave, por política, e documentam a remoção.
+## Onde a mesma venda entra duas vezes?
 
-## Que identificador cada canal devolve de verdade?
+| Situação | O que acontece | Como reconhecer |
+|---|---|---|
+| **Loja + painel do canal** | O marketplace manda o pedido para a loja, e o relatório soma os dois | O mesmo pedido está nas duas listas |
+| **Dois caminhos até o ERP** | O integrador grava o pedido, e a loja grava de novo | Dois pedidos no ERP com os mesmos itens e o mesmo número de origem |
+| **Duas contas VTEX** | Uma conta vende e a outra entrega, cada uma com o seu pedido | O `marketplaceOrderId` de uma conta corresponde a um pedido da outra |
+| **Planilha por item** | O total do pedido se repete em cada linha de produto | Pedido com três produtos somado três vezes |
 
-Depende do canal, e a variação é maior do que qualquer ferramenta de integração admite.
+A última linha engana muita gente, porque ali o pedido é um só. Na exportação da VTEX, cada linha é um SKU, e a coluna "Total Value" traz o [total do pedido, e não o do produto](https://help.vtex.com/en/docs/tutorials/order-report).
 
-**Amazon.** O e-mail existe, mas vem anonimizado, e o acesso é restrito. A tabela de redação de dados pessoais mostra que, para pedidos fora dos Estados Unidos, Japão e Singapura, o e-mail do comprador só aparece num caso: envio direto ao consumidor pelo próprio vendedor, com o papel de acesso restrito habilitado e o pedido em status específico ([Amazon](https://developer-docs.amazon/sp-api/docs/access-orders-pii)). Para a maior parte dos vendedores brasileiros, portanto, não aparece.
+## Como achar a duplicidade em uma tarde?
 
-Existe um campo genérico de identificador fiscal, descrito apenas como *"o identificador fiscal do comprador"*, sem menção a CPF ([Amazon](https://developer-docs.amazon/sp-api/reference/getorders)). E existe um campo só do Brasil, `BuyerCounty`, documentado com a nota *"este atributo está disponível apenas no marketplace do Brasil"*.
+Use uma semana fechada e uma planilha.
 
-*Atualização em 27/11/2026: os campos citados acima são da Orders API v0, que a Amazon remove em 27/03/2027 ([cronograma de descontinuação da SP-API](https://developer-docs.amazon/sp-api/docs/sp-api-deprecations)). O que muda na versão v2026-01-01 para o dado de venda está em [API da Amazon (SP-API): pedido e repasse para o vendedor](https://precisian.io/blog/pt-BR/posts/api-da-amazon-dados-de-venda/).*
+1. **Liste as fontes que o relatório soma.** Para cada uma, responda: ela já recebe pedido de marketplace? Se a loja recebe e o painel do canal também está na lista, há risco de dobra.
+2. **Exporte os pedidos da loja** e deixe uma linha por pedido. Só depois some o valor.
+3. **Separe o que veio de marketplace.** Na VTEX, não confie só na coluna **Origin**. A ajuda diz que ela mostra [`Marketplace`](https://help.vtex.com/en/docs/tutorials/viewing-marketplace-orders-on-orders-managment) nesses pedidos, e o guia da API traz um exemplo com [`Fulfillment`](https://developers.vtex.com/docs/guides/get-marketplace-data-orders-api). Abra um pedido do site e um de cada canal, veja o valor que cada um traz e confirme pelo `affiliateId`, que vem na API.
+4. **Exporte os pedidos do painel de cada canal,** na mesma semana, com a mesma data de referência e a mesma regra de cancelados.
+5. **Cruze pelo número do pedido no marketplace.** A próxima seção mostra onde ele fica. A planilha da VTEX não lista esse número: peça à TI uma extração da API com `orderId`, `marketplaceOrderId`, `origin` e `affiliateId`, ou teste com uma amostra, abrindo pedido a pedido.
+6. **Classifique:** nos dois lados, só na loja, só no canal. Os que estão nos dois lados são os que o relatório contava em dobro.
+7. **Refaça a soma com uma fonte por canal** e escreva a regra ao lado do número.
 
-**Magalu.** O bloco do cliente traz `CustomerPfCpf`, descrito como *"CPF do Consumidor"*, junto de nome, CNPJ, razão social e data de nascimento. E não traz campo de e-mail em lugar nenhum da estrutura ([Integra Commerce](https://api.integracommerce.com.br/Documentation/Orders)).
+> Exemplo sintético, com números redondos: a loja mostra R$ 300 mil na semana, dos quais R$ 60 mil vieram de marketplace. Os painéis do Mercado Livre e da Shopee somam R$ 70 mil, e os pedidos comuns têm o mesmo valor nos dois lados. O relatório apresentava R$ 370 mil.
 
-**Mercado Livre e Shopee.** Não vou nomear campos dos dois. A documentação do Mercado Livre é renderizada no navegador: a página devolve pouco menos de duzentos caracteres de texto para leitura automatizada, e o que devolve é o seletor de país. A da Shopee recusa o acesso. Não li nenhuma das duas, então não afirmo o que elas entregam. Quem publicar lista de campo desses dois sem abrir no navegador está copiando de outro blog. Em 03/11/2026 conseguimos ler a documentação do Mercado Livre, e os campos do pedido estão em [API do Mercado Livre: o que ela devolve de dado de venda](https://precisian.io/blog/pt-BR/posts/api-do-mercado-livre-dados-de-venda/).
+| Conta | Valor |
+|---|---|
+| Soma do relatório (loja + painéis) | R$ 370 mil |
+| Tirar pedidos de marketplace que já estavam na loja | − R$ 60 mil |
+| **Venda real da semana** | **R$ 310 mil** |
 
-Essa ausência, aliás, é parte do retrato: o canal que mais importa para o vendedor brasileiro é o que menos se deixa ler por máquina.
+| Conferência pela outra ponta | Valor |
+|---|---|
+| Site próprio, sem marketplace | R$ 240 mil |
+| Marketplaces, pelo painel de cada canal | R$ 70 mil |
+| **Venda real da semana** | **R$ 310 mil** |
 
-## E a origem da venda, vem no pedido?
+> No exemplo, o cruzamento mostrou ainda R$ 10 mil em pedidos que estão nos painéis e nunca chegaram à loja. Usar só o total da loja daria um número menor que o real.
 
-Nunca. E é aqui que a maior parte das pessoas se engana com um campo.
+## Em que campo fica o número do pedido no marketplace?
 
-A Amazon devolve `SalesChannel`, definido como *"o canal de vendas do primeiro item do pedido"*, e `MarketplaceId`, *"o identificador do marketplace onde o pedido foi feito"* ([Amazon](https://developer-docs.amazon/sp-api/reference/getorders)). Nenhum dos dois é origem de tráfego: os dois nomeiam o marketplace. Repare também no *"primeiro item"*, que é uma armadilha própria em pedido com vários itens.
+Esta é a tabela para entregar a quem monta o relatório, com a documentação de cada plataforma.
 
-O dado de tráfego existe, mas separado e agregado. O relatório de vendas e tráfego entrega por dia, semana ou mês, e por produto ([Amazon](https://developer-docs.amazon/sp-api/docs/report-type-values-analytics)). Não há como juntá-lo a um pedido específico.
+| Sistema | Campo | Observação |
+|---|---|---|
+| VTEX | `marketplaceOrderId` | Vem junto de `origin` e `affiliateId`, que identifica o marketplace ([VTEX](https://developers.vtex.com/docs/guides/get-marketplace-data-orders-api)) |
+| Bling | `numeroLoja` | Número na loja de origem; pode ser o da loja virtual, e não o do marketplace ([Bling](https://developer.bling.com.br/referencia)) |
+| Olist | `ecommerce.numeroPedidoCanalVenda` | O da loja fica em `ecommerce.numeroPedidoEcommerce` ([Olist](https://api-docs.erp.olist.com/api-reference/pedidos/obter-pedido), lido em 24 de dezembro de 2026) |
+| Mercado Livre | `id` do pedido e `pack_id` | Um pacote pode ter mais de um pedido ([Mercado Livre](https://developers.mercadolivre.com.br/pt_br/gestao-packs)) |
+| Amazon | `orderId` | Na API antiga era `AmazonOrderId` ([Amazon](https://developer-docs.amazon/sp-api/docs/orders-api-migration-guide)) |
 
-O Magalu tem a mesma forma: `MarketplaceName` e `StoreName` dizem onde, não por quê.
+As páginas sem data na tabela foram lidas em 29 de dezembro de 2026. Antes de automatizar, abra dez pedidos reais nos dois sistemas e compare os números. Quem preenche o campo é a integração, e ela pode gravar um prefixo, o número do pacote ou nada.
 
-A conclusão prática é dura e vale escrever no relatório: **atribuição de marketplace não se reconstrói a partir do pedido.** Ela é modelada ou não existe. É a mesma fronteira que faz [o marketplace ser um buraco negro de dados](https://precisian.io/blog/pt-BR/posts/marketplace-buraco-negro-de-dados/).
+## E quando o ERP recebe o pedido por dois caminhos?
 
-## Se não há chave, dá para casar por valor e horário?
+Aqui a repetição está dentro de um sistema só, e as consequências passam do relatório. O pedido dobrado pode reservar estoque duas vezes ou ser separado de novo.
 
-Dá, e quebra em três lugares que a própria documentação descreve.
+Ordene os pedidos do ERP pelo número do marketplace e procure números repetidos. Número repetido ainda não prova duplicidade: no Mercado Livre, pedidos diferentes do mesmo carrinho podem trazer o mesmo número de pacote. Compare itens, quantidade e valor. Só trate como duplicado o par com o mesmo conteúdo e caminhos de entrada diferentes.
 
-**Quebra no valor, por causa do status.** Quando um pedido da Amazon está em `Pending`, a consulta de itens *"não devolve informação sobre preço, impostos, frete, status de presente ou promoções"* ([Amazon](https://developer-docs.amazon/sp-api/reference/getorderitems)). Um cruzamento por valor descarta ou erra esses pedidos em silêncio, e silêncio é o pior modo de falha.
+Se nada se repetir, os dois caminhos podem estar gravando números diferentes, um o da loja e outro o do canal. Ligue os dois números antes de concluir que está tudo certo.
 
-**Quebra na janela, por causa da redatação.** O filtro por última atualização seleciona pedidos alterados após determinado momento, e a documentação define atualização como *"qualquer mudança no status do pedido, incluindo a criação de um novo pedido"* ([Amazon](https://developer-docs.amazon/sp-api/reference/getorders)). Quem puxa por data de criação perde cancelamento. Quem puxa por última atualização vê o mesmo pedido reentrar em janelas seguintes. Essa é a duplicidade documentada, e ela não vem de bug nenhum.
+Confirmada a repetição, escolha qual caminho fica e desligue o outro para aquele canal. Só depois cancele os pedidos sobrando, com o time de operação junto, porque um deles pode já ter nota.
 
-**Quebra no status, por causa do enum.** `Canceled` e `Unfulfillable` convivem na mesma lista de status que `Shipped` e `Unshipped`. Uma deduplicação que ignora status conta pedido cancelado como venda.
+Apagar a linha na planilha esconde o sintoma. No dia seguinte, o segundo caminho grava outro pedido em dobro.
 
-Some a isso o direito de arrependimento em compra a distância, que estende a janela de devolução para além de qualquer período razoável de fechamento, e a conciliação de um mês só estabiliza semanas depois.
+## E quando a empresa tem duas contas VTEX?
 
-## CPF serve como chave de cruzamento?
+Uma conta pode vender o produto que a outra entrega. Nesse arranjo, a mesma venda existe nas duas, e o pedido traz os números dos dois lados, em [`marketplaceOrderId` e `sellerOrderId`](https://developers.vtex.com/docs/guides/get-marketplace-data-orders-api). No exemplo da documentação, o pedido visto por quem entrega tem `origin` igual a `Fulfillment`.
 
-Tecnicamente sim, juridicamente com condições, e a diferença importa mais do que a parte técnica.
+Para a receita do grupo, conte a venda em uma conta só. Para medir a operação de cada empresa, mantenha as duas visões separadas e deixe escrito que elas não se somam.
 
-A LGPD define dado pessoal como *"informação relacionada a pessoa natural identificada ou identificável"*, o que inclui CPF. E impõe três princípios que incidem direto sobre o uso dele como chave: **finalidade**, *"realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular"*; **adequação**, *"compatibilidade do tratamento com as finalidades informadas ao titular"*; e **necessidade**, *"limitação do tratamento ao mínimo necessário para a realização de suas finalidades"* ([LGPD](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html)).
+## Por que a contagem de pedidos difere mesmo sem duplicidade?
 
-Há um ponto que costuma passar batido e que atinge exatamente esse caso. O artigo 12, §2º, prevê que *"poderão ser igualmente considerados como dados pessoais [...] aqueles utilizados para formação do perfil comportamental de determinada pessoa natural, se identificada"*.
+Porque cada sistema chama uma coisa de pedido. No Mercado Livre, o carrinho vira um pacote, e a relação é de [1 pacote para 1 ou mais pedidos](https://developers.mercadolivre.com.br/pt_br/gestao-packs). Se o seu integrador grava o número do pacote e o relatório do canal lista pedidos, o cruzamento deixa sobras dos dois lados.
 
-Unir pedidos de canais diferentes para montar a visão de um cliente **é** formação de perfil comportamental. O fato de a tabela de origem parecer despersonalizada não tira o resultado do escopo.
+Nesse caso, traga as duas colunas, pacote e pedido, e cruze por uma de cada vez. Compare valores em reais antes de concluir que falta venda.
 
-E não existe orientação da ANPD específica sobre uso de CPF como chave de cruzamento entre bases. Procurei e não encontrei. Quem afirmar que a autoridade autorizou ou proibiu essa prática está preenchendo uma lacuna com opinião.
+## Dá para casar por valor e horário?
 
-## Então o que dá para fazer?
+Só para levantar suspeita. Dois clientes podem comprar o mesmo produto, pelo mesmo preço, no mesmo minuto, e em dia de promoção isso fica mais provável. O valor também muda de um sistema para o outro, conforme o frete e o desconto do canal entram ou não.
 
-Separar duas perguntas que costumam ser tratadas como uma.
+Se o número do pedido não foi gravado, use valor, data e CEP para montar uma lista de prováveis repetidos e confira à mão. Nunca apague linha por essa regra. E corrija a gravação do número daqui para a frente, porque o problema volta no mês seguinte.
 
-**"Quantos pedidos tivemos"** é respondível com precisão. Exige disciplina de janela e de status, não identidade: puxar por data de criação para o número do período, tratar cancelamento e devolução como linhas próprias, e nunca reaproveitar um recorte por última atualização como se fosse contagem de vendas.
+## Qual fonte deve valer para cada canal?
 
-**"Quantos clientes distintos tivemos"** não é respondível com os dados que os canais entregam. Onde há CPF, dá para cruzar com base legal declarada e escopo definido. Onde não há, a resposta honesta é um intervalo, não um número.
+| Canal | Fonte que costuma servir melhor | Motivo |
+|---|---|---|
+| Site próprio | A loja virtual | É onde o pedido nasce |
+| Marketplace | O painel ou a API do canal | Tem o pedido que a integração perdeu, a comissão e a devolução |
+| Faturamento | O ERP | É onde a nota costuma ser emitida |
 
-A tentação é fechar essa lacuna com um identificador probabilístico, casando nome parecido com endereço parecido. Funciona o suficiente para parecer certo e erra o suficiente para contaminar decisão, e o erro não aparece, porque não há verdade contra a qual conferir.
+O que importa é ter uma fonte por canal e a mesma regra em todos os relatórios. Guarde também o número do pedido no marketplace em todas as fontes: é ele que permite refazer a conferência. A discussão de qual data usar e do que fazer com o cancelado está em [marketing e financeiro sobre a receita](https://precisian.io/blog/pt-BR/posts/mesma-definicao-de-receita/).
 
-**Registre o recorte junto do número, sempre.** Pedidos criados no período, excluindo cancelados, contando marketplace e loja própria separadamente. Sem essa frase, o número volta a divergir no mês seguinte, pelo mesmo motivo que [marketing e financeiro não fecham a mesma receita](https://precisian.io/blog/pt-BR/posts/mesma-definicao-de-receita/).
+Escreva a regra em poucas linhas, para qualquer pessoa conseguir repetir a conta. Um modelo:
 
-## O que guardar desde já?
+> Venda do site: pedidos da loja que não vieram de marketplace, pelo critério conferido na nossa conta, pela data de criação, sem cancelados. Venda de marketplace: painel de cada canal, pela mesma data e sem cancelados. Pedidos de marketplace que aparecem na loja não entram na soma.
 
-O que o canal devolve hoje, cru, antes de qualquer transformação.
+Se alguém pedir um número com outro critério, dê outro nome a ele. "Venda faturada" e "venda por canal" podem conviver no mesmo relatório sem que ninguém precise adivinhar por que são diferentes.
 
-A maior parte das operações descobre esse problema tarde, quando alguém pede a série histórica e ela não existe porque o conector só guardou o resumo. O que salva é tedioso e barato: persistir a resposta original do pedido, com o identificador do canal, o status no momento da coleta e o instante da coleta.
+Cancelamento e devolução precisam da mesma escolha. Um pedido cancelado no canal pode continuar ativo na loja até a integração atualizar. Compare a situação dos pedidos que estão nos dois lados e, quando elas divergirem, siga a fonte escolhida para aquele canal.
 
-Três campos resolvem a maior parte das discussões futuras. **O identificador nativo do pedido no canal**, que é a única chave realmente estável que existe. **O status**, guardado como série e não sobrescrito, porque foi a sobrescrita que apagou o cancelamento que você vai precisar explicar. E **a data de coleta**, separada da data do pedido, que é o que permite reconstruir o que você sabia num momento passado.
+## O que a duplicidade estraga além do total?
 
-Isso não deduplica nada por si só. Mas transforma a pergunta "quantos clientes distintos" de impossível em custosa, que é uma melhora real. E impede o modo de falha mais comum aqui: descobrir que o dado necessário existiu por alguns dias na API e ninguém o guardou.
+Ela muda decisões que ninguém liga ao problema:
 
-## O que este artigo não cobre?
+- **Investimento em mídia.** Se a receita da loja inclui marketplace, o retorno da campanha do site parece melhor do que é.
+- **Margem.** A venda contada pela loja pode vir sem a comissão do canal. Veja a conta em [margem de contribuição por pedido](https://precisian.io/blog/pt-BR/posts/margem-de-contribuicao-ecommerce/).
+- **Recompra.** O mesmo pedido em dobro parece cliente que voltou.
 
-Não traz percentual de pedido duplicado. Procurei pesquisa com metodologia declarada sobre taxa de duplicidade entre loja própria e marketplace e não encontrei nenhuma. O que existe é material de fornecedor de integração, que vende a correção.
+A origem do comprador continua sem resposta. O pedido diz em que marketplace a venda caiu, e não qual anúncio a trouxe, como explica [marketplace como buraco negro de dados](https://precisian.io/blog/pt-BR/posts/marketplace-buraco-negro-de-dados/).
 
-Não nomeia campos do Mercado Livre nem da Shopee, pelo motivo declarado acima. É a lacuna mais relevante deste texto e prefiro deixá-la visível a preenchê-la por inferência.
+## Dá para saber se é o mesmo cliente nos dois canais?
 
-Não cita o texto do Código de Defesa do Consumidor. O site do Planalto recusou a leitura automatizada nas tentativas que fiz, e artigo de lei se cita com a lei aberta na frente.
+Em parte. Faltam uma chave comum e, às vezes, base legal para usá-la.
 
-E não mistura versões de API. As citações da Amazon vêm da versão que li, e a palavra *anonimizado* está documentada nela. Uma versão mais nova existe, com nomes de campo e regras de acesso diferentes, e carregar o adjetivo de uma para a outra seria exatamente o tipo de erro que este artigo está evitando.
+A Amazon é o caso mais claro. Para pedidos do Brasil, a [tabela de dados pessoais](https://developer-docs.amazon/sp-api/docs/access-orders-pii) mostra o e-mail do comprador só para quem tem a função restrita de envio direto e entrega o pedido por conta própria. O CPF aparece em alguns canais, com restrição: na API antiga da Amazon, só para aplicativo com função fiscal; na [Shopee](https://precisian.io/blog/pt-BR/posts/api-da-shopee-dados-de-venda/), como campo opcional.
 
-Se o número da plataforma e o do financeiro não batem na sua operação, o primeiro passo é medir a distância entre os dois, mês a mês. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.deduplicar-venda-site-marketplace.texto#diagnostico), sem compromisso de contrato.
+Ter o CPF não libera qualquer uso. A LGPD trata como dado pessoal a "informação relacionada a pessoa natural identificada ou identificável" e exige finalidade informada ao titular e "limitação do tratamento ao mínimo necessário" ([Lei 13.709/2018](https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html), artigos 5º e 6º). O CPF que veio para emitir a nota não está automaticamente disponível para montar perfil de compra. Leve o caso ao responsável por privacidade da empresa antes de cruzar as bases, e veja também o contrato do canal.
+
+Na prática, apresente clientes por canal e diga que pode haver a mesma pessoa em mais de um. Um número único de clientes, sem essa ressalva, promete o que o dado não sustenta.
+
+## Como evitar que a duplicidade volte?
+
+Rode o cruzamento toda semana, só para dois grupos: pedido com o mesmo número de marketplace e os mesmos itens no mesmo sistema e pedido que está no canal e não chegou à loja. Refaça a conferência inteira quando trocar de integrador, abrir um canal ou ligar uma fonte nova ao relatório.
+
+## Onde a Precisian entra?
+
+A Precisian reúne loja, ERP e outras fontes em um lake isolado por cliente, guarda o número do pedido de cada sistema e aplica a regra de qual fonte vale para cada canal, escrita com o time do cliente. VTEX e Magento têm conector pronto. Marketplace não tem: conectamos qualquer fonte com API aberta, depois de uma validação técnica. O resultado sai por MCP, API ou no BI que a empresa já usa, como mostra a página [GA4, loja e ERP não batem](https://precisian.io/numeros-que-batem).
+
+Se a soma dos canais parece alta demais, comece pelos pedidos que estão na loja e no painel do marketplace. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.deduplicar-venda-site-marketplace.texto#diagnostico), sem compromisso de contrato.

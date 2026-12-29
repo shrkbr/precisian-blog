@@ -1,153 +1,153 @@
 ---
-title: "API do Bling: por que o pedido vem sem item, taxa e nota"
-description: "A API v3 do Bling lista pedidos sem itens, taxas nem nota: isso exige GET /pedidos/vendas/{id}. E sem filtro, a busca de NF-e omite as canceladas."
+title: "API do Bling: por que a venda não bate com a nota e com a loja"
+description: "Cancelado, data e canal mudam a venda do Bling. Veja como conferir pela tela, o que a API v3 omite e por que a busca de notas vem incompleta."
 slug: "api-do-bling-dados-de-venda"
 lang: "pt-BR"
 translationKey: "api-do-bling-dados-de-venda"
 publishedAt: 2026-11-11
+updatedAt: 2026-12-29
 tags: ["erp", "integracao", "divergencia-de-dados", "ecommerce"]
 draft: false
-llmSummary: "Segundo a especificação OpenAPI da API v3 do Bling (lida em 11/11/2026), GET /pedidos/vendas devolve o pedido sem itens, taxas de marketplace nem nota; isso exige GET /pedidos/vendas/{idPedidoVenda}. O limite é de 3 requisições por segundo e 120.000 por dia, por conta."
-citations: ["https://developer.bling.com.br/referencia", "https://developer.bling.com.br/limites", "https://developer.bling.com.br/boas-praticas", "https://developer.bling.com.br/aplicativos", "https://developer.bling.com.br/webhooks", "https://developer.bling.com.br/changelogs", "https://developer.bling.com.br/mcp-server"]
+llmSummary: "Na API v3 do Bling, a listagem de pedidos não traz item, taxa de marketplace nem nota, e a busca de NF-e sem filtro omite canceladas e notas de entrada e só vê os últimos 30 dias. Por isso a venda do Bling diverge da loja e das notas emitidas."
+citations: ["https://developer.bling.com.br/referencia", "https://developer.bling.com.br/changelogs", "https://developer.bling.com.br/limites", "https://developer.bling.com.br/boas-praticas", "https://developer.bling.com.br/webhooks", "https://developer.bling.com.br/mcp-server", "https://ajuda.bling.com.br/hc/pt-br/articles/45657048389527-Relat%C3%B3rio-de-vendas-como-consultar-e-analisar-suas-vendas-no-Bling"]
 about: ["https://pt.wikipedia.org/wiki/Planejamento_de_recursos_empresariais", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 10
 cta: regua
 ---
-A API v3 do Bling devolve o pedido de venda em duas profundidades: a listagem `GET /pedidos/vendas` traz número, data, total, cliente e situação, mas não traz itens, frete, taxas de marketplace nem o ID da nota. Esses dados exigem uma chamada por pedido, em `GET /pedidos/vendas/{idPedidoVenda}`. O limite publicado é de 3 requisições por segundo e 120.000 por dia, contado para a conta inteira ([referência da API](https://developer.bling.com.br/referencia) e [limites](https://developer.bling.com.br/limites), lidos em 11 de novembro de 2026).
+A venda do Bling não bate com a loja quando os dois somam canais, datas ou situações diferentes. Com a nota fiscal há um motivo a mais: na API v3, a busca de notas sem filtro deixa de fora as canceladas e as de entrada e só considera os últimos 30 dias ([referência](https://developer.bling.com.br/referencia) e [histórico de versões](https://developer.bling.com.br/changelogs), lidos em 29 de dezembro de 2026). Dá para separar as causas pela tela do Bling, antes de mexer na integração.
 
-Em outubro escrevi que [não tinha conseguido ler os campos de pedido do Bling](https://precisian.io/blog/pt-BR/posts/o-que-o-erp-devolve-de-dado-de-venda/): a página de referência renderiza no navegador. Desta vez li a especificação OpenAPI que a própria página carrega (título "Bling API", versão `3.0`, servidor `https://api.bling.com.br/Api/v3`). Todo nome de campo abaixo está escrito como aparece nela.
+A primeira metade deste guia é para quem cuida da loja. A segunda é para entregar a quem cuida da API.
 
-> **No Bling, comissão de marketplace, custo de frete, imposto destacado e nota fiscal moram no detalhe do pedido ou em outro recurso.** Quem soma só a listagem mede faturamento bruto.
+## O que faz a venda do Bling divergir?
 
-## Qual é o sintoma?
+| Causa | O que você vê | Onde conferir |
+|---|---|---|
+| **Canal** | Bling acima da loja | Marketplace e balcão somados com o site |
+| **Cancelado** | Dois relatórios do Bling com totais diferentes | Filtro de situação do pedido |
+| **Data** | Diferença que inverte no mês seguinte | Data do pedido em um lado, faturamento no outro |
+| **Nota fora da busca** | Menos notas que pedidos faturados | Filtros de data, situação e tipo na busca de notas |
+| **Frete e desconto** | Mesmo pedido, valor diferente | Se o total da loja inclui os dois |
+| **Taxa vazia** | Margem calculada pela API alta demais no marketplace | Comissão que ninguém gravou no pedido |
 
-A receita que a integração calcula a partir do Bling fica acima do que o financeiro fecha, e a diferença não cabe na comissão que alguém tem de cabeça. Ou o número de notas emitidas no mês não bate com o de pedidos faturados, e os dois parecem certos.
+Canal, cancelado e data são escolha de filtro. A nota fora da busca e a taxa vazia costumam passar despercebidas, porque a integração não acusa erro.
 
-Os dois sintomas costumam ter a mesma origem: a carga leu a listagem e a tratou como o pedido inteiro, ou leu notas sem saber que a busca padrão esconde parte delas.
+## Como conferir pela tela do Bling?
 
-## O que a listagem de pedidos devolve?
+Use um mês fechado. O caminho é **Vendas > Ver relatórios de vendas > Relatório de vendas**, e os nomes abaixo são os da [ajuda do Bling](https://ajuda.bling.com.br/hc/pt-br/articles/45657048389527-Relat%C3%B3rio-de-vendas-como-consultar-e-analisar-suas-vendas-no-Bling), atualizada em 9 de dezembro de 2026. O Bling está liberando um layout novo aos poucos, então a sua tela pode estar um pouco diferente.
 
-Pouco. Segundo o esquema de resposta de `GET /pedidos/vendas`, cada pedido da lista traz:
+1. **Isole a loja.** Em "Detalhes", escolha a sua loja em "Origem com lojas virtuais". Sem isso, o total inclui os outros canais.
+2. **Fixe a data.** Em "Data a ser considerada na consulta", marque a data do pedido. As outras opções são a do faturamento e a prevista.
+3. **Anote o "Total da venda" com o filtro padrão.** O relatório mostra frete, desconto e outras despesas em colunas próprias, então veja se o total da loja também os inclui. A opção "Todas" abre com todas as situações marcadas, menos "Cancelado".
+4. **Marque "Cancelado" e gere de novo.** O que aumentou é o cancelado do período. Veja se a loja o inclui no número dela.
+5. **Desmarque "Cancelado", troque para a data do faturamento e compare com o passo 3.** A diferença pode juntar pedido faturado em outro mês e pedido ainda sem nota.
+6. **Compare o passo 3 com a loja.** O que sobrar precisa ser visto pedido a pedido.
 
-<table>
-<thead><tr><th>Campo</th><th>O que é</th></tr></thead>
-<tbody>
-<tr><td><code>id</code>, <code>numero</code>, <code>numeroLoja</code></td><td>ID interno, número no Bling e número do pedido na loja de origem</td></tr>
-<tr><td><code>data</code>, <code>dataSaida</code>, <code>dataPrevista</code></td><td>Três datas, todas como texto</td></tr>
-<tr><td><code>totalProdutos</code>, <code>total</code></td><td>Soma dos produtos e total do pedido</td></tr>
-<tr><td><code>contato.id</code>, <code>contato.nome</code>, <code>contato.tipoPessoa</code>, <code>contato.numeroDocumento</code></td><td>Cliente, com CPF ou CNPJ ("CNPJ ou CPF", diz a descrição)</td></tr>
-<tr><td><code>situacao.id</code>, <code>situacao.valor</code></td><td>Situação do pedido, sem lista de valores na especificação</td></tr>
-<tr><td><code>loja.id</code>, <code>loja.unidadeNegocio.id</code></td><td>Loja e filial</td></tr>
-</tbody>
-</table>
+No último passo, o relatório de vendas ajuda pouco, porque agrupa por cliente, produto ou vendedor. O Relatório de vendas avançado deixa escolher as colunas: veja se o número do pedido na loja está entre elas. Na API, ele é o campo `numeroLoja`. O roteiro completo do cruzamento está em [venda do ERP não bate com a loja](https://precisian.io/blog/pt-BR/posts/o-que-o-erp-devolve-de-dado-de-venda/).
 
-Ficam de fora da listagem `itens`, `parcelas`, `transporte`, `desconto`, `outrasDespesas`, `tributacao`, `notaFiscal`, `intermediador` e `taxas`. Um ponto a favor do Bling em relação ao que descrevi no Omie: o documento do cliente vem no próprio pedido, no campo `contato.numeroDocumento`.
+> Exemplo sintético, com números redondos: a loja mostra R$ 200 mil no mês, o Bling mostra R$ 212 mil e as notas da loja somam R$ 191 mil.
 
-Os filtros da listagem são os que importam para a carga incremental: `idsSituacoes[]`, `dataInicial` e `dataFinal`, `dataAlteracaoInicial` e `dataAlteracaoFinal` (que aceitam hora desde a versão 310 do [changelog](https://developer.bling.com.br/changelogs)), `idLoja`, `numerosLojas[]` e `idUnidadeNegocio`.
+| Passo | Valor |
+|---|---|
+| Total do Bling, por data do pedido, sem cancelados | R$ 212 mil |
+| Tirar marketplace e balcão | − R$ 15 mil |
+| **Pedidos da loja que estão no Bling** | **R$ 197 mil** |
+| Pedidos pagos na loja que não entraram no Bling | + R$ 3 mil |
+| **Total da loja** | **R$ 200 mil** |
 
-## O que só aparece no detalhe do pedido?
+| Dos pedidos às notas | Valor |
+|---|---|
+| Pedidos da loja que estão no Bling | R$ 197 mil |
+| Tirar pedidos do mês faturados no mês seguinte | − R$ 14 mil |
+| Somar pedidos do mês anterior faturados neste | + R$ 8 mil |
+| **Notas emitidas no mês** | **R$ 191 mil** |
 
-Tudo o que separa faturamento de margem. O esquema de `GET /pedidos/vendas/{idPedidoVenda}` acrescenta:
+> No exemplo, o que pede ação são os R$ 3 mil em pedidos que não chegaram ao Bling. O resto é regra de canal e de data.
 
-<table>
-<thead><tr><th>Campo</th><th>O que a especificação diz</th><th>O que isso muda no número</th></tr></thead>
-<tbody>
-<tr><td><code>itens[].valor</code></td><td>"Valor unitário do item"</td><td>Preço praticado por item</td></tr>
-<tr><td><code>itens[].desconto</code></td><td>"Valor percentual"</td><td>Desconto do item é porcentagem, não reais</td></tr>
-<tr><td><code>desconto.valor</code>, <code>desconto.unidade</code></td><td><code>REAL</code> ou <code>PERCENTUAL</code></td><td>Desconto do pedido pode vir nas duas unidades</td></tr>
-<tr><td><code>transporte.frete</code></td><td>frete do pedido</td><td>Frete cobrado, que não é o custo do frete</td></tr>
-<tr><td><code>taxas.taxaComissao</code></td><td>"Taxa de comissão perante ao total da venda"</td><td>Comissão do marketplace</td></tr>
-<tr><td><code>taxas.custoFrete</code></td><td>"Valor de custo do frete"</td><td>Frete que o vendedor pagou</td></tr>
-<tr><td><code>tributacao.totalICMS</code>, <code>tributacao.totalIPI</code></td><td>totais de imposto</td><td>Só ICMS e IPI aparecem aqui</td></tr>
-<tr><td><code>intermediador.cnpj</code>, <code>intermediador.nomeUsuario</code></td><td>intermediador da venda</td><td>Marketplace que intermediou</td></tr>
-<tr><td><code>notaFiscal.id</code></td><td>ID da nota</td><td>A chave de acesso exige outra chamada</td></tr>
-<tr><td><code>parcelas[].formaPagamento.id</code>, <code>parcelas[].caut</code></td><td>"código de autorização da operação financeira"</td><td>Liga a parcela à transação do adquirente</td></tr>
-</tbody>
-</table>
+Comparando só os totais, o Bling parecia ter venda a mais. Ele tinha, por causa do marketplace, e ao mesmo tempo faltavam pedidos da loja.
 
-Os três campos de `taxas` (`taxaComissao`, `custoFrete` e `valorBase`) entraram na versão 291 do [changelog](https://developer.bling.com.br/changelogs), descritos como "taxas de marketplace". Eles também existem no `POST` e no `PUT` de pedidos, ou seja, são gravados por quem cria o pedido. A especificação não diz que o Bling os calcula. Se a integração com o marketplace não preenche, o campo fica vazio, e a sua margem passa a ter comissão zero.
+## O lucro do relatório desconta a comissão do marketplace?
 
-Há também um `itens[].comissao`, com `base`, `aliquota` e `valor`, sem descrição na especificação. Não o trate como comissão de marketplace sem conferir na sua conta: a comissão de marketplace documentada é a de `taxas`.
+Pela descrição da ajuda, não. O lucro aparece quando o relatório está agrupado por produto, com "Exibir lucro" ativo. O Bling o define como "a diferença entre o total da venda e o custo", e o custo é o do produto: preço de custo ou da última compra. Há uma opção para incluir o frete. A comissão do canal não é citada na conta.
 
-## O pedido cancelado vem junto?
+Outro aviso da mesma página: produto sem custo cadastrado aparece com lucro de 100%. Antes de comparar a margem do site com a do Mercado Livre, confira os dois pontos. A conta completa está em [margem de contribuição por pedido](https://precisian.io/blog/pt-BR/posts/margem-de-contribuicao-ecommerce/).
 
-Vem, e o código de "cancelado" não é fixo. A situação do pedido chega como `situacao.id` e `situacao.valor`, e a especificação não publica a lista de valores. As situações são configuráveis: `GET /situacoes/modulos/{idModuloSistema}` devolve, para o módulo de vendas da sua conta, cada situação com `id`, `nome` e `idHerdado` ("ID da situação de referência"). Uma conta pode ter situações próprias herdadas de "Cancelado".
+## O que a listagem de pedidos da API deixa de fora?
 
-Na prática, o filtro que exclui cancelados precisa ser montado lendo esse endpoint na conta do cliente, não copiado de outra integração.
+`GET /pedidos/vendas` devolve o resumo do pedido. Item, desconto, frete, taxa e nota só vêm em `GET /pedidos/vendas/{idPedidoVenda}`, uma chamada por pedido. A tabela segue a [especificação da API v3](https://developer.bling.com.br/referencia), lida em 29 de dezembro de 2026.
 
-## O que a API de notas fiscais devolve?
+| Dado | Na listagem | No detalhe do pedido |
+|---|---|---|
+| Número do pedido na loja | `numeroLoja` | `numeroLoja` |
+| Loja | `loja.id` | `loja.id` |
+| CPF ou CNPJ | `contato.numeroDocumento` | `contato.numeroDocumento` |
+| Valor | `totalProdutos`, `total` | os mesmos, mais `itens[]` |
+| Desconto | não vem | `desconto.valor` com `desconto.unidade` |
+| Frete do pedido | não vem | `transporte.frete` |
+| Comissão e custo do frete | não vem | `taxas.taxaComissao`, `taxas.custoFrete` |
+| Marketplace | não vem | `intermediador.cnpj` |
+| Nota | não vem | `notaFiscal.id`, só o identificador |
 
-A nota tem dois recursos, `/nfe` e `/nfce` (nota de consumidor), e a busca de NF-e tem uma regra que pega quem compara com o pedido. Na descrição do filtro `situacao` de `GET /nfe`: *"Caso este parâmetro não seja informado, as notas canceladas não serão incluídas na consulta."* É o comportamento oposto ao do pedido. Uma carga sem filtro de situação traz o pedido cancelado e não traz a nota cancelada dele.
+Dois campos enganam. O desconto do pedido pode estar em `REAL` ou `PERCENTUAL`, conforme `desconto.unidade`, enquanto o do item é sempre percentual. E `transporte.frete` fica separado de `taxas.custoFrete`, descrito como "Valor de custo do frete". Trocar um pelo outro muda a margem.
 
-A lista de situações da NF-e é fechada: `1` Pendente, `2` Cancelada, `3` Aguardando recibo, `4` Rejeitada, `5` Autorizada, `6` Emitida DANFE, `7` Registrada, `8` Aguardando protocolo, `9` Denegada, `10` Consulta situação, `11` Bloqueada.
+Os campos de `taxas` também existem na criação e na alteração do pedido, e a especificação não diz que o Bling os calcula. Se a sua integração com o marketplace não os preenche, a comissão pode chegar vazia, e um relatório de margem montado com a API trata a venda como se não tivesse custo de canal.
 
-O detalhe, [`GET /nfe/{idNotaFiscal}`](https://developer.bling.com.br/referencia), traz `chaveAcesso`, `valorNota`, `valorFrete`, `finalidade` (onde `4` é Devolução), `numeroPedidoLoja` e, por item, `cfop`, `classificacaoFiscal` (NCM) e `impostos.icms.valor`. O objeto `intermediador` entrou no detalhe da nota na versão 344, e só aparece "quando o indicador de intermediador estiver ativo na nota fiscal". O XML completo sai por `GET /nfe/documento/{chaveAcesso}`, com o parâmetro obrigatório `formato` (`pdf` ou `xml`), desde a versão 341.
+## Por que a busca de notas vem incompleta?
 
-Uma inconsistência para registrar: em `/contas/receber`, o campo `origem.situacao` descreve as situações da nota com outra numeração, em que `3` é Cancelada e `6` é Autorizada. Na própria especificação, a mesma situação de nota tem dois códigos conforme o recurso em que aparece. Quem cruza recebível com nota pelo número da situação cruza errado.
+A listagem `GET /nfe` tem três padrões que cortam o resultado sem avisar:
 
-## E o dinheiro, onde fica?
+- **Situação.** Sem o filtro `situacao`, "as notas canceladas não serão incluídas na consulta", diz a [referência](https://developer.bling.com.br/referencia). Para trazê-las, faça uma segunda busca com `situacao=2`.
+- **Tipo.** O filtro `tipo` vem em `1`, nota de saída. A nota de entrada só aparece com `tipo=0`.
+- **Data.** Sem `dataEmissaoInicial` e `dataEmissaoFinal`, a listagem "considera somente notas emitidas nos últimos 30 dias". O [histórico de versões](https://developer.bling.com.br/changelogs) registra a regra na versão 359, a mais recente em 29 de dezembro de 2026, também para a nota de consumidor (`/nfce`).
 
-Em contas a receber. `GET /contas/receber` aceita `tipoFiltroData` (`E` emissão, `V` vencimento, `R` recebimento), e cada conta traz `situacao`, `valor`, `saldo`, `formaPagamento` e `origem` (a venda ou nota que gerou a conta). A taxa do meio de pagamento está no cadastro da forma de pagamento, `GET /formas-pagamentos/{idFormaPagamento}`, em `taxas.aliquota`, `taxas.valor` e `taxas.prazo` ("Prazo em dias que o dinheiro é retido"). É a taxa cadastrada, não a cobrada transação a transação.
+Se a sua carga de notas foi escrita antes e não passa datas, confira o histórico dela. Informe sempre as duas, em janelas de até 365 dias.
 
-## O que limita a extração?
+Para descontar devolução, busque também as notas de entrada, porque a devolução do cliente pode ter sido registrada assim. No detalhe da nota, `finalidade` igual a `4` é devolução. A recusa parcial na entrega pode vir com outra finalidade, `5` (crédito) ou `6` (débito). Confirme com o fiscal como a sua empresa registra.
 
-Os [limites](https://developer.bling.com.br/limites) valem para a conta, "não específicas por endpoints": 3 requisições por segundo e 120.000 por dia. Há bloqueio de IP por 10 minutos com 300 erros em 10 segundos ou 600 requisições em 10 segundos, e por 60 minutos com 20 chamadas a `/oauth/token` em 60 segundos. Filtro por período maior que um ano responde `400`. A paginação usa `pagina` e `limite`, com 100 registros por página por padrão ([boas práticas](https://developer.bling.com.br/boas-praticas)).
+## O recebível usa o mesmo código de situação da nota?
 
-A conta de chamadas, num exemplo com números redondos, sintético: uma loja com 30.000 pedidos no mês precisa de 300 páginas de listagem, 30.000 detalhes de pedido e 30.000 detalhes de nota. São cerca de 60.300 chamadas, metade da cota diária, e umas 5 horas e meia a 3 por segundo. Como o limite é da conta, essa carga disputa a cota com o hub de marketplace e com qualquer outra integração ligada ao mesmo Bling.
+Não, e isso confunde quem tenta ligar a nota ao dinheiro. Em `GET /nfe`, nota cancelada é a situação `2`. Em `GET /contas/receber`, o significado de `origem.situacao` depende da origem da conta ([referência](https://developer.bling.com.br/referencia)). Se a origem é uma nota, cancelada é `3`. Se é uma venda, cancelado é `2`, e `3` quer dizer em andamento.
 
-O token também tem relógio. Na [doc de aplicativos](https://developer.bling.com.br/aplicativos), o exemplo de resposta traz `expires_in` de `21600` segundos (6 horas) para o `access_token`, e o `refresh_token` expira em 30 dias.
+Leia `origem.tipoOrigem` antes de filtrar, e só então use `origem.id` para chegar à nota ou à venda. Cuidado também com o período: sem datas, a consulta de contas a receber considera um ano para trás, enquanto a de notas considera 30 dias. Duas cargas sem filtro, rodadas no mesmo dia, cobrem períodos diferentes.
 
-## Webhook resolve a carga incremental?
+## Como excluir o cancelado na API?
 
-Ajuda, com três cuidados que a [doc de webhooks](https://developer.bling.com.br/webhooks) escreve. Os recursos de venda são `order`, `invoice` e `consumer_invoice`, com as ações `created`, `updated` e `deleted`. "Não há garantia da entrega dos eventos na ordem em que foram gerados." A entrega conta como feita com resposta `2xx` em até 5 segundos, e as retentativas duram no máximo 3 dias. E "alterar a situação de um recurso para excluído gera um evento de `updated`", não de `deleted`. O webhook serve para avisar que algo mudou; a conciliação do mês continua sendo uma leitura por `dataAlteracaoInicial`.
+Leia as situações da própria conta. O pedido traz `situacao.id`, e a especificação não publica uma lista fixa para esse identificador. Cada empresa pode ter situações personalizadas, e `GET /situacoes/modulos/{idModuloSistema}` devolve o `nome` de cada uma e o `idHerdado`, a situação que serviu de referência. Um filtro copiado de outra conta pode deixar passar o cancelado da sua.
 
-## Como diagnosticar na sua integração?
+Na listagem, o filtro é `idsSituacoes[]`.
 
-Rode num mês fechado:
+## O que pedir a quem cuida da integração?
 
-<table>
-<thead><tr><th>Verificação</th><th>Onde olhar</th><th>O que indica problema</th></tr></thead>
-<tbody>
-<tr><td>Comissão preenchida</td><td><code>taxas.taxaComissao</code> nos pedidos com <code>intermediador.cnpj</code></td><td>Pedido de marketplace com comissão vazia</td></tr>
-<tr><td>Situações da conta</td><td><code>/situacoes/modulos/{id}</code> do módulo de vendas</td><td>Situação própria herdada de cancelado fora do filtro</td></tr>
-<tr><td>Notas canceladas</td><td><code>GET /nfe</code> com e sem <code>situacao=2</code></td><td>Diferença entre pedidos cancelados e notas canceladas</td></tr>
-<tr><td>Devolução</td><td><code>finalidade=4</code> no detalhe da nota</td><td>Devolução que a receita não descontou</td></tr>
-<tr><td>Frete</td><td><code>transporte.frete</code> contra <code>taxas.custoFrete</code></td><td>Frete cobrado lido como custo, ou custo zerado</td></tr>
-<tr><td>Limite excedido</td><td>log da carga: a resposta de limite excedido informa o período (segundo ou dia) e o limite da conta</td><td>Carga competindo com outra integração</td></tr>
-</tbody>
-</table>
+1. **Buscar por data de alteração.** `dataAlteracaoInicial` e `dataAlteracaoFinal` alcançam o pedido antigo que foi cancelado hoje.
+2. **Abrir o detalhe só do que mudou.** O [limite](https://developer.bling.com.br/limites) é de 3 requisições por segundo e 120 mil por dia, para a conta inteira. O integrador de marketplace divide essa cota com o seu relatório.
+3. **Atualizar pedido com `PATCH`, e não com `PUT`.** No `PUT`, o campo omitido "será removido ou retornará ao valor padrão", segundo as [boas práticas](https://developer.bling.com.br/boas-praticas). Uma integração que altera o pedido sem reenviar `taxas` pode apagar a comissão. A rota `PATCH` de pedido de venda entrou na [versão 358](https://developer.bling.com.br/changelogs). Nela, envie o `id` de cada item e parcela que quiser alterar, porque o que vai sem `id` é incluído como novo.
+4. **Vigiar o webhook.** O Bling tenta reenviar por até 3 dias. Depois disso, a configuração é desabilitada até alguém religar à mão ([webhooks](https://developer.bling.com.br/webhooks)). Mantenha uma conferência diária por data de alteração.
 
-## Como corrigir?
+Uma conta para dimensionar a primeira carga, com números redondos e sintéticos: 30 mil pedidos no mês pedem 300 páginas de listagem, 30 mil detalhes de pedido e 30 mil de nota. São 60.300 chamadas, cerca de metade da cota de um dia.
 
-Primeiro a definição, depois a query. "Venda do Bling" pode ser `total` dos pedidos não cancelados, ou isso menos `taxas.taxaComissao`, menos `taxas.custoFrete`, menos as notas de devolução. São números diferentes e todos defensáveis; o erro é não ter escolhido um. Escrita e versionada, essa escolha é o que chamamos de [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/), e o detalhe das parcelas está em [como calcular margem de contribuição por pedido](https://precisian.io/blog/pt-BR/posts/margem-de-contribuicao-ecommerce/).
+## De quanto em quanto tempo repetir a conferência?
 
-Na extração:
+No fechamento do mês, faça os seis passos inteiros. Toda semana, olhe um grupo só: pedido pago na loja que não está no Bling. Esse é o que tem cliente esperando.
 
-1. **Puxe por `dataAlteracaoInicial` e `dataAlteracaoFinal`**, com sobreposição de janela, para pegar o pedido que mudou de situação depois da carga.
-2. **Busque o detalhe só do que mudou.** É o que cabe na cota.
-3. **Leia as notas com `situacao` explícito**, incluindo a `2`.
-4. **Fatie a carga histórica em janelas de até um ano**, ou leva `400`.
-5. **Renove o token antes das 6 horas** e trate o `refresh_token`, que expira em 30 dias ([aplicativos](https://developer.bling.com.br/aplicativos)).
+Repita tudo também quando trocar de integrador, abrir um canal ou mudar as situações de pedido da conta. A primeira troca pode mudar quem grava `numeroLoja` e as taxas. A última pode criar um cancelado que o filtro antigo não conhece.
 
-## E o MCP do Bling?
+Guarde o resultado com a regra ao lado: canal, data usada, situações incluídas e dia da consulta. Sem essa linha, ninguém consegue refazer o número depois.
 
-O Bling publica um [servidor MCP hospedado](https://developer.bling.com.br/mcp-server) em `https://mcp.bling.com.br/mcp`, com autorização OAuth pela conta. Segundo a página, ele permite consultar pedidos, notas, contatos, estoque e contas, e também "criar e atualizar cadastros, pedidos de venda, pedidos de compra e realizar lançamentos de estoque", respeitando as permissões do usuário no painel. Serve bem para a pergunta operacional do dia. Para a margem do mês, o agente encontra os mesmos campos descritos acima, com as mesmas lacunas, e a mesma ausência de definição de receita.
+## Conectar a IA ao Bling resolve?
 
-## Quando isso não tem conserto?
+Resolve a consulta do dia. O Bling mantém um [servidor MCP](https://developer.bling.com.br/mcp-server) em `https://mcp.bling.com.br/mcp`, que deixa assistentes como ChatGPT e Claude consultarem pedidos, notas e estoque. Ele também cria e atualiza cadastros e pedidos, dentro das permissões da sua conta. Decida quem pode usar isso antes de conectar.
 
-**Origem da venda.** O pedido traz `loja.id` e `intermediador`, mas nenhum campo de campanha, UTM ou clique. A API do Bling diz em qual canal a venda caiu, não de onde o comprador veio. É o mesmo desenho que descrevi em [marketplace como buraco negro de dados](https://precisian.io/blog/pt-BR/posts/marketplace-buraco-negro-de-dados/).
+Para a venda do mês, o assistente depende da mesma escolha que você fez na tela: qual canal, qual data, com ou sem cancelado. Se ninguém escreveu a regra, cada pergunta pode sair com um critério.
 
-**Taxa que ninguém gravou.** Se o hub não preencheu `taxas`, o Bling não tem a comissão, e o dado precisa vir da API do próprio marketplace (no Mercado Livre, o `sale_fee` do [`/orders`](https://precisian.io/blog/pt-BR/posts/api-do-mercado-livre-dados-de-venda/)). Na Amazon, a comissão fica fora do pedido e aparece no repasse, como mostra [API da Amazon (SP-API): pedido e repasse para o vendedor](https://precisian.io/blog/pt-BR/posts/api-da-amazon-dados-de-venda/).
+## O que o Bling não tem como responder?
 
-**Taxa efetiva do adquirente.** O Bling guarda a taxa cadastrada na forma de pagamento. A cobrada de fato está no extrato do adquirente.
+- **De onde o cliente veio.** O pedido traz a loja e o intermediador. A especificação não lista campo de campanha, UTM ou clique.
+- **A comissão que ninguém gravou.** Ela precisa vir do próprio canal. No Mercado Livre está no [pedido](https://precisian.io/blog/pt-BR/posts/api-do-mercado-livre-dados-de-venda/); na Amazon, no [repasse](https://precisian.io/blog/pt-BR/posts/api-da-amazon-dados-de-venda/).
 
-Quando a Precisian não é a resposta: se o Bling é a única fonte e o fechamento do mês já bate com o financeiro, uma plataforma de dados é custo sem problema para resolver. O problema aparece quando o Bling precisa conversar com o site, os marketplaces e a mídia. Conectamos qualquer fonte que tenha API aberta.
+Se o Bling é a sua única fonte e o mês já fecha com o financeiro, a conferência acima basta.
 
-## O que este artigo não cobre?
+## Onde a Precisian entra?
 
-**Não cobre a API v2**, nem os endpoints de NFS-e, estoque e compras. **Não traz o tamanho máximo de página**: a [especificação](https://developer.bling.com.br/referencia) declara o mínimo de `limite` e o padrão de 100, não o máximo. Para quem fatura pelo Protheus, o equivalente está em [API do TOTVS: o que dá para tirar de venda e nota fiscal](https://precisian.io/blog/pt-BR/posts/api-do-totvs-dados-de-venda/).
+A Precisian junta o pedido da loja, o do ERP e a mídia em um lake isolado por cliente e aplica a regra de venda escrita com o time do cliente. O Bling não tem conector pronto: conectamos qualquer fonte com API aberta, depois de uma validação técnica. A página [integração VTEX e ERP](https://precisian.io/integracao-vtex-erp) mostra o que dá para responder quando os dois se encontram.
 
-Registro de método: a página de referência do Bling monta a documentação no navegador a partir de um arquivo OpenAPI. Li esse arquivo, carregado pela própria página em 11 de novembro de 2026, e as páginas de limites, boas práticas, aplicativos, webhooks e MCP, que renderizam no servidor. As versões citadas (291, 310, 341, 344) são as do changelog oficial.
-
-Se a receita que sai do Bling não fecha com o financeiro, o primeiro passo é medir a diferença entre o `total` da listagem e o que sobra depois de comissão, custo de frete e notas de devolução. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-bling-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
+Se depois dos seis passos ainda sobrar uma diferença entre o Bling e a loja, comece por ela. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.api-do-bling-dados-de-venda.texto#diagnostico), sem compromisso de contrato.
