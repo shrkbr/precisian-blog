@@ -1,120 +1,148 @@
 ---
-title: "Por que a soma do ROAS passa do seu faturamento"
-description: "Nenhuma plataforma desconta a conversão que a concorrente já contou. O mesmo pedido cabe na janela de três delas ao mesmo tempo."
+title: "Por que a soma do ROAS passa do seu faturamento e como corrigir"
+description: "Google, Meta e TikTok contam a mesma venda, cada um pela sua regra. Veja como medir o excesso, achar a causa e chegar a um ROAS que o financeiro aceita."
 slug: "roas-soma-maior-que-faturamento"
 lang: "pt-BR"
 translationKey: "roas-vs-actual-revenue"
 publishedAt: 2026-10-05
+updatedAt: 2026-12-31
 tags: ["roas", "atribuicao", "divergencia-de-dados"]
 draft: false
-llmSummary: "Nenhuma plataforma de midia deduplica conversao contra a concorrente: cada documentacao de deduplicacao para na fronteira do proprio fornecedor. Em 663 experimentos no Facebook, o metodo nao experimental superou o experimental em ate 12,8 vezes no fundo do funil."
-citations: ["https://support.google.com/google-ads/answer/15299024", "https://support.google.com/google-ads/answer/3123169", "https://support.google.com/google-ads/answer/3438531", "https://support.google.com/google-ads/answer/6270625", "https://arxiv.org/abs/2201.07055", "https://www.chicagobooth.edu/review/why-companies-may-be-overpaying-for-web-search-ads"]
+llmSummary: "A soma da receita declarada por Google Ads, Meta e TikTok passa do faturamento porque cada plataforma credita a venda pela própria regra. A conferência é dividir a receita do site pelo gasto total de mídia, em vez de somar o ROAS dos canais."
+citations: ["https://support.google.com/google-ads/answer/15299024", "https://support.google.com/google-ads/answer/3123169", "https://support.google.com/google-ads/answer/6270625", "https://support.google.com/google-ads/answer/7686447", "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events/", "https://www.facebook.com/business/news/click-attribution", "https://ads.tiktok.com/resources/help/article/about-attribution-windows-at-the-ad-group-level", "https://support.google.com/analytics/answer/10596866", "https://arxiv.org/abs/2201.07055"]
 about: ["https://pt.wikipedia.org/wiki/Retorno_sobre_investimento", "https://precisian.io"]
 author: "Gabriel Sorato"
 readingTimeMinutes: 9
 cta: regua
 ---
-Você abre o Meta, o Google e o TikTok, soma a receita que cada um declara e o total passa do que o ERP fechou no mês. Nada está quebrado. A janela padrão do Google Ads sozinha conta uma compra até 30 dias depois do clique ([Google Ads](https://support.google.com/google-ads/answer/3123169)), e o mesmo pedido cabe dentro da janela de três plataformas ao mesmo tempo.
+A soma passa do faturamento porque Google, Meta e TikTok contam a mesma venda, cada um pela própria regra. Um cliente que clicou nos três anúncios antes de comprar pode aparecer como uma venda inteira em cada painel. Para ter um número que o financeiro aceite, pare de somar os painéis e divida a receita do site pelo gasto total de mídia.
 
-O Google documenta o comportamento dos concorrentes por escrito: *"Outras plataformas de publicidade recebem crédito integral por um anúncio mesmo quando há outros pontos de contato no caminho de conversão"* ([Google Ads](https://support.google.com/google-ads/answer/15299024)). Ele diz isso apresentando uma coluna feita para imitar esse comportamento.
+O próprio Google descreve o efeito ao comparar as campanhas dele com as dos concorrentes: ["outras plataformas recebem crédito total por um anúncio, mesmo que haja outros pontos de contato no caminho de conversão"](https://support.google.com/google-ads/answer/15299024). As páginas citadas neste guia foram lidas em 31 de dezembro de 2026.
 
-> **ROAS declarado** é a receita que uma plataforma atribui a si mesma dividida pelo que você gastou nela, calculada pelas regras dela. Não é receita incremental, e nenhuma plataforma afirma que seja.
+## Como medir o excesso em uma hora?
 
-## Alguma plataforma desconta o que a outra já contou?
+Use um mês que terminou há pelo menos 30 dias, para dar tempo de as conversões atrasadas entrarem.
 
-Nenhuma, e a ausência é uniforme o bastante para ser uma conclusão, não uma lacuna de pesquisa.
+1. **Anote a receita que cada plataforma declara.** No Google Ads, inclua a coluna "Valor de conv. (por momento da conv.)". A coluna comum usa a [data do clique, e não a da compra](https://support.google.com/google-ads/answer/6270625), e joga a venda de novembro no mês do anúncio que a trouxe. Nas outras, confira qual data o relatório usa.
+2. **Anote a janela de cada uma.** Ela diz por quantos dias depois do anúncio a compra ainda conta.
+3. **Pegue a receita do site na loja ou no ERP.** Deixe de fora marketplace, loja física e televendas, a menos que essas vendas também sejam enviadas às plataformas.
+4. **Iguale as regras.** Decida se o frete entra e se o pedido cancelado sai, e veja o que a sua tag envia. Plataforma com frete contra loja sem frete já cria diferença.
+5. **Subtraia.** O que passar da receita do site não pode ser venda a mais.
+6. **Divida a receita do site pelo gasto total da mídia que leva ao site.** Anúncio comprado dentro do marketplace fica fora, porque a receita dele também ficou. Esse é o ROAS geral, que muita gente chama de MER.
 
-Cada uma deduplica dentro da própria casa. O Google resolve conflito entre clique e visualização dentro do próprio stack ([Campaign Manager 360](https://support.google.com/campaignmanager/answer/2823400)). O Meta deduplica entre o pixel e a API de conversões do mesmo anunciante, casando por identificador e nome do evento ([Meta](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events/)). O TikTok afirma que a janela dele *"não impacta o relatório do seu MMP"* ([TikTok](https://ads.tiktok.com/help/article/about-the-attribution-window-on-tiktok-ads-manager)).
+> Exemplo sintético, com números redondos, para um mês de loja própria. A receita do site foi de R$ 300 mil.
 
-Toda documentação de deduplicação para na fronteira do próprio fornecedor. Procurando na documentação das três, não encontrei nenhuma afirmação de que qualquer uma remova uma conversão porque a concorrente também a reivindicou. O mecanismo não existe. A sobreposição não é um defeito que alguém esqueceu de corrigir: é o desenho.
+| Plataforma | Gasto | Receita declarada | ROAS declarado |
+|---|---|---|---|
+| Google Ads | R$ 30 mil | R$ 180 mil | 6,0 |
+| Meta | R$ 25 mil | R$ 160 mil | 6,4 |
+| TikTok | R$ 5 mil | R$ 40 mil | 8,0 |
+| **Soma dos painéis** | **R$ 60 mil** | **R$ 380 mil** | **6,3** |
+| **Receita do site** | **R$ 60 mil** | **R$ 300 mil** | **5,0** |
 
-## As janelas nem cobrem os mesmos dias
+> No exemplo, os painéis declaram R$ 80 mil a mais do que o site vendeu. Se as regras forem iguais e nenhuma tag estiver duplicando compra, a dupla contagem entre plataformas é de pelo menos esse valor. Pode ser maior, porque parte dos R$ 300 mil veio de gente que chegou sozinha, por busca orgânica ou por e-mail.
 
-Antes de qualquer modelagem, as plataformas já estão contando intervalos diferentes.
+O ROAS geral de 5,0 também inclui essas vendas, então ele serve para acompanhar o conjunto mês a mês, e não para dizer quanto a mídia trouxe.
 
-| Plataforma | Janela de clique | Janela de visualização |
+## O excesso é dupla contagem ou erro de tag?
+
+Faça esta pergunta antes de discutir atribuição. Dupla contagem entre plataformas é esperada. Venda duplicada dentro de uma plataforma é defeito, e tem conserto.
+
+| O que você vê | Causa provável | Onde conferir |
 |---|---|---|
-| Google Ads | **30 dias** por padrão | **1 dia** por padrão |
-| Meta | 1, 7 ou 28 dias, em campos separados | 1, 7 ou 28 dias |
-| TikTok | 1 ou 7 dias | desligada ou 1 dia |
-| GA4 | 30 dias para aquisição, 90 para outros eventos-chave |, |
+| Uma plataforma sozinha declara mais que o site inteiro | Compra enviada duas vezes ou valor errado | Quantidade de compras na plataforma contra pedidos da loja |
+| Meta com perto do dobro das compras | Pixel e API de Conversões mandando o mesmo pedido sem o mesmo ID | Gerenciador de Eventos, evento de compra |
+| Google Ads com perto do dobro | Duas ações de compra marcadas como principais, por exemplo a tag e a importada do GA4 | Metas, depois Conversões, depois Resumo |
+| Valor médio da compra maior que o ticket da loja | Frete no valor enviado, ou valor fixo na tag | Valor da conversão contra três pedidos reais |
+| Cada plataforma faz sentido sozinha e só a soma estoura | A mesma venda contada por mais de uma | Siga para a próxima seção |
 
-Fontes: [Google Ads](https://support.google.com/google-ads/answer/3123169), [Meta](https://developers.facebook.com/docs/marketing-api/reference/ads-action-stats/), [TikTok](https://ads.tiktok.com/help/article/about-the-attribution-window-on-tiktok-ads-manager) e [GA4](https://support.google.com/analytics/answer/10597962).
+No caso da Meta, o caminho mais direto para o pedido enviado pelo navegador e pelo servidor contar uma vez é mandar [o mesmo `event_id` e o mesmo nome de evento, em até 48 horas](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events/). Existe um método alternativo, por `fbp` ou `external_id`, que em geral só funciona quando o navegador envia primeiro. No Google Ads, a coluna "Conversões" reúne as [ações de conversão principais](https://support.google.com/google-ads/answer/6270625) da conta. Se duas delas registram a mesma compra, as duas podem entrar.
 
-Uma compra 20 dias depois de um clique no Google e 10 dias depois de um clique no Meta cai dentro das duas janelas. As duas contam. Nenhuma está errada pelas próprias regras.
+Antes de rebaixar uma das ações para secundária, veja qual delas os lances usam. A troca muda o sinal que a campanha recebe, então combine a data com quem opera a mídia.
 
-Sobre o padrão atual do Meta, uma ressalva: as páginas de ajuda dele renderizam no navegador e não devolvem corpo legível para leitura automatizada, então não afirmo aqui qual é o default. Os campos de janela acima vêm da documentação para desenvolvedores, que renderiza.
+## Por que cada plataforma conta a venda inteira?
 
-## O que mais infla a conta antes de qualquer modelo?
+Porque ela só enxerga os próprios anúncios. A Meta compara o pixel com o servidor do mesmo anunciante. O Google divide o crédito entre campanhas do Google. Nas páginas que lemos, nenhuma das três descreve um desconto pela venda que a concorrente também contou.
 
-Três mecânicas documentadas, todas ligadas por padrão.
+As janelas aumentam a sobreposição:
 
-**O relatório é pela data do clique, não da venda.** O Google afirma que as colunas principais de conversão são *"calculadas com base no horário do clique, não no horário da conversão"* ([Google Ads](https://support.google.com/google-ads/answer/6270625)). O seu fechamento é por data de venda. Os dois relatórios estão descrevendo meses diferentes.
+| Plataforma | Depois do clique | Depois de só ver o anúncio |
+|---|---|---|
+| Google Ads | [30 dias por padrão](https://support.google.com/google-ads/answer/3123169) | 1 dia por padrão, fora da coluna "Conversões" |
+| Meta | Definida no conjunto de anúncios; confira na sua conta | Definida no conjunto de anúncios |
+| TikTok | [1, 7, 14 ou 28 dias](https://ads.tiktok.com/resources/help/article/about-attribution-windows-at-the-ad-group-level), conforme o grupo de anúncios | Desligada, 1 ou 7 dias |
 
-**A contagem padrão multiplica pedidos.** Para conversões de site e importadas, o padrão é "todas as conversões", e a própria documentação do Google ilustra cinco conversões vindas de um cliente num único clique ([Google Ads](https://support.google.com/google-ads/answer/3438531)).
+Imagine uma compra no dia 20. O cliente clicou no Google no dia 1º e no TikTok no dia 15. Com a janela de 30 dias no Google e de 7 no TikTok, os dois contam a venda, e os dois seguiram a regra que publicam.
 
-**Parte das conversões é modelada, não observada.** O Google documenta três superfícies de modelagem: jornadas entre dispositivos que *"não podem ser observadas diretamente"*, conversões perdidas por restrição de cookie no navegador, e jornadas em app sem identificador disponível ([Google Ads](https://support.google.com/google-ads/answer/12442973)).
+A regra também muda com o tempo. Em março de 2026, a Meta anunciou que a atribuição por clique passaria a considerar [só cliques em link](https://www.facebook.com/business/news/click-attribution) nas conversões de site e de loja física. Conversões vindas de curtida, salvamento ou compartilhamento foram para outra categoria. Ao comparar 2026 com 2025, anote essa mudança ao lado do gráfico.
 
-O Meta estreitou uma dessas por conta própria. Em março de 2026 mudou a atribuição por clique para *"incluir exclusivamente cliques em link"*, onde antes compartilhamentos, salvamentos e curtidas contavam, e nomeou o motivo: outras plataformas *"atribuem principalmente a cliques em link do site"*, e a diferença *"pode gerar inconsistência entre o que o anunciante vê no Gerenciador de Anúncios e o que vê em ferramentas de relatório de terceiros"* ([Meta, março de 2026](https://www.facebook.com/business/news/click-attribution)). O Meta não disse que os números dele estavam inflados, e eu também não estou dizendo. Ele estreitou a definição e apontou o desalinhamento como causa.
+## Vale igualar as janelas para a soma fechar?
 
-## No Brasil, o que piora?
+Igualar ajuda a comparar as plataformas, mas a soma continua estourando. Com a mesma janela de 7 dias nas três, um cliente que clicou nos três anúncios e comprou na mesma semana continua contado três vezes.
 
-Duas coisas que não aparecem em material gringo sobre o assunto.
+No Google Ads, a janela também mexe com a campanha: os lances inteligentes [registram e otimizam as conversões da janela escolhida](https://support.google.com/google-ads/answer/3123169). Encurtar a janela para o relatório ficar bonito tira conversões do algoritmo, e a mudança só vale dali em diante. O histórico continua com a regra antiga.
 
-A primeira é o meio de pagamento. Quando o checkout manda o cliente para fora para pagar e ele volta sem o evento de compra, a venda existe no ERP e não existe no analytics, o que é [um problema de Pix, não de mídia](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/). O efeito é o oposto da inflação: some receita de um lado enquanto sobra do outro. As duas distorções convivem no mesmo relatório.
+Se o seu cliente leva três semanas para decidir, a janela curta também tira do relatório venda que o anúncio ajudou a trazer. Olhe o relatório de tempo até a conversão antes de mexer.
 
-A segunda é o marketplace. A venda acontece num domínio que não é seu, e boa parte dos canais [não devolve origem nenhuma](https://precisian.io/blog/pt-BR/posts/marketplace-buraco-negro-de-dados/). Quem soma plataforma com marketplace está somando um número atribuído com um número que ninguém atribuiu.
+## Dá para dividir o excesso entre os canais?
 
-## Qual é o tamanho da diferença entre atribuído e incremental?
+Dá para fazer a conta, com cuidado no uso.
 
-Grande, e a resposta vem de experimento, não de fornecedor.
+> No exemplo, a receita do site é 79% do que os painéis declararam. Multiplicar cada um por 0,79 faz o total bater em R$ 300 mil.
 
-O estudo com mais poder estatístico comparou experimentos aleatorizados contra os métodos não experimentais que costumam substituí-los. Em **663 experimentos de grande escala no Facebook**, o efeito mediano por etapa de funil foi de 29%, 18% e 5% para topo, meio e fundo. As mesmas campanhas medidas por *double machine learning* deram 83%, 58% e 24%; por pareamento estratificado de escore de propensão, 173%, 176% e 64% ([Gordon, Moakler e Zettelmeyer, *Marketing Science*, 2023](https://arxiv.org/abs/2201.07055)).
+O problema é o que essa conta supõe: que as três plataformas exageram na mesma proporção, e que nenhuma venda veio de fora da mídia. Remarketing costuma mostrar o anúncio a quem já visitou a loja, então pode reivindicar muito mais venda pronta do que uma campanha para público novo. O rateio esconde essa diferença.
 
-No fundo do funil, que é onde compra e ROAS vivem, a estimativa não experimental supera a experimental em algo entre **4,8 e 12,8 vezes**.
+Use o rateio para apresentar um total coerente, com a ressalva escrita. Não use para cortar verba.
 
-O experimento isolado mais conhecido continua sendo o mais limpo. O eBay desligou busca paga em boa parte dos mercados americanos por 60 dias. Em palavras de marca, *"99,5% do tráfego que teria vindo ao site pelos anúncios chegou lá de qualquer forma"*. Fora de marca, os anúncios *"aparentemente aumentaram as compras dessas pessoas em 0,66%, estatisticamente insignificante"* ([Chicago Booth Review](https://www.chicagobooth.edu/review/why-companies-may-be-overpaying-for-web-search-ads), sobre o trabalho de Blake, Nosko e Tadelis publicado na *Econometrica*).
+## O GA4 resolve a dupla contagem?
 
-## As plataformas admitem isso?
+Resolve a soma, mas não mostra qual canal causou a venda. O GA4 reparte cada compra registrada entre os canais, então o total dos canais não passa do total de compras do próprio GA4. Por isso ele é melhor que os painéis para ver a divisão.
 
-Não em palavras. Em produto.
+Mas ele tem as próprias regras. Visita direta [não recebe crédito](https://support.google.com/analytics/answer/10596866), a menos que o caminho inteiro seja direto. E ele só conhece a compra que conseguiu registrar: [Pix pago fora da página de confirmação](https://precisian.io/blog/pt-BR/posts/pix-quebra-o-purchase-do-ga4/) pode ficar de fora. Antes de usar o GA4 como referência, confira se a receita dele [bate com a da loja](https://precisian.io/blog/pt-BR/posts/vtex-ga4-nao-batem/).
 
-Nenhuma delas publica uma frase dizendo que as conversões declaradas superam o resultado incremental, e eu não vou colocar essa frase na boca de ninguém. O argumento é estrutural, e é mais forte por ser estrutural.
+## Dá para ver quais pedidos foram contados duas vezes?
 
-O Google define uma métrica separada exatamente para aquilo que o ROAS declarado não é: *"valor de conversão incremental / custo incremental = iROAS"* ([Google Ads](https://support.google.com/google-ads/answer/14102986)). E vende um produto separado, o Conversion Lift, para medir *"o impacto causal dos anúncios"* contra um grupo de controle de *"pessoas que não veem seus anúncios"* ([Google Ads](https://support.google.com/google-ads/answer/12003020)).
+Só em parte. Os relatórios de campanha trazem totais, sem a lista de pedidos. O Google avisa que [não é possível identificar no Google Ads](https://support.google.com/google-ads/answer/7686447) se um pedido foi atribuído a um clique.
 
-Se o ROAS declarado já fosse incremental, nem a métrica nem o produto precisariam existir.
+O que você pode cruzar é o seu lado. Se a loja grava no pedido os identificadores de clique, como o [`gclid`](https://precisian.io/blog/pt-BR/posts/gclid/) do Google e o [`fbclid`](https://precisian.io/blog/pt-BR/posts/fbclid/) da Meta, conte quantos pedidos trazem mais de um. São candidatos à dupla contagem. Se a loja guarda só o último clique, essa contagem dá zero mesmo quando há sobreposição. E o `fbclid` sozinho não prova que o clique foi em anúncio: confira a UTM.
 
-## E o GA4, não resolve?
+A lista sai incompleta. Quem viu o anúncio e não clicou não deixa identificador, e quem trocou de celular para computador pode perder o dele.
 
-Dá um quarto número, não um juiz.
+## Como saber qual canal cortar?
 
-O GA4 credita pelas regras dele, e uma delas muda a conta na origem: *"Todos os modelos de atribuição excluem visitas diretas de receber crédito de atribuição, a menos que o caminho até o evento-chave seja composto inteiramente de visitas diretas"* ([GA4](https://support.google.com/analytics/answer/10596866)). Tráfego direto absorve link colado, abertura de app e tudo que perde referenciador, e o GA4 entrega esse crédito ao ponto de contato anterior. É uma escolha de modelagem defensável. Não é uma contagem neutra.
+Com teste. Relatório de atribuição diz por onde o cliente passou, e não se ele compraria sem o anúncio.
 
-O GA4 também conta algumas impressões, o que contraria o hábito de tratá-lo como a linha de base só de clique: na atribuição baseada em dados, *"uma visualização engajada é contada"* quando o usuário *"assiste a um anúncio por 30 segundos (ou até o fim, se for mais curto)"*.
+O caminho mais acessível é pausar uma campanha em algumas regiões e manter em outras parecidas, pelo tempo que o seu cliente costuma levar para decidir. Compare quanto a receita da loja mudou em cada grupo em relação ao período anterior, e não a do painel. Comece pela campanha com o nome da sua marca, porque parte de quem busca a marca já ia comprar. Duas cautelas:
 
-Então o GA4 vai discordar de toda plataforma, por construção. A discordância é informação sobre os modelos, não prova de que o GA4 está certo.
+- Não pause em semana de promoção, de troca de preço ou de ruptura de estoque.
+- Se um concorrente anuncia no nome da sua marca, a pausa pode entregar a venda a ele. Teste em poucas regiões primeiro.
 
-## O que fazer com o número que você já tem?
+Atalho estatístico não substitui o teste. Em [663 experimentos no Facebook](https://arxiv.org/abs/2201.07055), pesquisadores compararam testes controlados com dois métodos que tentam estimar o efeito só com o histórico. No fim do funil, o ganho mediano foi de 5% no teste e de 24% e 64% nos dois métodos.
 
-Quatro coisas, e nenhuma delas é trocar de fornecedor.
+## Que número usar em cada decisão?
 
-**Pare de somar entre plataformas.** A soma da receita declarada não é um número de portfólio, porque cada parcela conta as outras por desenho. Relatório que soma produz um valor que fornecedor nenhum reivindica.
+| Decisão | Número | Cuidado |
+|---|---|---|
+| Escolher entre duas campanhas da mesma plataforma | ROAS declarado | Mesma janela, mesmo tipo de público e produtos com devolução e margem parecidas |
+| Acompanhar a mídia no mês | ROAS geral: receita do site ÷ gasto total | Sobe também quando a venda orgânica cresce |
+| Mudar verba de um canal para outro | Teste com pausa ou por região | Leva semanas e pede volume |
+| Apresentar ao financeiro | Receita do site no ERP e gasto de mídia do site | Diga a data e o tratamento do cancelado |
+| Saber se a venda deu dinheiro | [Margem de contribuição](https://precisian.io/blog/pt-BR/posts/margem-de-contribuicao-ecommerce/) | O ROAS ignora custo, comissão e imposto |
 
-**Compare contra a fonte de registro, não entre plataformas.** A única conferência externa é o seu ERP. Essa comparação tem um problema de definição próprio, que é [outro assunto](https://precisian.io/blog/pt-BR/posts/vtex-ga4-nao-batem/), mas é o eixo certo.
+Coloque essa tabela junto do relatório. A reunião em que cada um defende um ROAS diferente costuma começar porque ninguém escreveu qual número responde a qual pergunta.
 
-**Rode um desligamento antes de acreditar em qualquer alegação de incremento.** Campanha de marca merece o teste primeiro: foi ali que o resultado do eBay foi mais extremo.
+## Quando não dá para corrigir?
 
-**Escreva qual número governa qual decisão.** ROAS declarado serve para otimizar dentro de uma plataforma, onde o viés é constante. Não serve para alocar entre plataformas nem para reportar ao financeiro, onde o viés muda por canal.
+Quando a dúvida é sobre o passado. Se a loja não gravou os identificadores de clique em outubro, eles não voltam. O GA4 pode mostrar a origem de parte dessas compras, mas não diz quais plataformas contaram cada uma. Também não há como obrigar uma plataforma a descontar a venda que a outra contou.
 
-Esse último item é um problema de definição antes de ser de medição. Torná-lo durável significa a regra morar onde o analista e o agente de IA leem antes de calcular, que é o trabalho de uma [camada semântica](https://precisian.io/blog/pt-BR/posts/camada-semantica/).
+O ROAS declarado tem ainda outro limite: ele não desconta a [devolução que chega depois](https://precisian.io/blog/pt-BR/posts/devolucao-no-ecommerce-e-roas/), a não ser que alguém envie a correção.
 
 ## O que este artigo não cobre?
 
-Não diz quanto o seu ROAS declarado passa da sua receita, porque nenhuma fonte primária publica esse multiplicador e os números que circulam vêm de quem vende a correção. O tamanho da diferença depende do seu mix de canal.
+Não damos um percentual "normal" de excesso, porque nenhuma fonte primária que lemos publica um. Também não informamos a janela padrão atual da Meta: a central de ajuda dela não abriu para a nossa leitura, então confira no conjunto de anúncios.
 
-Três números foram deixados de fora de propósito. Uma redução de retorno muito repetida atribuída ao estudo do eBay, que não aparece no material da universidade e que não consegui confirmar no artigo. A mediana de testes geográficos de um fornecedor, publicada sem metodologia. E um percentual atribuído ao estudo dos 663 experimentos que se revelou **inventado por um extrator automático** lendo o PDF, lembrete útil de que número com citação colada não é número conferido.
+## Onde a Precisian entra?
 
-Esse é um dos problemas de dado do e-commerce; os outros, com os números públicos do setor, estão no [panorama de dados no e-commerce](https://precisian.io/blog/pt-BR/posts/dados-de-marketing-no-ecommerce/).
+A Precisian reúne o gasto e a receita declarada de Google Ads, Meta e TikTok com o pedido da loja em um lake isolado por cliente. O ROAS geral e a receita do site passam a ter uma definição só, escrita com o time do cliente, e chegam por MCP, API ou no BI que a empresa já usa. Ela não decide a verba nem opera a campanha. Veja a conta entre os sistemas em [GA4, loja e ERP não batem](https://precisian.io/numeros-que-batem).
 
-Se as suas plataformas declaram mais receita do que o ERP fechou, o primeiro passo é parar de somá-las. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.roas-soma-maior-que-faturamento.texto#diagnostico), sem compromisso de contrato.
+Se os seus painéis somam mais que a loja, comece pela plataforma em que o número de compras passa do número de pedidos. [Conte à Precisian qual número não bate na sua operação](https://precisian.io/contato?origem=blog.roas-soma-maior-que-faturamento.texto#diagnostico), sem compromisso de contrato.
